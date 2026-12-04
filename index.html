@@ -182,7 +182,7 @@ h3{font-size:var(--type-card);line-height:1.3;letter-spacing:-.025em}
 }
 .path,.steps,.layers{margin:0;padding:0;list-style:none}
 .path{
-  position:relative;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:var(--space-2);
+  position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--space-2);
   padding:var(--space-4);background:var(--surface);
   border:1px solid var(--line);border-radius:var(--radius-card);
 }
@@ -198,36 +198,24 @@ h3{font-size:var(--type-card);line-height:1.3;letter-spacing:-.025em}
   font:600 var(--type-small)/1.3 "Be Vietnam Pro",system-ui,sans-serif;text-align:center;
 }
 .node .dot{
-  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+  display:flex;align-items:center;justify-content:center;
   flex:none;width:3rem;height:3rem;
   border:1px solid var(--control-line);border-radius:50%;background:var(--surface);color:var(--signal);
-  font-size:.625rem;font-weight:700;line-height:1;
 }
 .node[aria-selected="true"]{color:var(--signal)}
 .node[aria-selected="true"] .dot{background:var(--signal);border-color:var(--signal);color:var(--on-signal)}
 .node:hover .dot{border-color:var(--signal)}
 .solution-content{margin-top:var(--space-4)}
-.detail{min-height:10rem;border-inline-start:3px solid var(--signal)}
+.detail{border-inline-start:3px solid var(--signal)}
+.detail .solution-status{
+  display:inline-block;padding:var(--space-1) var(--space-3);
+  border-radius:var(--radius-control);background:var(--signal-soft);color:var(--signal);
+  font-size:var(--type-small);font-weight:600;
+}
 .detail p{max-width:72ch;margin:var(--space-2) 0 0}
 .detail .tech{font-size:var(--type-small);color:var(--muted)}
 .detail-features{margin:var(--space-3) 0;padding-inline-start:1.25rem;font-size:var(--type-small);line-height:1.55}
 .detail-features li + li{margin-block-start:var(--space-1)}
-.diagram-slots{
-  --diagram-bg:var(--bg);--diagram-surface:var(--surface);
-  --diagram-ink:var(--ink);--diagram-muted:var(--muted);
-  --diagram-accent:var(--signal);--diagram-accent-soft:var(--signal-soft);
-  --diagram-line:var(--control-line);
-}
-.diagram-slots:has(.gd-diagram:not([hidden])){margin-top:var(--space-4)}
-.gd-diagram{display:block;width:min(100%,22.5rem);height:auto;margin-inline:auto}
-.gd-diagram[hidden]{display:none}
-@media (min-width:761px){
-  .solution-content:has(.gd-diagram:not([hidden])){
-    display:grid;grid-template-columns:minmax(0,1fr) clamp(20rem,30vw,22.5rem);
-    gap:var(--space-5);align-items:start;
-  }
-  .diagram-slots:has(.gd-diagram:not([hidden])){margin-top:0}
-}
 
 .case{display:grid;grid-template-rows:auto auto auto auto 1fr;align-content:start}
 .case-head{margin:0 0 var(--space-4)}
@@ -284,8 +272,6 @@ footer{padding-block:var(--space-5);color:var(--muted);font-size:var(--type-smal
   .photo img{border-radius:var(--radius-control)}
   .hero .lead{grid-column:1/-1;margin:var(--space-3) 0 var(--space-2)}
   .btns{grid-column:1/-1}
-  .path{grid-template-columns:repeat(4,minmax(0,1fr))}
-  .path::before{content:none}
   .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:600px){
@@ -293,8 +279,10 @@ footer{padding-block:var(--space-5);color:var(--muted);font-size:var(--type-smal
   .btns .btn{flex:1 1 100%}
   .topic-grid,.cases,.about,.contact{grid-template-columns:1fr}
   .about{gap:var(--space-3)}
-  .path{grid-template-columns:repeat(2,minmax(0,1fr));padding:var(--space-2)}
-  .node{flex-direction:row;min-height:2.75rem;text-align:start}
+  .path{grid-template-columns:repeat(6,minmax(0,1fr));padding:var(--space-2)}
+  .path::before{content:none}
+  .path li{grid-column:span 2}
+  .path li:nth-last-child(-n+2){grid-column:span 3}
   .node .dot{width:2.5rem;height:2.5rem}
   .node .illustration-icon{width:1.25rem;height:1.25rem}
 }
@@ -335,8 +323,7 @@ footer{padding-block:var(--space-5);color:var(--muted);font-size:var(--type-smal
   border-radius: var(--radius-card);
   box-shadow: var(--shadow-card);
 }
-.solution-content.has-gallery .detail { padding: 0; min-height: 0; border: 0; box-shadow: none; }
-.solution-content.has-gallery .diagram-slots { display: none; }
+.solution-content.has-gallery .detail { padding: 0; border: 0; box-shadow: none; }
 .unify-controls { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .3rem; margin: 0 0 .6rem; }
 .unify-controls button {
   padding: .45rem .25rem;
@@ -508,15 +495,9 @@ html:has(.shot-dialog[open]) { overflow: hidden; }
 
   <section id="giai-phap">
     <div class="wrap">
-      <h2><span data-l="vi">Giải pháp cho toàn bộ hành trình chăm sóc khách hàng</span><span data-l="en">Solutions across the customer service journey</span></h2>
+      <h2 id="solutions-heading"><span data-l="vi">Giải pháp cho toàn bộ hành trình chăm sóc khách hàng</span><span data-l="en">Solutions across the customer service journey</span></h2>
       <p class="intro"><span data-l="vi">Một hành trình chăm sóc khách hàng đi qua nhiều lớp hệ thống. Chọn từng lớp để xem giải pháp và sản phẩm BaseBS tương ứng.</span><span data-l="en">Every customer interaction passes through several layers of systems. Select a layer to see the matching BaseBS solutions and products.</span></p>
-      <ol class="path" role="tablist" aria-label="Contact Center solution chain">
-        <li><button class="node" role="tab" data-k="cc"><span class="dot">
-          <svg class="illustration-icon" viewBox="0 0 48 48" aria-hidden="true">
-            <path d="M8 25v-3a13 13 0 0 1 24-7M8 24h2a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3H8a4 4 0 0 1-4-4v-4a4 4 0 0 1 4-4ZM26 30v3a3 3 0 0 0 3 3h3a4 4 0 0 0 4-4v-2m-4 6a6 6 0 0 1-6 6h-6"/>
-            <path d="M24 19a4 4 0 0 1 4-4h11a4 4 0 0 1 4 4v4a4 4 0 0 1-4 4h-6l-5 4v-4a4 4 0 0 1-4-4Zm6 2h7"/>
-          </svg>
-          CC</span>Contact Center</button></li>
+      <ol class="path" role="tablist" aria-labelledby="solutions-heading">
         <li><button class="node" role="tab" data-k="crm"><span class="dot" aria-hidden="true">
           <svg class="illustration-icon" viewBox="0 0 48 48" aria-hidden="true">
             <rect x="6" y="11" width="36" height="26" rx="5"/>
@@ -525,160 +506,33 @@ html:has(.shot-dialog[open]) { overflow: hidden; }
             <path d="M28 20h8m-8 8h6"/>
           </svg>
           </span><span data-l="vi">Unify CRM</span><span data-l="en">Unify CRM</span></button></li>
-        <li><button class="node" role="tab" data-k="wfm"><span class="dot">
-          <svg class="illustration-icon" viewBox="0 0 48 48" aria-hidden="true">
-            <rect x="7" y="10" width="34" height="31" rx="5"/>
-            <path d="M15 7v7m18-7v7M7 19h34"/>
-            <path d="M15 29h4l3-5 4 10 3-5h4"/>
-          </svg>
-          WFM</span>WFM &amp; QM</button></li>
         <li><button class="node" role="tab" data-k="finance"><span class="dot" aria-hidden="true">
           <svg class="illustration-icon" viewBox="0 0 48 48" aria-hidden="true">
             <path d="M11 19h9l17-8v24l-17-8h-9a4 4 0 0 1 0-8Zm9 0v8m-8 0 3 10a3 3 0 0 0 5.8-1.5L19 27"/>
             <path d="M41 18l3-2m-3 7h3m-3 5 3 2"/>
           </svg>
           </span><span data-l="vi">Unify Campaign</span><span data-l="en">Unify Campaign</span></button></li>
-        <li><button class="node" role="tab" data-k="ai"><span class="dot">
+        <li><button class="node" role="tab" data-k="chat"><span class="dot" aria-hidden="true">
+          <svg class="illustration-icon" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M7 15a6 6 0 0 1 6-6h22a6 6 0 0 1 6 6v13a6 6 0 0 1-6 6H22l-9 7v-7a6 6 0 0 1-6-6Z"/>
+            <path d="M15 18h18m-18 8h12"/>
+          </svg>
+          </span><span data-l="vi">Unify Chat</span><span data-l="en">Unify Chat</span></button></li>
+        <li><button class="node" role="tab" data-k="ai-contact-center"><span class="dot" aria-hidden="true">
           <svg class="illustration-icon" viewBox="0 0 48 48" aria-hidden="true">
             <path d="M25 13v-3m0 29v-4M9 19h4m-4 10h4m22 0h4m-20 6v4m-6-21a5 5 0 0 1 5-5h9m8 10v7a5 5 0 0 1-5 5H18a5 5 0 0 1-5-5V18"/>
             <path d="M34 6c0 5-3 8-8 8 5 0 8 3 8 8 0-5 3-8 8-8-5 0-8-3-8-8ZM18 24h3l2-4 3 8 2-4h2"/>
           </svg>
-          AI</span>AI</button></li>
-        <li><button class="node" role="tab" data-k="int"><span class="dot">
+          </span><span data-l="vi">AI Contact Center</span><span data-l="en">AI Contact Center</span></button></li>
+        <li><button class="node" role="tab" data-k="cisco-contact-center"><span class="dot" aria-hidden="true">
           <svg class="illustration-icon" viewBox="0 0 48 48" aria-hidden="true">
-            <ellipse cx="14" cy="12" rx="8" ry="4"/>
-            <path d="M6 12v20c0 2.2 3.6 4 8 4s8-1.8 8-4V12M6 22c0 2.2 3.6 4 8 4 1.8 0 3.5-.3 4.8-.8"/>
-            <path d="M22 22h6a4 4 0 0 0 4-4v-2m-4 6a4 4 0 0 1 4 4v6"/>
-            <rect x="28" y="8" width="8" height="8" rx="2"/>
-            <rect x="28" y="32" width="8" height="8" rx="2"/>
+            <path d="M8 25v-3a13 13 0 0 1 24-7M8 24h2a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3H8a4 4 0 0 1-4-4v-4a4 4 0 0 1 4-4ZM26 30v3a3 3 0 0 0 3 3h3a4 4 0 0 0 4-4v-2m-4 6a6 6 0 0 1-6 6h-6"/>
+            <path d="M24 19a4 4 0 0 1 4-4h11a4 4 0 0 1 4 4v4a4 4 0 0 1-4 4h-6l-5 4v-4a4 4 0 0 1-4-4Zm6 2h7"/>
           </svg>
-          API</span>Data &amp; Integration</button></li>
-        <li><button class="node" role="tab" data-k="sup"><span class="dot">
-          <svg class="illustration-icon" viewBox="0 0 48 48" aria-hidden="true">
-            <path d="M7 15a5 5 0 0 1 5-5h24a5 5 0 0 1 5 5v15a5 5 0 0 1-5 5H22m-10 0a5 5 0 0 1-5-5V15m17 20v6m-6 0h12"/>
-            <path d="M12 34l10-10a7 7 0 0 1 8.5-9.1l-4.3 4.3 2.6 2.6 4.3-4.3A7 7 0 0 1 24 26L14 36a1.4 1.4 0 0 1-2-2Z"/>
-          </svg>
-          S&amp;M</span>Support</button></li>
+          </span><span data-l="vi">Cisco Contact Center</span><span data-l="en">Cisco Contact Center</span></button></li>
       </ol>
       <div class="solution-content" id="solution-panel">
         <div class="detail" id="detail" aria-live="polite"></div>
-        <div class="diagram-slots">
-          <svg xmlns="http://www.w3.org/2000/svg" class="gd-diagram" viewBox="0 0 320 464"
-               data-solution="cc" role="img" aria-labelledby="gd-cc-title-vi" aria-describedby="gd-cc-desc-vi">
-            <title id="gd-cc-title-vi" data-l="vi" xml:lang="vi">Luồng Contact Center đa kênh</title>
-            <title id="gd-cc-title-en" data-l="en" xml:lang="en">Omnichannel Contact Center flow</title>
-            <desc id="gd-cc-desc-vi" data-l="vi" xml:lang="vi">Khách hàng liên hệ qua thoại, chat, email hoặc mạng xã hội. Tương tác được định tuyến đến điện thoại viên qua ACD, với IVR ở kênh thoại, rồi nối với CRM, báo cáo và giám sát chất lượng.</desc>
-            <desc id="gd-cc-desc-en" data-l="en" xml:lang="en">Customers use voice, chat, email or social media. ACD routes interactions to agents, with IVR on the voice channel. The flow continues through CRM to reporting and quality monitoring.</desc>
-
-            <rect width="320" height="464" rx="20" fill="var(--diagram-bg, #f2f6fc)"/>
-            <g fill="none" stroke="var(--diagram-accent, #2156a6)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M160 63v12M44 85V75h208v10M104 75v10m62-10v10"/>
-              <path d="M44 129v13h208v-13M104 129v13m62-13v13M160 142v21m-5-5 5 5 5-5"/>
-              <path d="M160 221v19m-5-5 5 5 5-5m-5 61v19m-5-5 5 5 5-5m-5 52v19m-5-5 5 5 5-5"/>
-            </g>
-
-            <g fill="var(--diagram-surface, #fff)" stroke="var(--diagram-line, #c3d1e5)">
-              <rect x="52" y="17" width="216" height="46" rx="12"/>
-              <rect x="16" y="85" width="56" height="44" rx="9"/>
-              <rect x="76" y="85" width="56" height="44" rx="9"/>
-              <rect x="136" y="85" width="60" height="44" rx="9"/>
-              <rect x="200" y="85" width="104" height="44" rx="9"/>
-              <rect x="52" y="240" width="216" height="56" rx="12"/>
-              <rect x="52" y="315" width="216" height="47" rx="12"/>
-              <rect x="52" y="381" width="216" height="66" rx="12"/>
-            </g>
-            <rect x="52" y="163" width="216" height="58" rx="12" fill="var(--diagram-accent-soft, #e1edff)" stroke="var(--diagram-accent, #2156a6)"/>
-
-            <g fill="none" stroke="var(--diagram-accent, #2156a6)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="77" cy="35" r="4"/>
-              <path d="M69 47v-2a8 8 0 0 1 16 0v2"/>
-              <path d="M69 184h16m-16 8h16m-16 8h16m-12-19v6m8 2v6m-6 2v6"/>
-              <rect x="68" y="257" width="18" height="13" rx="2"/>
-              <path d="M73 275h8m-4-5v5"/>
-              <rect x="68" y="331" width="18" height="15" rx="2"/>
-              <circle cx="73" cy="336" r="1.5"/>
-              <path d="M71 342h4m4-7h4m-4 5h4"/>
-              <path d="M69 406v16h16m-12-4v-4m5 4v-8m5 8v-12"/>
-            </g>
-
-            <g fill="var(--diagram-ink, #152844)" font-size="16" font-weight="700">
-              <text x="100" y="46" data-l="vi">Khách hàng</text>
-              <text x="100" y="46" data-l="en">Customer</text>
-              <text x="100" y="188" data-l="vi">Định tuyến</text>
-              <text x="100" y="188" data-l="en">Routing</text>
-              <text x="100" y="264" data-l="vi">Điện thoại viên</text>
-              <text x="100" y="264" data-l="en">Agent</text>
-              <text x="100" y="344" data-l="vi">CRM</text>
-              <text x="100" y="344" data-l="en">CRM</text>
-              <text x="100" y="409" data-l="vi">Báo cáo</text>
-              <text x="100" y="409" data-l="en">Reporting</text>
-            </g>
-            <g fill="var(--diagram-muted, #435774)" font-size="14" font-weight="500">
-              <g text-anchor="middle">
-                <text x="44" y="112" data-l="vi">Thoại</text>
-                <text x="44" y="112" data-l="en">Voice</text>
-                <text x="104" y="112" data-l="vi">Chat</text>
-                <text x="104" y="112" data-l="en">Chat</text>
-                <text x="166" y="112" data-l="vi">Email</text>
-                <text x="166" y="112" data-l="en">Email</text>
-                <text x="252" y="112" data-l="vi">Mạng xã hội</text>
-                <text x="252" y="112" data-l="en">Social media</text>
-              </g>
-              <text x="100" y="208" data-l="vi">IVR (thoại) / ACD</text>
-              <text x="100" y="208" data-l="en">IVR (voice) / ACD</text>
-              <text x="100" y="284" data-l="vi">Màn hình tác nghiệp</text>
-              <text x="100" y="284" data-l="en">Agent desktop</text>
-              <text x="100" y="430" data-l="vi">Giám sát chất lượng</text>
-              <text x="100" y="430" data-l="en">Quality monitoring</text>
-            </g>
-          </svg>
-          <svg xmlns="http://www.w3.org/2000/svg" class="gd-diagram" viewBox="0 0 320 464"
-               data-solution="wfm" role="img" hidden aria-labelledby="gd-wfm-title-vi" aria-describedby="gd-wfm-desc-vi">
-            <title id="gd-wfm-title-vi" data-l="vi" xml:lang="vi">Vòng lặp WFM</title>
-            <title id="gd-wfm-title-en" data-l="en" xml:lang="en">WFM feedback loop</title>
-            <desc id="gd-wfm-desc-vi" data-l="vi" xml:lang="vi">Dự báo lưu lượng, lập lịch ca, theo dõi tuân thủ lịch trong ngày, báo cáo rồi điều chỉnh. Kết quả điều chỉnh quay lại bước dự báo.</desc>
-            <desc id="gd-wfm-desc-en" data-l="en" xml:lang="en">Forecast contact volume, schedule shifts, track intraday adherence, report and adjust. Adjustments feed back into the forecast.</desc>
-
-            <rect width="320" height="464" rx="20" fill="var(--diagram-bg, #f2f6fc)"/>
-            <g fill="none" stroke="var(--diagram-accent, #2156a6)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M144 79v30m-5-5 5 5 5-5M144 166v30m-5-5 5 5 5-5M144 263v30m-5-5 5 5 5-5M144 350v30m-5-5 5 5 5-5"/>
-              <path d="M268 411h13a15 15 0 0 0 15-15V63a15 15 0 0 0-15-15h-13m5-5-5 5 5 5"/>
-            </g>
-            <g fill="var(--diagram-surface, #fff)" stroke="var(--diagram-line, #c3d1e5)">
-              <rect x="20" y="109" width="248" height="57" rx="12"/>
-              <rect x="20" y="196" width="248" height="67" rx="12"/>
-              <rect x="20" y="293" width="248" height="57" rx="12"/>
-              <rect x="20" y="380" width="248" height="62" rx="12"/>
-            </g>
-            <rect x="20" y="17" width="248" height="62" rx="12" fill="var(--diagram-accent-soft, #e1edff)" stroke="var(--diagram-accent, #2156a6)"/>
-
-            <g fill="none" stroke="var(--diagram-accent, #2156a6)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M39 39v18h19m-15-5 5-6 4 2 6-8m-5 0h5v5"/>
-              <rect x="39" y="130" width="19" height="16" rx="2"/>
-              <path d="M39 135h19m-14-7v4m9-4v4m-10 8h3m4 0h3"/>
-              <circle cx="49" cy="230" r="9"/>
-              <path d="M49 225v5l4 2"/>
-              <path d="M39 313v17h19m-15-4v-5m5 5v-10m5 10v-7"/>
-              <path d="M40 404v15m8-15v15m8-15v15m-18-10h4m4 5h4m4-7h4"/>
-            </g>
-            <g fill="var(--diagram-ink, #152844)" font-size="16" font-weight="700">
-              <text x="74" y="54" data-l="vi">Dự báo lưu lượng</text>
-              <text x="74" y="54" data-l="en">Forecast contact volume</text>
-              <text x="74" y="143" data-l="vi">Lập lịch ca</text>
-              <text x="74" y="143" data-l="en">Schedule shifts</text>
-              <text x="74" y="224" data-l="vi">Theo dõi tuân thủ lịch</text>
-              <text x="74" y="224" data-l="en">Track adherence</text>
-              <text x="74" y="327" data-l="vi">Báo cáo</text>
-              <text x="74" y="327" data-l="en">Report</text>
-              <text x="74" y="417" data-l="vi">Điều chỉnh</text>
-              <text x="74" y="417" data-l="en">Adjust</text>
-            </g>
-            <g fill="var(--diagram-muted, #435774)" font-size="14" font-weight="500">
-              <text x="74" y="246" data-l="vi">Trong ngày</text>
-              <text x="74" y="246" data-l="en">Intraday</text>
-            </g>
-          </svg>
-        </div>
         <div class="unify-diagrams">
           <div class="unify-controls" role="tablist" aria-label="Sơ đồ Unify Campaign" hidden>
             <button type="button" role="tab" id="unify-lifecycle-tab" aria-controls="unify-lifecycle-pane"><span data-l="vi">Vòng đời khoản vay</span><span data-l="en">Loan lifecycle</span></button>
@@ -729,55 +583,55 @@ html:has(.shot-dialog[open]) { overflow: hidden; }
           <h3><span data-l="vi">Giao diện Unify Campaign</span><span data-l="en">Unify Campaign screens</span></h3>
           <div class="unify-thumbs">
             <figure class="unify-shot">
-              <a href="/assets/unify/dashboard.webp" target="_blank" rel="noopener"><img src="/assets/unify/dashboard.webp" loading="lazy" decoding="async" width="1400" height="787" alt="Bảng điều khiển theo dõi cuộc gọi, tỷ lệ kết nối, trạng thái điện thoại viên và tiến độ chiến dịch với số liệu minh hoạ." data-alt-vi="Bảng điều khiển theo dõi cuộc gọi, tỷ lệ kết nối, trạng thái điện thoại viên và tiến độ chiến dịch với số liệu minh hoạ." data-alt-en="The dashboard tracks calls, connection rates, agent statuses and campaign progress using demo data."></a>
+              <a href="assets/unify/dashboard.webp" target="_blank" rel="noopener"><img src="assets/unify/dashboard.webp" loading="lazy" decoding="async" width="1400" height="787" alt="Bảng điều khiển theo dõi cuộc gọi, tỷ lệ kết nối, trạng thái điện thoại viên và tiến độ chiến dịch với số liệu minh hoạ." data-alt-vi="Bảng điều khiển theo dõi cuộc gọi, tỷ lệ kết nối, trạng thái điện thoại viên và tiến độ chiến dịch với số liệu minh hoạ." data-alt-en="The dashboard tracks calls, connection rates, agent statuses and campaign progress using demo data."></a>
               <figcaption><span data-l="vi">Bảng điều khiển chiến dịch</span><span data-l="en">Campaign dashboard</span><span data-l="vi" class="shot-demo">Dữ liệu minh hoạ</span><span data-l="en" class="shot-demo">Demo data</span></figcaption>
             </figure>
             <figure class="unify-shot">
-              <a href="/assets/unify/danh-sach-chien-dich.webp" target="_blank" rel="noopener"><img src="/assets/unify/danh-sach-chien-dich.webp" loading="lazy" decoding="async" width="1400" height="699" alt="Danh sách chiến dịch FinDemo hiển thị nhóm nghiệp vụ, chế độ quay số và nút chạy hoặc dừng." data-alt-vi="Danh sách chiến dịch FinDemo hiển thị nhóm nghiệp vụ, chế độ quay số và nút chạy hoặc dừng." data-alt-en="The FinDemo campaign list shows campaign groups, dialing modes, and start or stop controls."></a>
+              <a href="assets/unify/danh-sach-chien-dich.webp" target="_blank" rel="noopener"><img src="assets/unify/danh-sach-chien-dich.webp" loading="lazy" decoding="async" width="1400" height="699" alt="Danh sách chiến dịch FinDemo hiển thị nhóm nghiệp vụ, chế độ quay số và nút chạy hoặc dừng." data-alt-vi="Danh sách chiến dịch FinDemo hiển thị nhóm nghiệp vụ, chế độ quay số và nút chạy hoặc dừng." data-alt-en="The FinDemo campaign list shows campaign groups, dialing modes, and start or stop controls."></a>
               <figcaption><span data-l="vi">Danh sách chiến dịch</span><span data-l="en">Campaign list</span></figcaption>
             </figure>
             <figure class="unify-shot">
-              <a href="/assets/unify/lien-ket-chien-dich.webp" target="_blank" rel="noopener"><img src="/assets/unify/lien-ket-chien-dich.webp" loading="lazy" decoding="async" width="1400" height="428" alt="Bảng liên kết hiển thị chiến dịch nguồn, chiến dịch đích, chế độ thực thi và trạng thái." data-alt-vi="Bảng liên kết hiển thị chiến dịch nguồn, chiến dịch đích, chế độ thực thi và trạng thái." data-alt-en="The campaign linking table shows the source and destination campaigns, execution modes, and status."></a>
+              <a href="assets/unify/lien-ket-chien-dich.webp" target="_blank" rel="noopener"><img src="assets/unify/lien-ket-chien-dich.webp" loading="lazy" decoding="async" width="1400" height="428" alt="Bảng liên kết hiển thị chiến dịch nguồn, chiến dịch đích, chế độ thực thi và trạng thái." data-alt-vi="Bảng liên kết hiển thị chiến dịch nguồn, chiến dịch đích, chế độ thực thi và trạng thái." data-alt-en="The campaign linking table shows the source and destination campaigns, execution modes, and status."></a>
               <figcaption><span data-l="vi">Cấu hình liên kết</span><span data-l="en">Campaign linking</span></figcaption>
             </figure>
             <figure class="unify-shot">
-              <a href="/assets/unify/danh-sach-task-thu-hoi.webp" target="_blank" rel="noopener"><img src="/assets/unify/danh-sach-task-thu-hoi.webp" loading="lazy" decoding="async" width="1400" height="799" alt="Danh sách nhiệm vụ thu hồi nợ hiển thị loại khoản vay và bộ lọc, với thông tin nhận diện và số tiền đã che." data-alt-vi="Danh sách nhiệm vụ thu hồi nợ hiển thị loại khoản vay và bộ lọc, với thông tin nhận diện và số tiền đã che." data-alt-en="The debt collection task list shows loan types and filters, with identifying details and amounts redacted."></a>
+              <a href="assets/unify/danh-sach-task-thu-hoi.webp" target="_blank" rel="noopener"><img src="assets/unify/danh-sach-task-thu-hoi.webp" loading="lazy" decoding="async" width="1400" height="799" alt="Danh sách nhiệm vụ thu hồi nợ hiển thị loại khoản vay và bộ lọc, với thông tin nhận diện và số tiền đã che." data-alt-vi="Danh sách nhiệm vụ thu hồi nợ hiển thị loại khoản vay và bộ lọc, với thông tin nhận diện và số tiền đã che." data-alt-en="The debt collection task list shows loan types and filters, with identifying details and amounts redacted."></a>
               <figcaption><span data-l="vi">Danh sách nhiệm vụ thu hồi</span><span data-l="en">Debt collection tasks</span></figcaption>
             </figure>
             <figure class="unify-shot">
-              <a href="/assets/unify/kich-ban-nhac-no.webp" target="_blank" rel="noopener"><img src="/assets/unify/kich-ban-nhac-no.webp" loading="lazy" decoding="async" width="1400" height="699" alt="Sơ đồ kịch bản nhắc nợ thể hiện các nhánh xác minh, thông báo quá hạn và ghi nhận cam kết thanh toán." data-alt-vi="Sơ đồ kịch bản nhắc nợ thể hiện các nhánh xác minh, thông báo quá hạn và ghi nhận cam kết thanh toán." data-alt-en="The payment reminder flow shows branches for identity verification, overdue payment notices, and recording payment commitments."></a>
+              <a href="assets/unify/kich-ban-nhac-no.webp" target="_blank" rel="noopener"><img src="assets/unify/kich-ban-nhac-no.webp" loading="lazy" decoding="async" width="1400" height="699" alt="Sơ đồ kịch bản nhắc nợ thể hiện các nhánh xác minh, thông báo quá hạn và ghi nhận cam kết thanh toán." data-alt-vi="Sơ đồ kịch bản nhắc nợ thể hiện các nhánh xác minh, thông báo quá hạn và ghi nhận cam kết thanh toán." data-alt-en="The payment reminder flow shows branches for identity verification, overdue payment notices, and recording payment commitments."></a>
               <figcaption><span data-l="vi">Kịch bản nhắc nợ</span><span data-l="en">Payment reminder script</span></figcaption>
             </figure>
             <figure class="unify-shot">
-              <a href="/assets/unify/kich-ban-ban-cheo.webp" target="_blank" rel="noopener"><img src="/assets/unify/kich-ban-ban-cheo.webp" loading="lazy" decoding="async" width="1400" height="783" alt="Sơ đồ kịch bản bán chéo đi từ xin phép và tìm hiểu nhu cầu đến các nhánh tư vấn thẻ tín dụng và bảo hiểm." data-alt-vi="Sơ đồ kịch bản bán chéo đi từ xin phép và tìm hiểu nhu cầu đến các nhánh tư vấn thẻ tín dụng và bảo hiểm." data-alt-en="The cross-selling flow starts with asking for permission and assessing needs, then branches into credit card and insurance offers."></a>
+              <a href="assets/unify/kich-ban-ban-cheo.webp" target="_blank" rel="noopener"><img src="assets/unify/kich-ban-ban-cheo.webp" loading="lazy" decoding="async" width="1400" height="783" alt="Sơ đồ kịch bản bán chéo đi từ xin phép và tìm hiểu nhu cầu đến các nhánh tư vấn thẻ tín dụng và bảo hiểm." data-alt-vi="Sơ đồ kịch bản bán chéo đi từ xin phép và tìm hiểu nhu cầu đến các nhánh tư vấn thẻ tín dụng và bảo hiểm." data-alt-en="The cross-selling flow starts with asking for permission and assessing needs, then branches into credit card and insurance offers."></a>
               <figcaption><span data-l="vi">Kịch bản bán chéo</span><span data-l="en">Cross-selling script</span></figcaption>
             </figure>
             <figure class="unify-shot">
-              <a href="/assets/unify/cau-hinh-quyen-agent.webp" target="_blank" rel="noopener"><img src="/assets/unify/cau-hinh-quyen-agent.webp" loading="lazy" decoding="async" width="1400" height="333" alt="Mục Cấu hình khác có tùy chọn ẩn số điện thoại và khóa sửa thông tin khách hàng trên màn hình điện thoại viên." data-alt-vi="Mục Cấu hình khác có tùy chọn ẩn số điện thoại và khóa sửa thông tin khách hàng trên màn hình điện thoại viên." data-alt-en="Other settings shows the options to hide phone numbers and prevent agents from editing customer information."></a>
+              <a href="assets/unify/cau-hinh-quyen-agent.webp" target="_blank" rel="noopener"><img src="assets/unify/cau-hinh-quyen-agent.webp" loading="lazy" decoding="async" width="1400" height="333" alt="Mục Cấu hình khác có tùy chọn ẩn số điện thoại và khóa sửa thông tin khách hàng trên màn hình điện thoại viên." data-alt-vi="Mục Cấu hình khác có tùy chọn ẩn số điện thoại và khóa sửa thông tin khách hàng trên màn hình điện thoại viên." data-alt-en="Other settings shows the options to hide phone numbers and prevent agents from editing customer information."></a>
               <figcaption><span data-l="vi">Cấu hình quyền điện thoại viên</span><span data-l="en">Agent permission settings</span></figcaption>
             </figure>
             <figure class="unify-shot">
-              <a href="/assets/unify/quyen-truong-du-lieu.webp" target="_blank" rel="noopener"><img src="/assets/unify/quyen-truong-du-lieu.webp" loading="lazy" decoding="async" width="1400" height="688" alt="Màn hình cấu hình trường số điện thoại tham chiếu với tùy chọn chỉ quản trị viên được xem." data-alt-vi="Màn hình cấu hình trường số điện thoại tham chiếu với tùy chọn chỉ quản trị viên được xem." data-alt-en="The field configuration screen shows the reference phone number field with administrator-only visibility enabled."></a>
+              <a href="assets/unify/quyen-truong-du-lieu.webp" target="_blank" rel="noopener"><img src="assets/unify/quyen-truong-du-lieu.webp" loading="lazy" decoding="async" width="1400" height="688" alt="Màn hình cấu hình trường số điện thoại tham chiếu với tùy chọn chỉ quản trị viên được xem." data-alt-vi="Màn hình cấu hình trường số điện thoại tham chiếu với tùy chọn chỉ quản trị viên được xem." data-alt-en="The field configuration screen shows the reference phone number field with administrator-only visibility enabled."></a>
               <figcaption><span data-l="vi">Quyền xem trường dữ liệu</span><span data-l="en">Field visibility permissions</span></figcaption>
             </figure>
             <figure class="unify-shot">
-              <a href="/assets/unify/khung-gio-goi.webp" target="_blank" rel="noopener"><img src="/assets/unify/khung-gio-goi.webp" loading="lazy" decoding="async" width="1400" height="259" alt="Mục Lịch biểu cho phép đặt giờ bắt đầu và kết thúc gọi của chiến dịch." data-alt-vi="Mục Lịch biểu cho phép đặt giờ bắt đầu và kết thúc gọi của chiến dịch." data-alt-en="The scheduling panel lets users set the campaign’s calling start and end times."></a>
+              <a href="assets/unify/khung-gio-goi.webp" target="_blank" rel="noopener"><img src="assets/unify/khung-gio-goi.webp" loading="lazy" decoding="async" width="1400" height="259" alt="Mục Lịch biểu cho phép đặt giờ bắt đầu và kết thúc gọi của chiến dịch." data-alt-vi="Mục Lịch biểu cho phép đặt giờ bắt đầu và kết thúc gọi của chiến dịch." data-alt-en="The scheduling panel lets users set the campaign’s calling start and end times."></a>
               <figcaption><span data-l="vi">Khung giờ gọi</span><span data-l="en">Calling hours</span></figcaption>
             </figure>
             <figure class="unify-shot">
-              <a href="/assets/unify/tran-cuoc-goi.webp" target="_blank" rel="noopener"><img src="/assets/unify/tran-cuoc-goi.webp" loading="lazy" decoding="async" width="1173" height="237" alt="Mục trần cuộc gọi cho phép giới hạn số cuộc gọi mỗi ngày và dùng chung bộ đếm trong nhóm chiến dịch." data-alt-vi="Mục trần cuộc gọi cho phép giới hạn số cuộc gọi mỗi ngày và dùng chung bộ đếm trong nhóm chiến dịch." data-alt-en="The call limit panel sets a daily limit per phone number and lets campaigns in the same group share a counter."></a>
+              <a href="assets/unify/tran-cuoc-goi.webp" target="_blank" rel="noopener"><img src="assets/unify/tran-cuoc-goi.webp" loading="lazy" decoding="async" width="1173" height="237" alt="Mục trần cuộc gọi cho phép giới hạn số cuộc gọi mỗi ngày và dùng chung bộ đếm trong nhóm chiến dịch." data-alt-vi="Mục trần cuộc gọi cho phép giới hạn số cuộc gọi mỗi ngày và dùng chung bộ đếm trong nhóm chiến dịch." data-alt-en="The call limit panel sets a daily limit per phone number and lets campaigns in the same group share a counter."></a>
               <figcaption><span data-l="vi">Trần cuộc gọi</span><span data-l="en">Call limits</span></figcaption>
             </figure>
             <figure class="unify-shot">
-              <a href="/assets/unify/luat-to-mau.webp" target="_blank" rel="noopener"><img src="/assets/unify/luat-to-mau.webp" loading="lazy" decoding="async" width="1400" height="365" alt="Màn hình cấu hình quy tắc tô màu cho nhiệm vụ có kết quả hứa trả toàn bộ." data-alt-vi="Màn hình cấu hình quy tắc tô màu cho nhiệm vụ có kết quả hứa trả toàn bộ." data-alt-en="The color rule highlights tasks marked with a promise to pay in full."></a>
+              <a href="assets/unify/luat-to-mau.webp" target="_blank" rel="noopener"><img src="assets/unify/luat-to-mau.webp" loading="lazy" decoding="async" width="1400" height="365" alt="Màn hình cấu hình quy tắc tô màu cho nhiệm vụ có kết quả hứa trả toàn bộ." data-alt-vi="Màn hình cấu hình quy tắc tô màu cho nhiệm vụ có kết quả hứa trả toàn bộ." data-alt-en="The color rule highlights tasks marked with a promise to pay in full."></a>
               <figcaption><span data-l="vi">Luật tô màu nhiệm vụ</span><span data-l="en">Task color rules</span></figcaption>
             </figure>
             <figure class="unify-shot">
-              <a href="/assets/unify/cam-nang-nhac-no.webp" target="_blank" rel="noopener"><img src="/assets/unify/cam-nang-nhac-no.webp" loading="lazy" decoding="async" width="1400" height="575" alt="Cẩm nang nhắc nợ trong trình soạn thảo hiển thị hướng dẫn gọi và gợi ý trả lời nhanh." data-alt-vi="Cẩm nang nhắc nợ trong trình soạn thảo hiển thị hướng dẫn gọi và gợi ý trả lời nhanh." data-alt-en="The payment reminder guide in the editor shows calling guidelines and suggested quick replies."></a>
+              <a href="assets/unify/cam-nang-nhac-no.webp" target="_blank" rel="noopener"><img src="assets/unify/cam-nang-nhac-no.webp" loading="lazy" decoding="async" width="1400" height="575" alt="Cẩm nang nhắc nợ trong trình soạn thảo hiển thị hướng dẫn gọi và gợi ý trả lời nhanh." data-alt-vi="Cẩm nang nhắc nợ trong trình soạn thảo hiển thị hướng dẫn gọi và gợi ý trả lời nhanh." data-alt-en="The payment reminder guide in the editor shows calling guidelines and suggested quick replies."></a>
               <figcaption><span data-l="vi">Cẩm nang nhắc nợ</span><span data-l="en">Payment reminder guide</span></figcaption>
             </figure>
             <figure class="unify-shot">
-              <a href="/assets/unify/chi-so-dieu-hanh.webp" target="_blank" rel="noopener"><img src="/assets/unify/chi-so-dieu-hanh.webp" loading="lazy" decoding="async" width="1400" height="1111" alt="Bảng tham chiếu liệt kê các chỉ số theo dõi thu hồi nợ và bán chéo." data-alt-vi="Bảng tham chiếu liệt kê các chỉ số theo dõi thu hồi nợ và bán chéo." data-alt-en="The reference table lists monitoring metrics for debt collection and cross-selling."></a>
+              <a href="assets/unify/chi-so-dieu-hanh.webp" target="_blank" rel="noopener"><img src="assets/unify/chi-so-dieu-hanh.webp" loading="lazy" decoding="async" width="1400" height="1111" alt="Bảng tham chiếu liệt kê các chỉ số theo dõi thu hồi nợ và bán chéo." data-alt-vi="Bảng tham chiếu liệt kê các chỉ số theo dõi thu hồi nợ và bán chéo." data-alt-en="The reference table lists monitoring metrics for debt collection and cross-selling."></a>
               <figcaption><span data-l="vi">KPI tham chiếu</span><span data-l="en">Reference KPIs</span><span data-l="vi" class="shot-demo">Dữ liệu minh hoạ</span><span data-l="en" class="shot-demo">Demo data</span></figcaption>
             </figure>
           </div>
@@ -786,51 +640,51 @@ html:has(.shot-dialog[open]) { overflow: hidden; }
           <h3><span data-l="vi">Giao diện Unify CRM</span><span data-l="en">Unify CRM screens</span></h3>
           <div class="unify-thumbs">
             <figure class="unify-shot">
-              <a href="/assets/unify-crm/danh-sach-ticket.webp" target="_blank" rel="noopener"><img src="/assets/unify-crm/danh-sach-ticket.webp" loading="lazy" decoding="async" width="1400" height="836" alt="Danh sách ticket Unify CRM với cột chủ đề, trạng thái và bộ lọc ngày" data-alt-vi="Danh sách ticket Unify CRM với cột chủ đề, trạng thái và bộ lọc ngày" data-alt-en="Unify CRM ticket list with subject and status columns and a date filter"></a>
+              <a href="assets/unify-crm/danh-sach-ticket.webp" target="_blank" rel="noopener"><img src="assets/unify-crm/danh-sach-ticket.webp" loading="lazy" decoding="async" width="1400" height="836" alt="Danh sách ticket Unify CRM với cột chủ đề, trạng thái và bộ lọc ngày" data-alt-vi="Danh sách ticket Unify CRM với cột chủ đề, trạng thái và bộ lọc ngày" data-alt-en="Unify CRM ticket list with subject and status columns and a date filter"></a>
               <figcaption><span data-l="vi">Danh sách ticket</span><span data-l="en">Ticket list</span><span data-l="vi" class="shot-demo">Dữ liệu minh hoạ</span><span data-l="en" class="shot-demo">Demo data</span></figcaption>
             </figure>
             <figure class="unify-shot">
-              <a href="/assets/unify-crm/chi-tiet-ticket.webp" target="_blank" rel="noopener"><img src="/assets/unify-crm/chi-tiet-ticket.webp" loading="lazy" decoding="async" width="1400" height="836" alt="Chi tiết ticket Unify CRM với trạng thái, khối SLA, nhật ký và tab Email" data-alt-vi="Chi tiết ticket Unify CRM với trạng thái, khối SLA, nhật ký và tab Email" data-alt-en="Unify CRM ticket detail with status, SLA section, activity log, and Email tab"></a>
+              <a href="assets/unify-crm/chi-tiet-ticket.webp" target="_blank" rel="noopener"><img src="assets/unify-crm/chi-tiet-ticket.webp" loading="lazy" decoding="async" width="1400" height="836" alt="Chi tiết ticket Unify CRM với trạng thái, khối SLA, nhật ký và tab Email" data-alt-vi="Chi tiết ticket Unify CRM với trạng thái, khối SLA, nhật ký và tab Email" data-alt-en="Unify CRM ticket detail with status, SLA section, activity log, and Email tab"></a>
               <figcaption><span data-l="vi">Chi tiết ticket</span><span data-l="en">Ticket details</span><span data-l="vi" class="shot-demo">Dữ liệu minh hoạ</span><span data-l="en" class="shot-demo">Demo data</span></figcaption>
             </figure>
             <figure class="unify-shot">
-              <a href="/assets/unify-crm/danh-sach-khach-hang.webp" target="_blank" rel="noopener"><img src="/assets/unify-crm/danh-sach-khach-hang.webp" loading="lazy" decoding="async" width="1400" height="836" alt="Danh sách Contacts trong Unify CRM với mã, tên và thông tin liên hệ đã che" data-alt-vi="Danh sách Contacts trong Unify CRM với mã, tên và thông tin liên hệ đã che" data-alt-en="Unify CRM Contacts list with contact IDs, names, and contact details redacted"></a>
+              <a href="assets/unify-crm/danh-sach-khach-hang.webp" target="_blank" rel="noopener"><img src="assets/unify-crm/danh-sach-khach-hang.webp" loading="lazy" decoding="async" width="1400" height="836" alt="Danh sách Contacts trong Unify CRM với mã, tên và thông tin liên hệ đã che" data-alt-vi="Danh sách Contacts trong Unify CRM với mã, tên và thông tin liên hệ đã che" data-alt-en="Unify CRM Contacts list with contact IDs, names, and contact details redacted"></a>
               <figcaption><span data-l="vi">Danh sách khách hàng</span><span data-l="en">Customer list</span><span data-l="vi" class="shot-demo">Dữ liệu minh hoạ</span><span data-l="en" class="shot-demo">Demo data</span></figcaption>
             </figure>
             <figure class="unify-shot">
-              <a href="/assets/unify-crm/ho-so-nguoi-dung.webp" target="_blank" rel="noopener"><img src="/assets/unify-crm/ho-so-nguoi-dung.webp" loading="lazy" decoding="async" width="1400" height="836" alt="Cấu hình profile Unify CRM với bảng quyền theo đối tượng và nút mở quyền theo trường" data-alt-vi="Cấu hình profile Unify CRM với bảng quyền theo đối tượng và nút mở quyền theo trường" data-alt-en="Unify CRM profile settings with an object permissions table and controls to open field permissions"></a>
+              <a href="assets/unify-crm/ho-so-nguoi-dung.webp" target="_blank" rel="noopener"><img src="assets/unify-crm/ho-so-nguoi-dung.webp" loading="lazy" decoding="async" width="1400" height="836" alt="Cấu hình profile Unify CRM với bảng quyền theo đối tượng và nút mở quyền theo trường" data-alt-vi="Cấu hình profile Unify CRM với bảng quyền theo đối tượng và nút mở quyền theo trường" data-alt-en="Unify CRM profile settings with an object permissions table and controls to open field permissions"></a>
               <figcaption><span data-l="vi">Quyền theo profile</span><span data-l="en">Profile permissions</span><span data-l="vi" class="shot-demo">Dữ liệu minh hoạ</span><span data-l="en" class="shot-demo">Demo data</span></figcaption>
             </figure>
             <figure class="unify-shot">
-              <a href="/assets/unify-crm/cay-vai-tro.webp" target="_blank" rel="noopener"><img src="/assets/unify-crm/cay-vai-tro.webp" loading="lazy" decoding="async" width="1400" height="836" alt="Cây vai trò Unify CRM với nhãn phạm vi xem bản ghi bên cạnh mỗi vai trò" data-alt-vi="Cây vai trò Unify CRM với nhãn phạm vi xem bản ghi bên cạnh mỗi vai trò" data-alt-en="Unify CRM role hierarchy with record visibility labels beside each role"></a>
+              <a href="assets/unify-crm/cay-vai-tro.webp" target="_blank" rel="noopener"><img src="assets/unify-crm/cay-vai-tro.webp" loading="lazy" decoding="async" width="1400" height="836" alt="Cây vai trò Unify CRM với nhãn phạm vi xem bản ghi bên cạnh mỗi vai trò" data-alt-vi="Cây vai trò Unify CRM với nhãn phạm vi xem bản ghi bên cạnh mỗi vai trò" data-alt-en="Unify CRM role hierarchy with record visibility labels beside each role"></a>
               <figcaption><span data-l="vi">Cây vai trò</span><span data-l="en">Role hierarchy</span><span data-l="vi" class="shot-demo">Dữ liệu minh hoạ</span><span data-l="en" class="shot-demo">Demo data</span></figcaption>
             </figure>
             <figure class="unify-shot">
-              <a href="/assets/unify-crm/nhom-nguoi-dung.webp" target="_blank" rel="noopener"><img src="/assets/unify-crm/nhom-nguoi-dung.webp" loading="lazy" decoding="async" width="1400" height="836" alt="Cài đặt nhóm Unify CRM với tùy chọn hàng đợi email và bảng thành viên" data-alt-vi="Cài đặt nhóm Unify CRM với tùy chọn hàng đợi email và bảng thành viên" data-alt-en="Unify CRM group settings with the email queue option and member table"></a>
+              <a href="assets/unify-crm/nhom-nguoi-dung.webp" target="_blank" rel="noopener"><img src="assets/unify-crm/nhom-nguoi-dung.webp" loading="lazy" decoding="async" width="1400" height="836" alt="Cài đặt nhóm Unify CRM với tùy chọn hàng đợi email và bảng thành viên" data-alt-vi="Cài đặt nhóm Unify CRM với tùy chọn hàng đợi email và bảng thành viên" data-alt-en="Unify CRM group settings with the email queue option and member table"></a>
               <figcaption><span data-l="vi">Nhóm người dùng</span><span data-l="en">User groups</span><span data-l="vi" class="shot-demo">Dữ liệu minh hoạ</span><span data-l="en" class="shot-demo">Demo data</span></figcaption>
             </figure>
             <figure class="unify-shot">
-              <a href="/assets/unify-crm/quy-tac-chia-se-du-lieu.webp" target="_blank" rel="noopener"><img src="/assets/unify-crm/quy-tac-chia-se-du-lieu.webp" loading="lazy" decoding="async" width="1400" height="836" alt="Quy tắc chia sẻ dữ liệu Unify CRM cấp quyền xem và sửa cho một nhóm" data-alt-vi="Quy tắc chia sẻ dữ liệu Unify CRM cấp quyền xem và sửa cho một nhóm" data-alt-en="Unify CRM data sharing rule granting a group view and edit access"></a>
+              <a href="assets/unify-crm/quy-tac-chia-se-du-lieu.webp" target="_blank" rel="noopener"><img src="assets/unify-crm/quy-tac-chia-se-du-lieu.webp" loading="lazy" decoding="async" width="1400" height="836" alt="Quy tắc chia sẻ dữ liệu Unify CRM cấp quyền xem và sửa cho một nhóm" data-alt-vi="Quy tắc chia sẻ dữ liệu Unify CRM cấp quyền xem và sửa cho một nhóm" data-alt-en="Unify CRM data sharing rule granting a group view and edit access"></a>
               <figcaption><span data-l="vi">Chia sẻ dữ liệu</span><span data-l="en">Data sharing</span><span data-l="vi" class="shot-demo">Dữ liệu minh hoạ</span><span data-l="en" class="shot-demo">Demo data</span></figcaption>
             </figure>
             <figure class="unify-shot">
-              <a href="/assets/unify-crm/danh-sach-sla.webp" target="_blank" rel="noopener"><img src="/assets/unify-crm/danh-sach-sla.webp" loading="lazy" decoding="async" width="1400" height="835" alt="Danh sách SLA cho ticket với công tắc kích hoạt, gửi thông báo và loại lịch" data-alt-vi="Danh sách SLA cho ticket với công tắc kích hoạt, gửi thông báo và loại lịch" data-alt-en="Ticket SLA list with activation and notification toggles and schedule types"></a>
+              <a href="assets/unify-crm/danh-sach-sla.webp" target="_blank" rel="noopener"><img src="assets/unify-crm/danh-sach-sla.webp" loading="lazy" decoding="async" width="1400" height="835" alt="Danh sách SLA cho ticket với công tắc kích hoạt, gửi thông báo và loại lịch" data-alt-vi="Danh sách SLA cho ticket với công tắc kích hoạt, gửi thông báo và loại lịch" data-alt-en="Ticket SLA list with activation and notification toggles and schedule types"></a>
               <figcaption><span data-l="vi">Danh sách SLA</span><span data-l="en">SLA list</span><span data-l="vi" class="shot-demo">Dữ liệu minh hoạ</span><span data-l="en" class="shot-demo">Demo data</span></figcaption>
             </figure>
             <figure class="unify-shot">
-              <a href="/assets/unify-crm/danh-sach-quy-trinh.webp" target="_blank" rel="noopener"><img src="/assets/unify-crm/danh-sach-quy-trinh.webp" loading="lazy" decoding="async" width="1400" height="835" alt="Danh sách quy trình tự động với các cột đối tượng, sự kiện kích hoạt và trạng thái" data-alt-vi="Danh sách quy trình tự động với các cột đối tượng, sự kiện kích hoạt và trạng thái" data-alt-en="Automation workflow list with object, trigger event, and activation status columns"></a>
+              <a href="assets/unify-crm/danh-sach-quy-trinh.webp" target="_blank" rel="noopener"><img src="assets/unify-crm/danh-sach-quy-trinh.webp" loading="lazy" decoding="async" width="1400" height="835" alt="Danh sách quy trình tự động với các cột đối tượng, sự kiện kích hoạt và trạng thái" data-alt-vi="Danh sách quy trình tự động với các cột đối tượng, sự kiện kích hoạt và trạng thái" data-alt-en="Automation workflow list with object, trigger event, and activation status columns"></a>
               <figcaption><span data-l="vi">Quy trình tự động</span><span data-l="en">Automated workflows</span><span data-l="vi" class="shot-demo">Dữ liệu minh hoạ</span><span data-l="en" class="shot-demo">Demo data</span></figcaption>
             </figure>
             <figure class="unify-shot">
-              <a href="/assets/unify-crm/quy-tac-trung-khach-hang.webp" target="_blank" rel="noopener"><img src="/assets/unify-crm/quy-tac-trung-khach-hang.webp" loading="lazy" decoding="async" width="1400" height="835" alt="Cấu hình kiểm trùng khách hàng với nhóm điều kiện và cách xử lý khi phát hiện bản ghi trùng" data-alt-vi="Cấu hình kiểm trùng khách hàng với nhóm điều kiện và cách xử lý khi phát hiện bản ghi trùng" data-alt-en="Customer duplicate-check settings showing condition groups and how duplicate records are handled"></a>
+              <a href="assets/unify-crm/quy-tac-trung-khach-hang.webp" target="_blank" rel="noopener"><img src="assets/unify-crm/quy-tac-trung-khach-hang.webp" loading="lazy" decoding="async" width="1400" height="835" alt="Cấu hình kiểm trùng khách hàng với nhóm điều kiện và cách xử lý khi phát hiện bản ghi trùng" data-alt-vi="Cấu hình kiểm trùng khách hàng với nhóm điều kiện và cách xử lý khi phát hiện bản ghi trùng" data-alt-en="Customer duplicate-check settings showing condition groups and how duplicate records are handled"></a>
               <figcaption><span data-l="vi">Kiểm trùng khách hàng</span><span data-l="en">Customer duplicate checks</span><span data-l="vi" class="shot-demo">Dữ liệu minh hoạ</span><span data-l="en" class="shot-demo">Demo data</span></figcaption>
             </figure>
             <figure class="unify-shot">
-              <a href="/assets/unify-crm/dashboard-khieu-nai-va-tra-soat.webp" target="_blank" rel="noopener"><img src="/assets/unify-crm/dashboard-khieu-nai-va-tra-soat.webp" loading="lazy" decoding="async" width="1400" height="836" alt="Dashboard khiếu nại và tra soát với thẻ SLA, CSAT và biểu đồ kết quả, dùng dữ liệu minh hoạ" data-alt-vi="Dashboard khiếu nại và tra soát với thẻ SLA, CSAT và biểu đồ kết quả, dùng dữ liệu minh hoạ" data-alt-en="Complaints and transaction inquiries dashboard with SLA and CSAT cards and a resolution chart, using sample data"></a>
+              <a href="assets/unify-crm/dashboard-khieu-nai-va-tra-soat.webp" target="_blank" rel="noopener"><img src="assets/unify-crm/dashboard-khieu-nai-va-tra-soat.webp" loading="lazy" decoding="async" width="1400" height="836" alt="Dashboard khiếu nại và tra soát với thẻ SLA, CSAT và biểu đồ kết quả, dùng dữ liệu minh hoạ" data-alt-vi="Dashboard khiếu nại và tra soát với thẻ SLA, CSAT và biểu đồ kết quả, dùng dữ liệu minh hoạ" data-alt-en="Complaints and transaction inquiries dashboard with SLA and CSAT cards and a resolution chart, using sample data"></a>
               <figcaption><span data-l="vi">Dashboard khiếu nại và tra soát</span><span data-l="en">Complaints and transaction inquiries dashboard</span><span data-l="vi" class="shot-demo">Dữ liệu minh hoạ</span><span data-l="en" class="shot-demo">Demo data</span></figcaption>
             </figure>
             <figure class="unify-shot">
-              <a href="/assets/unify-crm/cau-hinh-popup-cuoc-goi.webp" target="_blank" rel="noopener"><img src="/assets/unify-crm/cau-hinh-popup-cuoc-goi.webp" loading="lazy" decoding="async" width="1400" height="836" alt="Cấu hình thời điểm mở popup và các thẻ Popup gọi vào, Gọi ra và ghi nhận, Gắn tự động" data-alt-vi="Cấu hình thời điểm mở popup và các thẻ Popup gọi vào, Gọi ra và ghi nhận, Gắn tự động" data-alt-en="Call popup timing settings and tabs for inbound popups, outbound calls and logging, and automatic linking"></a>
+              <a href="assets/unify-crm/cau-hinh-popup-cuoc-goi.webp" target="_blank" rel="noopener"><img src="assets/unify-crm/cau-hinh-popup-cuoc-goi.webp" loading="lazy" decoding="async" width="1400" height="836" alt="Cấu hình thời điểm mở popup và các thẻ Popup gọi vào, Gọi ra và ghi nhận, Gắn tự động" data-alt-vi="Cấu hình thời điểm mở popup và các thẻ Popup gọi vào, Gọi ra và ghi nhận, Gắn tự động" data-alt-en="Call popup timing settings and tabs for inbound popups, outbound calls and logging, and automatic linking"></a>
               <figcaption><span data-l="vi">Cấu hình popup cuộc gọi</span><span data-l="en">Call popup settings</span><span data-l="vi" class="shot-demo">Dữ liệu minh hoạ</span><span data-l="en" class="shot-demo">Demo data</span></figcaption>
             </figure>
           </div>
@@ -943,9 +797,6 @@ html:has(.shot-dialog[open]) { overflow: hidden; }
 
 <script>
 const D = {
-  cc:{vi:["Contact Center","Tổng đài đa kênh hợp nhất thoại, chat, email và mạng xã hội trên một nền tảng, định tuyến thông minh đến đúng điện thoại viên."],
-      en:["Contact Center","An omnichannel contact center that unifies voice, chat, email and social media on one platform, with smart routing to the right agent."],
-      p:"Unify Contact Center, Unify Chat, Smart Routing", r:"Cisco"},
   crm:{
     vi:["Unify CRM","Quản lý yêu cầu dịch vụ và hồ sơ khách hàng.",[
       ["Ticket","Lọc theo ngày tạo. Xem trạng thái, người phụ trách, nhật ký và email trong chi tiết ticket."],
@@ -965,35 +816,22 @@ const D = {
       ["Service channels","Connect telephony and chat, set rules for creating tickets from email, and configure call popups to show customer details and open tickets."],
       ["Reporting and dashboards","Build list, summary or matrix reports. Combine them on dashboards with time filters and prior-period comparisons."]
     ]],
-    p:"Unify CRM for Sales, Unify CRM for Service", r:""},
-  wfm:{vi:["WFM & QM","Lập lịch, theo dõi hiệu suất nhân sự Contact Center và giám sát chất lượng cuộc gọi tự động bằng AI."],
-       en:["WFM & QM","Scheduling and performance tracking for contact center staff, plus AI-driven call quality monitoring."],
-       p:"Workforce Management, Quality Management", r:"Calabrio"},
+    p:"Unify CRM for Sales, Unify CRM for Service"},
   finance:{vi:["Unify Campaign","Điều phối gọi ra quy mô lớn cho telesales, chăm sóc và thu hồi nợ, kết hợp SMS, Email và Zalo kích hoạt theo hành vi. Cùng một nền tảng kết nối bán khoản vay mới, bán chéo cho khách hiện hữu và nhắc nợ, thu hồi. Hệ thống phân luồng theo số ngày quá hạn, tự tạo tác vụ kèm thông tin khách hàng ở chiến dịch đích khi đủ điều kiện."],
            en:["Unify Campaign","Coordinate large-scale outbound calls for telesales, customer care and collections with behavior-triggered SMS, email and Zalo. One platform connects new loan sales, cross-selling to existing customers, and reminders and collections. It routes accounts by days past due and creates tasks with customer details in the destination campaign when rules are met."],
-           p:"Unify Campaign", r:""},
-  ai:{vi:["AI","Chatbot, Voicebot và trợ lý AI cho điện thoại viên; tự động hóa chăm sóc và dự báo hành vi khách hàng."],
-      en:["AI","Chatbots, voicebots and an AI assistant for agents; automated customer care and predictive customer analytics."],
-      p:"Chatbot/Voicebot, AI Assistant, AI & Automation Layer, Predictive Analytics", r:""},
-  int:{vi:["Data & Integration","Hợp nhất dữ liệu khách hàng và kết nối với hệ thống sẵn có: tổng đài Cisco, Genesys, Avaya, CRM, ERP và các AI engine."],
-       en:["Data & Integration","Unified customer data, connected to existing systems: Cisco, Genesys and Avaya contact centers, CRM, ERP and AI engines."],
-       p:"Customer Data Platform (CDP), API tích hợp", r:""},
-  sup:{vi:["Support & Maintenance","Đồng hành sau go-live: vận hành, bảo trì, gia hạn license và xử lý sự cố cùng khách hàng, trên mô hình Cloud, On-Premise hoặc Private Cloud."],
-       en:["Support & Maintenance","Staying on after go-live: operations, maintenance, license renewals and incident handling, on Cloud, On-Premise or Private Cloud."],
-       p:"", r:""}
+           p:"Unify Campaign"}
 };
 const TITLE={vi:"Trương Mạnh Tùng — Account Manager, giải pháp Contact Center cho BFSI",
              en:"Truong Manh Tung — Account Manager, Contact Center solutions for BFSI"};
 const root=document.documentElement;
 const nodes=[...document.querySelectorAll('.node')], panel=document.getElementById('detail');
-const diagrams=[...document.querySelectorAll('.gd-diagram')];
 const solutionPanel=document.getElementById('solution-panel');
 const unifyDiagrams=document.querySelector('.unify-diagrams');
 const galleries=[...solutionPanel.querySelectorAll('[data-gallery]')];
 const unifyControls=document.querySelector('.unify-controls');
 const unifyTabs=[...unifyControls.querySelectorAll('[role="tab"]')];
 const unifyFlows=[...unifyDiagrams.querySelectorAll('[data-unify-flow]')];
-let cur='cc';
+let cur='crm';
 function lang(){return root.dataset.lang==='en'?'en':'vi'}
 function pick(k){
   cur=k;
@@ -1003,21 +841,22 @@ function pick(k){
   unifyDiagrams.hidden=k!=='finance';
   galleries.forEach(gallery=>{gallery.hidden=gallery.dataset.gallery!==k});
   solutionPanel.classList.toggle('has-gallery',galleries.some(gallery=>!gallery.hidden));
-  const d=D[k], L=lang(), t=d[L];
-  diagrams.forEach(svg=>{
-    svg.toggleAttribute('hidden', svg.dataset.solution!==k);
-    svg.setAttribute('aria-labelledby', svg.querySelector('title[data-l="'+L+'"]').id);
-    svg.setAttribute('aria-describedby', svg.querySelector('desc[data-l="'+L+'"]').id);
-  });
+  const L=lang();
   unifyControls.setAttribute('aria-label',L==='en'?'Unify Campaign diagrams':'Sơ đồ Unify Campaign');
   unifyFlows.forEach(flow=>{
     flow.setAttribute('aria-labelledby',flow.querySelector('h4[data-l="'+L+'"]').id);
     flow.setAttribute('aria-describedby',flow.querySelector('.unify-description[data-l="'+L+'"]').id);
   });
-  const lp=L==='en'?'BaseBS products: ':'Sản phẩm BaseBS: ', lr=L==='en'?'Partner platforms: ':'Nền tảng đối tác: ';
-  let pr=d.p; if(L==='en') pr=pr.replace('API tích hợp','integration APIs');
+
+  const d=D[k];
+  if (!d){
+    const name=selected.querySelector('[data-l="'+L+'"]').textContent;
+    panel.innerHTML='<h3>'+name+'</h3><p class="solution-status"><span data-l="vi">Đang xuất bản</span><span data-l="en">Coming soon</span></p>';
+    return;
+  }
+  const t=d[L], lp=L==='en'?'BaseBS products: ':'Sản phẩm BaseBS: ';
   const features=t[2]?'<ul class="detail-features">'+t[2].map(([label,text])=>'<li><strong>'+label+'</strong> — '+text+'</li>').join('')+'</ul>':'';
-  panel.innerHTML='<h3>'+t[0]+'</h3><p>'+t[1]+'</p>'+features+(pr?'<p class="tech">'+lp+pr+'</p>':'')+(d.r?'<p class="tech">'+lr+d.r+'</p>':'');
+  panel.innerHTML='<h3>'+t[0]+'</h3><p>'+t[1]+'</p>'+features+'<p class="tech">'+lp+d.p+'</p>';
 }
 function setLang(l){
   root.dataset.lang=l; root.lang=l; document.title=TITLE[l];
@@ -1065,6 +904,26 @@ bindTabs(unifyTabs,pickFlow);
 pickFlow(unifyTabs[0]);
 unifyControls.hidden=false;
 setLang('vi');
+
+if (location.hash==='#giai-phap'){
+  document.addEventListener('DOMContentLoaded',()=>{
+    if (location.hash!=='#giai-phap') return;
+    const section=document.getElementById('giai-phap');
+    section.scrollIntoView({behavior:'instant'});
+    const topics=document.querySelector('[data-topic-grid]');
+    if (!topics || topics.childElementCount) return;
+
+    // The topic grid above this anchor grows when the blog index arrives.
+    const initialScroll=window.scrollY;
+    const observer=new MutationObserver(()=>{
+      observer.disconnect();
+      if (location.hash==='#giai-phap' && window.scrollY===initialScroll){
+        section.scrollIntoView({behavior:'instant'});
+      }
+    });
+    observer.observe(topics,{childList:true});
+  },{once:true});
+}
 </script>
 <script>
 if ('IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
