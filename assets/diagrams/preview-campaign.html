@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="vi" data-lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Xem thử hình chiến dịch</title>
+  <style>
+    * { box-sizing: border-box; }
+    html[data-lang="vi"] [data-l="en"], html[data-lang="en"] [data-l="vi"] { display: none !important; }
+    body {
+      margin: 0;
+      background: #f4f7fa;
+      color: #10243a;
+      font-family: "Be Vietnam Pro", system-ui, sans-serif;
+      --diagram-bg: #f4f7fa;
+      --diagram-surface: #fff;
+      --diagram-ink: #10243a;
+      --diagram-muted: #455972;
+      --diagram-line: #c9d7e2;
+      --diagram-accent: #09675f;
+      --diagram-accent-soft: #ddf2ed;
+    }
+    main { max-width: 1136px; padding: 26px 16px; margin-inline: auto; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
+    h1 { margin: 0; font-size: clamp(22px, 4vw, 30px); }
+    .language { display: flex; gap: 6px; }
+    button {
+      min-width: 48px;
+      min-height: 48px;
+      border: 1px solid #09675f;
+      border-radius: 10px;
+      background: #fff;
+      color: #09675f;
+      font: inherit;
+      cursor: pointer;
+    }
+    button[aria-pressed="true"] { background: #09675f; color: #fff; }
+    button:focus-visible { outline: 2px solid #09675f; outline-offset: 3px; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 328px), 1fr)); gap: 16px; align-items: start; }
+    figure { margin: 0; min-width: 0; border-radius: 20px; box-shadow: 0 0 0 1px #c9d7e2; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1><span data-l="vi">Xem thử hình chiến dịch</span><span data-l="en">Campaign artwork preview</span></h1>
+      <div class="language">
+        <button type="button" lang="vi" data-set="vi" aria-pressed="true">VI</button>
+        <button type="button" lang="en" data-set="en" aria-pressed="false">EN</button>
+      </div>
+    </header>
+    <div class="gallery">
+      <!-- Inline copies let the preview switch SVG labels when opened from disk. -->
+      <figure>
+        <svg xmlns="http://www.w3.org/2000/svg" class="campaign-art" viewBox="0 0 320 555" width="100%"
+             role="img" aria-labelledby="uc-cross-sell-flow-title-vi" aria-describedby="uc-cross-sell-flow-desc-vi"
+             style="display:block;height:auto;font-family:var(--diagram-font,'Be Vietnam Pro',system-ui,sans-serif)">
+          <title id="uc-cross-sell-flow-title-vi" data-l="vi" xml:lang="vi">Luồng bán chéo</title>
+          <title id="uc-cross-sell-flow-title-en" data-l="en" xml:lang="en">Cross-sell flow</title>
+          <desc id="uc-cross-sell-flow-desc-vi" data-l="vi" xml:lang="vi">Bốn bước từ chọn khách đủ điều kiện, gọi tư vấn và gửi link eKYC đến nhắc sau 24 giờ nếu chưa xác minh. Cần đối chiếu nguồn cho điều kiện gọi tiếp thị.</desc>
+          <desc id="uc-cross-sell-flow-desc-en" data-l="en" xml:lang="en">Four steps cover customer selection, the sales call, the eKYC link and a reminder after 24 hours if verification is incomplete. Verify outbound calling rules against their sources.</desc>
+          <style>
+            .campaign-art:root[data-lang="en"] text[data-l="vi"],
+            .campaign-art:root:not([data-lang="en"]) text[data-l="en"]{display:none}
+            .campaign-art .field{fill:var(--diagram-bg,#f4f7fa)}
+            .campaign-art .card{fill:var(--diagram-surface,#fff);stroke:var(--diagram-line,#c9d7e2)}
+            .campaign-art .soft{fill:var(--diagram-accent-soft,#ddf2ed);stroke:var(--diagram-accent,#09675f)}
+            .campaign-art .wire,.campaign-art .icon{fill:none;stroke:var(--diagram-accent,#09675f);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+            .campaign-art .hairline{fill:none;stroke:var(--diagram-line,#c9d7e2);stroke-linecap:round}
+            .campaign-art .placeholder{fill:none;stroke:var(--diagram-placeholder,#c0cad4);stroke-width:5;stroke-linecap:round}
+            .campaign-art .heading,.campaign-art .label{fill:var(--diagram-ink,#10243a);font-weight:700}
+            .campaign-art .heading{font-size:19px}
+            .campaign-art .label{font-size:15px}
+            .campaign-art .body{fill:var(--diagram-muted,#455972);font-size:14px}
+            .campaign-art .tag{fill:var(--diagram-accent,#09675f);font-size:14px;font-weight:600}
+          </style>
+          <rect x="0" y="0" width="320" height="555" rx="20" class="field"/>
+          <text x="20" y="34" class="heading" data-l="vi">Luồng bán chéo</text>
+          <text x="20" y="34" class="heading" data-l="en">Cross-sell flow</text>
+          <path d="M160 152v12m-4-5 4 5 4-5M160 319v14m-4-5 4 5 4-5M160 412v14m-4-5 4 5 4-5" class="wire"/>
+          <rect x="16" y="52" width="288" height="100" rx="12" class="card"/>
+          <text x="32" y="79" class="label" data-l="vi">Chọn khách hàng</text>
+          <text x="32" y="79" class="label" data-l="en">Select customers</text>
+          <text x="32" y="101" class="body" data-l="vi">Phân khúc A–D, trả đúng hạn,<tspan x="32" dy="21">có hạn mức duyệt trước và</tspan><tspan x="32" dy="21">đã đồng ý nhận tiếp thị.</tspan></text>
+          <text x="32" y="101" class="body" data-l="en">Segments A–D, on-time payers<tspan x="32" dy="21">with a preapproved limit and</tspan><tspan x="32" dy="21">prior marketing consent.</tspan></text>
+          <rect x="16" y="164" width="288" height="155" rx="12" class="card"/>
+          <text x="32" y="191" class="label" data-l="vi">Gọi tư vấn</text>
+          <text x="32" y="191" class="label" data-l="en">Call to discuss the offer</text>
+          <text x="32" y="213" class="body" data-l="vi">08:00–17:00 · Tối đa 1 cuộc<tspan x="32" dy="21">mỗi số điện thoại/ngày.</tspan><tspan x="32" dy="21">Xưng danh, xin phép tiếp tục</tspan><tspan x="32" dy="21">và thông báo ghi âm.</tspan><tspan x="32" dy="21">Nếu từ chối, đánh dấu không gọi.</tspan></text>
+          <text x="32" y="213" class="body" data-l="en">08:00–17:00 · Up to 1 call<tspan x="32" dy="21">per phone number per day.</tspan><tspan x="32" dy="21">Identify yourself, ask to proceed</tspan><tspan x="32" dy="21">and disclose call recording.</tspan><tspan x="32" dy="21">If declined, mark as do not call.</tspan></text>
+          <rect x="16" y="333" width="288" height="79" rx="12" class="card"/>
+          <text x="32" y="360" class="label" data-l="vi">Gửi link đăng ký</text>
+          <text x="32" y="360" class="label" data-l="en">Send the application link</text>
+          <text x="32" y="382" class="body" data-l="vi">Khách đăng ký và xác minh<tspan x="32" dy="21">danh tính qua link eKYC.</tspan></text>
+          <text x="32" y="382" class="body" data-l="en">Customers apply and verify their<tspan x="32" dy="21">identity via the eKYC link.</tspan></text>
+          <rect x="16" y="426" width="288" height="83" rx="12" class="card"/>
+          <text x="32" y="453" class="label" data-l="vi">Theo dõi hồ sơ</text>
+          <text x="32" y="453" class="label" data-l="en">Track the application</text>
+          <text x="32" y="475" class="body" data-l="vi">Sau 24 giờ, gọi nhắc nếu khách<tspan x="32" dy="21">chưa hoàn tất eKYC.</tspan></text>
+          <text x="32" y="475" class="body" data-l="en">After 24 hours, call to remind<tspan x="32" dy="21">customers with incomplete eKYC.</tspan></text>
+          <text x="160" y="537" class="tag" data-l="vi" text-anchor="middle">CẦN ĐỐI CHIẾU NGUỒN</text>
+          <text x="160" y="537" class="tag" data-l="en" text-anchor="middle">VERIFY AGAINST SOURCES</text>
+        </svg>
+      </figure>
+      <figure>
+        <svg xmlns="http://www.w3.org/2000/svg" class="campaign-art" viewBox="0 0 320 571" width="100%"
+             role="img" aria-labelledby="uc-compliance-gates-title-vi" aria-describedby="uc-compliance-gates-desc-vi"
+             style="display:block;height:auto;font-family:var(--diagram-font,'Be Vietnam Pro',system-ui,sans-serif)">
+          <title id="uc-compliance-gates-title-vi" data-l="vi" xml:lang="vi">Quy định thành cấu hình</title>
+          <title id="uc-compliance-gates-title-en" data-l="en" xml:lang="en">Rules as system settings</title>
+          <desc id="uc-compliance-gates-desc-vi" data-l="vi" xml:lang="vi">Ba chốt kiểm soát bán chéo và các khóa dùng chung cho trần gọi, số điện thoại và dữ liệu khoản vay. Cần đối chiếu nguồn cho các quy định.</desc>
+          <desc id="uc-compliance-gates-desc-en" data-l="en" xml:lang="en">Three cross-sell gates and shared safeguards for call caps, phone numbers and loan data. Verify the rules against their sources.</desc>
+          <style>
+            .campaign-art:root[data-lang="en"] text[data-l="vi"],
+            .campaign-art:root:not([data-lang="en"]) text[data-l="en"]{display:none}
+            .campaign-art .field{fill:var(--diagram-bg,#f4f7fa)}
+            .campaign-art .card{fill:var(--diagram-surface,#fff);stroke:var(--diagram-line,#c9d7e2)}
+            .campaign-art .soft{fill:var(--diagram-accent-soft,#ddf2ed);stroke:var(--diagram-accent,#09675f)}
+            .campaign-art .wire,.campaign-art .icon{fill:none;stroke:var(--diagram-accent,#09675f);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+            .campaign-art .hairline{fill:none;stroke:var(--diagram-line,#c9d7e2);stroke-linecap:round}
+            .campaign-art .placeholder{fill:none;stroke:var(--diagram-placeholder,#c0cad4);stroke-width:5;stroke-linecap:round}
+            .campaign-art .heading,.campaign-art .label{fill:var(--diagram-ink,#10243a);font-weight:700}
+            .campaign-art .heading{font-size:19px}
+            .campaign-art .label{font-size:15px}
+            .campaign-art .body{fill:var(--diagram-muted,#455972);font-size:14px}
+            .campaign-art .tag{fill:var(--diagram-accent,#09675f);font-size:14px;font-weight:600}
+          </style>
+          <rect x="0" y="0" width="320" height="571" rx="20" class="field"/>
+          <text x="20" y="34" class="heading" data-l="vi">Quy định thành cấu hình</text>
+          <text x="20" y="34" class="heading" data-l="en">Rules as system settings</text>
+          <rect x="16" y="52" width="288" height="89" rx="12" class="card"/>
+          <circle cx="38" cy="77" r="10" class="soft"/>
+          <path d="M38 77m0-5v5l3 2" class="icon"/>
+          <text x="57" y="82" class="label" data-l="vi">Chặn cuộc gọi sai điều kiện</text>
+          <text x="57" y="82" class="label" data-l="en">Block ineligible calls</text>
+          <text x="57" y="104" class="body" data-l="vi">Chỉ gọi 08:00–17:00, tối đa<tspan x="57" dy="21">1 cuộc/số điện thoại/ngày.</tspan></text>
+          <text x="57" y="104" class="body" data-l="en">Call only 08:00–17:00, up to<tspan x="57" dy="21">1 call per phone number per day.</tspan></text>
+          <rect x="16" y="153" width="288" height="108" rx="12" class="card"/>
+          <circle cx="38" cy="178" r="10" class="soft"/>
+          <path d="M38 178m-4 0 3 3 5-6" class="icon"/>
+          <text x="57" y="183" class="label" data-l="vi">Bắt buộc xác nhận bảo hiểm</text>
+          <text x="57" y="183" class="label" data-l="en">Require insurance confirmation</text>
+          <text x="57" y="205" class="body" data-l="vi">Xác nhận đây là sản phẩm<tspan x="57" dy="21">của bên khác và khách hàng</tspan><tspan x="57" dy="21">tham gia tự nguyện.</tspan></text>
+          <text x="57" y="205" class="body" data-l="en">Confirm the product comes<tspan x="57" dy="21">from another provider and</tspan><tspan x="57" dy="21">participation is voluntary.</tspan></text>
+          <rect x="16" y="273" width="288" height="108" rx="12" class="card"/>
+          <circle cx="38" cy="298" r="10" class="soft"/>
+          <path d="M38 298m-4 4 8-8" class="icon"/>
+          <text x="57" y="303" class="label" data-l="vi">Chặn chào bảo hiểm</text>
+          <text x="57" y="303" class="label" data-l="en">Block insurance offers</text>
+          <text x="57" y="325" class="body" data-l="vi">Với bảo hiểm liên kết đầu tư,<tspan x="57" dy="21">chặn chào trong ±60 ngày</tspan><tspan x="57" dy="21">quanh ngày giải ngân.</tspan></text>
+          <text x="57" y="325" class="body" data-l="en">Block offers of investment-linked<tspan x="57" dy="21">insurance within ±60 days</tspan><tspan x="57" dy="21">of disbursement.</tspan></text>
+          <rect x="16" y="395" width="288" height="132" rx="12" class="soft"/>
+          <text x="31" y="423" class="label" data-l="vi">Khóa dùng chung</text>
+          <text x="31" y="423" class="label" data-l="en">Shared safeguards</text>
+          <text x="31" y="446" class="body" data-l="vi">Đếm theo khách, chung trần gọi<tspan x="31" dy="21">trong cả nhóm chiến dịch.</tspan></text>
+          <text x="31" y="446" class="body" data-l="en">Count per customer against one<tspan x="31" dy="21">cap across the campaign group.</tspan></text>
+          <text x="31" y="489" class="body" data-l="vi">Che số điện thoại.</text>
+          <text x="31" y="489" class="body" data-l="en">Mask phone numbers.</text>
+          <text x="31" y="511" class="body" data-l="vi">Khóa sửa dữ liệu khoản vay.</text>
+          <text x="31" y="511" class="body" data-l="en">Make loan data read-only.</text>
+          <text x="160" y="553" class="tag" data-l="vi" text-anchor="middle">CẦN ĐỐI CHIẾU NGUỒN</text>
+          <text x="160" y="553" class="tag" data-l="en" text-anchor="middle">VERIFY AGAINST SOURCES</text>
+        </svg>
+      </figure>
+      <figure>
+        <svg xmlns="http://www.w3.org/2000/svg" class="campaign-art" viewBox="0 0 320 564" width="100%"
+             role="img" aria-labelledby="uc-collection-script-title-vi" aria-describedby="uc-collection-script-desc-vi"
+             style="display:block;height:auto;font-family:var(--diagram-font,'Be Vietnam Pro',system-ui,sans-serif)">
+          <title id="uc-collection-script-title-vi" data-l="vi" xml:lang="vi">Kịch bản nhắc nợ</title>
+          <title id="uc-collection-script-title-en" data-l="en" xml:lang="en">Debt reminder script</title>
+          <desc id="uc-collection-script-desc-vi" data-l="vi" xml:lang="vi">Xác minh chủ hợp đồng trước khi trao đổi về khoản vay. Nếu người thân nghe máy, chỉ để lại lời nhắn. Với đúng người, xác nhận số tiền, ngày hẹn và kênh cho cam kết trả nợ. Hệ thống tự ghi kết quả.</desc>
+          <desc id="uc-collection-script-desc-en" data-l="en" xml:lang="en">Verify the contract holder before discussing the loan. Leave a message if a relative answers. With the contract holder, confirm the amount, date and channel for the promise to pay. Outcomes are logged automatically.</desc>
+          <style>
+            .campaign-art:root[data-lang="en"] text[data-l="vi"],
+            .campaign-art:root:not([data-lang="en"]) text[data-l="en"]{display:none}
+            .campaign-art .field{fill:var(--diagram-bg,#f4f7fa)}
+            .campaign-art .card{fill:var(--diagram-surface,#fff);stroke:var(--diagram-line,#c9d7e2)}
+            .campaign-art .soft{fill:var(--diagram-accent-soft,#ddf2ed);stroke:var(--diagram-accent,#09675f)}
+            .campaign-art .wire,.campaign-art .icon{fill:none;stroke:var(--diagram-accent,#09675f);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+            .campaign-art .hairline{fill:none;stroke:var(--diagram-line,#c9d7e2);stroke-linecap:round}
+            .campaign-art .placeholder{fill:none;stroke:var(--diagram-placeholder,#c0cad4);stroke-width:5;stroke-linecap:round}
+            .campaign-art .heading,.campaign-art .label{fill:var(--diagram-ink,#10243a);font-weight:700}
+            .campaign-art .heading{font-size:19px}
+            .campaign-art .label{font-size:15px}
+            .campaign-art .body{fill:var(--diagram-muted,#455972);font-size:14px}
+            .campaign-art .tag{fill:var(--diagram-accent,#09675f);font-size:14px;font-weight:600}
+          </style>
+          <rect x="0" y="0" width="320" height="564" rx="20" class="field"/>
+          <text x="20" y="34" class="heading" data-l="vi">Kịch bản nhắc nợ</text>
+          <text x="20" y="34" class="heading" data-l="en">Debt reminder script</text>
+          <path d="M160 128v14H24v161h17m-5-4 5 4-5 4M24 204h17m-5-4 5 4-5 4" class="wire"/>
+          <path d="M280 204h16v251H160v16m-4-5 4 5 4-5M160 428v27" class="wire"/>
+          <rect x="16" y="52" width="288" height="76" rx="12" class="soft"/>
+          <text x="31" y="80" class="label" data-l="vi">Xác minh đúng chủ hợp đồng</text>
+          <text x="31" y="80" class="label" data-l="en">Verify the contract holder</text>
+          <text x="31" y="103" class="body" data-l="vi">Xác minh trước khi nói về khoản vay.</text>
+          <text x="31" y="103" class="body" data-l="en">Verify before discussing the loan.</text>
+          <rect x="42" y="154" width="238" height="100" rx="12" class="card"/>
+          <text x="56" y="182" class="label" data-l="vi">Người thân nghe máy</text>
+          <text x="56" y="182" class="label" data-l="en">A relative answers</text>
+          <text x="56" y="205" class="body" data-l="vi">Chỉ để lại lời nhắn.<tspan x="56" dy="21">Giữ kín thông tin khoản nợ.</tspan></text>
+          <text x="56" y="205" class="body" data-l="en">Leave a message only.<tspan x="56" dy="21">Keep debt details private.</tspan></text>
+          <rect x="42" y="272" width="238" height="156" rx="12" class="card"/>
+          <text x="56" y="300" class="label" data-l="vi">Đúng chủ hợp đồng</text>
+          <text x="56" y="300" class="label" data-l="en">Contract holder answers</text>
+          <text x="56" y="322" class="body" data-l="vi">Trao đổi về khoản cần trả.</text>
+          <text x="56" y="322" class="body" data-l="en">Discuss the payment due.</text>
+          <path d="M56 336h210" class="hairline"/>
+          <text x="56" y="358" class="tag" data-l="vi">Chốt cam kết trả nợ (PTP)</text>
+          <text x="56" y="358" class="tag" data-l="en">Agree a promise to pay (PTP)</text>
+          <text x="56" y="381" class="body" data-l="vi">Số tiền · Ngày hẹn ≤ 7 ngày<tspan x="56" dy="21">Kênh thanh toán</tspan></text>
+          <text x="56" y="381" class="body" data-l="en">Amount · Due within 7 days<tspan x="56" dy="21">Payment channel</tspan></text>
+          <rect x="16" y="472" width="288" height="76" rx="12" class="soft"/>
+          <text x="31" y="500" class="label" data-l="vi">Tự ghi kết quả</text>
+          <text x="31" y="500" class="label" data-l="en">Log outcomes automatically</text>
+          <text x="31" y="523" class="body" data-l="vi">Lưu kết quả theo từng câu trả lời.</text>
+          <text x="31" y="523" class="body" data-l="en">Save the outcome of each answer.</text>
+        </svg>
+      </figure>
+      <figure>
+        <svg xmlns="http://www.w3.org/2000/svg" class="campaign-art" viewBox="0 0 320 424" width="100%"
+             role="img" aria-labelledby="uc-mock-campaign-list-title-vi" aria-describedby="uc-mock-campaign-list-desc-vi"
+             style="display:block;height:auto;font-family:var(--diagram-font,'Be Vietnam Pro',system-ui,sans-serif)">
+          <title id="uc-mock-campaign-list-title-vi" data-l="vi" xml:lang="vi">Mock danh sách chiến dịch</title>
+          <title id="uc-mock-campaign-list-title-en" data-l="en" xml:lang="en">Campaign list mockup</title>
+          <desc id="uc-mock-campaign-list-desc-vi" data-l="vi" xml:lang="vi">Wireframe danh sách với nhắc trước hạn, các nhóm quá hạn theo DPD và thất hứa thanh toán. Mỗi hàng có trạng thái minh họa.</desc>
+          <desc id="uc-mock-campaign-list-desc-en" data-l="en" xml:lang="en">A list wireframe with pre-due reminders, days-past-due groups and broken promises. Each row has an illustrative status.</desc>
+          <style>
+            .campaign-art:root[data-lang="en"] text[data-l="vi"],
+            .campaign-art:root:not([data-lang="en"]) text[data-l="en"]{display:none}
+            .campaign-art .field{fill:var(--diagram-bg,#f4f7fa)}
+            .campaign-art .card{fill:var(--diagram-surface,#fff);stroke:var(--diagram-line,#c9d7e2)}
+            .campaign-art .soft{fill:var(--diagram-accent-soft,#ddf2ed);stroke:var(--diagram-accent,#09675f)}
+            .campaign-art .wire,.campaign-art .icon{fill:none;stroke:var(--diagram-accent,#09675f);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+            .campaign-art .hairline{fill:none;stroke:var(--diagram-line,#c9d7e2);stroke-linecap:round}
+            .campaign-art .placeholder{fill:none;stroke:var(--diagram-placeholder,#c0cad4);stroke-width:5;stroke-linecap:round}
+            .campaign-art .heading,.campaign-art .label{fill:var(--diagram-ink,#10243a);font-weight:700}
+            .campaign-art .heading{font-size:19px}
+            .campaign-art .label{font-size:15px}
+            .campaign-art .body{fill:var(--diagram-muted,#455972);font-size:14px}
+            .campaign-art .tag{fill:var(--diagram-accent,#09675f);font-size:14px;font-weight:600}
+          </style>
+          <rect x="0" y="0" width="320" height="424" rx="20" class="field"/>
+          <rect x="12" y="12" width="296" height="400" rx="14" class="card"/>
+          <rect x="24" y="25" width="29" height="29" rx="7" class="soft"/>
+          <path d="M33 34h12m-12 5h12m-12 5h8" class="icon"/>
+          <text x="64" y="45" class="heading" data-l="vi">Danh sách chiến dịch</text>
+          <text x="64" y="45" class="heading" data-l="en">Campaign list</text>
+          <path d="M24 64h272" class="hairline"/>
+          <text x="26" y="89" class="tag" data-l="vi">Nhóm nợ theo DPD</text>
+          <text x="26" y="89" class="tag" data-l="en">Groups by days past due</text>
+          <text x="294" y="89" class="tag" data-l="vi" text-anchor="end">Trạng thái</text>
+          <text x="294" y="89" class="tag" data-l="en" text-anchor="end">Status</text>
+          <rect x="24" y="104" width="272" height="54" rx="8" class="card"/>
+          <text x="34" y="126" class="label" data-l="vi">Chiến dịch nhắc<tspan x="34" dy="21">trước hạn</tspan></text>
+          <text x="34" y="126" class="label" data-l="en">Pre-due reminder<tspan x="34" dy="21">campaign</tspan></text>
+          <rect x="203" y="117" width="83" height="28" rx="14" class="soft"/>
+          <text x="244.5" y="136" class="tag" data-l="vi" text-anchor="middle">Đang chạy</text>
+          <text x="244.5" y="136" class="tag" data-l="en" text-anchor="middle">Running</text>
+          <rect x="24" y="165" width="272" height="54" rx="8" class="card"/>
+          <text x="34" y="188" class="label" data-l="vi">Quá hạn sớm</text>
+          <text x="34" y="188" class="label" data-l="en">Early arrears</text>
+          <path d="M35 202h53" class="placeholder"/>
+          <rect x="203" y="178" width="83" height="28" rx="14" class="soft"/>
+          <text x="244.5" y="197" class="tag" data-l="vi" text-anchor="middle">Đang chạy</text>
+          <text x="244.5" y="197" class="tag" data-l="en" text-anchor="middle">Running</text>
+          <rect x="24" y="226" width="272" height="54" rx="8" class="card"/>
+          <text x="34" y="249" class="label" data-l="vi">Quá hạn kéo dài</text>
+          <text x="34" y="249" class="label" data-l="en">Later arrears</text>
+          <path d="M35 263h53" class="placeholder"/>
+          <rect x="203" y="239" width="83" height="28" rx="14" class="field"/>
+          <text x="244.5" y="258" class="body" data-l="vi" text-anchor="middle">Tạm dừng</text>
+          <text x="244.5" y="258" class="body" data-l="en" text-anchor="middle">Paused</text>
+          <rect x="24" y="287" width="272" height="54" rx="8" class="card"/>
+          <text x="34" y="310" class="label" data-l="vi">Thất hứa thanh toán</text>
+          <text x="34" y="310" class="label" data-l="en">Broken promise</text>
+          <path d="M35 324h53" class="placeholder"/>
+          <rect x="203" y="300" width="83" height="28" rx="14" class="field"/>
+          <text x="244.5" y="319" class="body" data-l="vi" text-anchor="middle">Bản nháp</text>
+          <text x="244.5" y="319" class="body" data-l="en" text-anchor="middle">Draft</text>
+          <rect x="24" y="348" width="272" height="54" rx="8" class="card"/>
+          <text x="34" y="371" class="label" data-l="vi">Quá hạn lâu ngày</text>
+          <text x="34" y="371" class="label" data-l="en">Long-term arrears</text>
+          <path d="M35 385h53" class="placeholder"/>
+          <rect x="203" y="361" width="83" height="28" rx="14" class="field"/>
+          <text x="244.5" y="380" class="body" data-l="vi" text-anchor="middle">Bản nháp</text>
+          <text x="244.5" y="380" class="body" data-l="en" text-anchor="middle">Draft</text>
+        </svg>
+      </figure>
+      <figure>
+        <svg xmlns="http://www.w3.org/2000/svg" class="campaign-art" viewBox="0 0 320 472" width="100%"
+             role="img" aria-labelledby="uc-mock-script-flow-title-vi" aria-describedby="uc-mock-script-flow-desc-vi"
+             style="display:block;height:auto;font-family:var(--diagram-font,'Be Vietnam Pro',system-ui,sans-serif)">
+          <title id="uc-mock-script-flow-title-vi" data-l="vi" xml:lang="vi">Mock trình dựng kịch bản</title>
+          <title id="uc-mock-script-flow-title-en" data-l="en" xml:lang="en">Script builder mockup</title>
+          <desc id="uc-mock-script-flow-desc-vi" data-l="vi" xml:lang="vi">Wireframe trình dựng với một nút xác minh, hai nhánh tác nghiệp và một nút ghi kết quả.</desc>
+          <desc id="uc-mock-script-flow-desc-en" data-l="en" xml:lang="en">A script builder wireframe with a verification node, two branches and an outcome node.</desc>
+          <style>
+            .campaign-art:root[data-lang="en"] text[data-l="vi"],
+            .campaign-art:root:not([data-lang="en"]) text[data-l="en"]{display:none}
+            .campaign-art .field{fill:var(--diagram-bg,#f4f7fa)}
+            .campaign-art .card{fill:var(--diagram-surface,#fff);stroke:var(--diagram-line,#c9d7e2)}
+            .campaign-art .soft{fill:var(--diagram-accent-soft,#ddf2ed);stroke:var(--diagram-accent,#09675f)}
+            .campaign-art .wire,.campaign-art .icon{fill:none;stroke:var(--diagram-accent,#09675f);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+            .campaign-art .hairline{fill:none;stroke:var(--diagram-line,#c9d7e2);stroke-linecap:round}
+            .campaign-art .placeholder{fill:none;stroke:var(--diagram-placeholder,#c0cad4);stroke-width:5;stroke-linecap:round}
+            .campaign-art .heading,.campaign-art .label{fill:var(--diagram-ink,#10243a);font-weight:700}
+            .campaign-art .heading{font-size:19px}
+            .campaign-art .label{font-size:15px}
+            .campaign-art .body{fill:var(--diagram-muted,#455972);font-size:14px}
+            .campaign-art .tag{fill:var(--diagram-accent,#09675f);font-size:14px;font-weight:600}
+          </style>
+          <rect x="0" y="0" width="320" height="472" rx="20" class="field"/>
+          <rect x="12" y="12" width="296" height="448" rx="14" class="card"/>
+          <rect x="24" y="25" width="29" height="29" rx="7" class="soft"/>
+          <path d="M33 33h12v5H33zm2 13h8m-4-8v8" class="icon"/>
+          <text x="64" y="45" class="heading" data-l="vi">Trình dựng kịch bản</text>
+          <text x="64" y="45" class="heading" data-l="en">Script builder</text>
+          <path d="M24 64h272" class="hairline"/>
+          <rect x="24" y="76" width="272" height="315" rx="10" class="field"/>
+          <path d="M160 152v17H91v16m-4-5 4 5 4-5M160 169h69v16m-4-5 4 5 4-5M91 277v24h138v-24M160 301v17m-4-5 4 5 4-5" class="wire"/>
+          <rect x="61" y="94" width="198" height="58" rx="8" class="soft"/>
+          <text x="160" y="118" class="label" data-l="vi" text-anchor="middle">Xác minh danh tính</text>
+          <text x="160" y="118" class="label" data-l="en" text-anchor="middle">Verify identity</text>
+          <path d="M141 137h38" class="placeholder"/>
+          <rect x="35" y="186" width="112" height="91" rx="8" class="card"/>
+          <text x="91" y="210" class="label" data-l="vi" text-anchor="middle">Để lại<tspan x="91" dy="21">lời nhắn</tspan></text>
+          <text x="91" y="210" class="label" data-l="en" text-anchor="middle">Leave a<tspan x="91" dy="21">message</tspan></text>
+          <path d="M72 258h38" class="placeholder"/>
+          <rect x="173" y="186" width="112" height="91" rx="8" class="card"/>
+          <text x="229" y="210" class="label" data-l="vi" text-anchor="middle">Nhập<tspan x="229" dy="21">cam kết trả</tspan></text>
+          <text x="229" y="210" class="label" data-l="en" text-anchor="middle">Enter promise<tspan x="229" dy="21">to pay</tspan></text>
+          <path d="M210 258h38" class="placeholder"/>
+          <rect x="61" y="319" width="198" height="58" rx="8" class="card"/>
+          <text x="160" y="343" class="label" data-l="vi" text-anchor="middle">Ghi kết quả</text>
+          <text x="160" y="343" class="label" data-l="en" text-anchor="middle">Log outcome</text>
+          <path d="M141 362h38" class="placeholder"/>
+          <rect x="24" y="404" width="272" height="42" rx="8" class="card"/>
+          <path d="M38 425h12m-6-6v12" class="icon"/>
+          <text x="60" y="430" class="tag" data-l="vi">Thêm bước</text>
+          <text x="60" y="430" class="tag" data-l="en">Add step</text>
+        </svg>
+      </figure>
+      <figure>
+        <svg xmlns="http://www.w3.org/2000/svg" class="campaign-art" viewBox="0 0 320 676" width="100%"
+             role="img" aria-labelledby="uc-mock-kpi-dashboard-title-vi" aria-describedby="uc-mock-kpi-dashboard-desc-vi"
+             style="display:block;height:auto;font-family:var(--diagram-font,'Be Vietnam Pro',system-ui,sans-serif)">
+          <title id="uc-mock-kpi-dashboard-title-vi" data-l="vi" xml:lang="vi">Mock dashboard KPI điều hành</title>
+          <title id="uc-mock-kpi-dashboard-title-en" data-l="en" xml:lang="en">Operations KPI dashboard mockup</title>
+          <desc id="uc-mock-kpi-dashboard-desc-vi" data-l="vi" xml:lang="vi">Wireframe dashboard chia chỉ số thu hồi nợ và bán chéo thành hai nhóm. Thanh xám giữ chỗ cho giá trị.</desc>
+          <desc id="uc-mock-kpi-dashboard-desc-en" data-l="en" xml:lang="en">A dashboard wireframe grouping debt collection and cross-selling metrics. Gray bars stand in for values.</desc>
+          <style>
+            .campaign-art:root[data-lang="en"] text[data-l="vi"],
+            .campaign-art:root:not([data-lang="en"]) text[data-l="en"]{display:none}
+            .campaign-art .field{fill:var(--diagram-bg,#f4f7fa)}
+            .campaign-art .card{fill:var(--diagram-surface,#fff);stroke:var(--diagram-line,#c9d7e2)}
+            .campaign-art .soft{fill:var(--diagram-accent-soft,#ddf2ed);stroke:var(--diagram-accent,#09675f)}
+            .campaign-art .wire,.campaign-art .icon{fill:none;stroke:var(--diagram-accent,#09675f);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+            .campaign-art .hairline{fill:none;stroke:var(--diagram-line,#c9d7e2);stroke-linecap:round}
+            .campaign-art .placeholder{fill:none;stroke:var(--diagram-placeholder,#c0cad4);stroke-width:5;stroke-linecap:round}
+            .campaign-art .heading,.campaign-art .label{fill:var(--diagram-ink,#10243a);font-weight:700}
+            .campaign-art .heading{font-size:19px}
+            .campaign-art .label{font-size:15px}
+            .campaign-art .body{fill:var(--diagram-muted,#455972);font-size:14px}
+            .campaign-art .tag{fill:var(--diagram-accent,#09675f);font-size:14px;font-weight:600}
+          </style>
+          <rect x="0" y="0" width="320" height="676" rx="20" class="field"/>
+          <rect x="12" y="12" width="296" height="652" rx="14" class="card"/>
+          <rect x="24" y="25" width="29" height="29" rx="7" class="soft"/>
+          <path d="M32 33v13h14m-11-3v-4m4 4v-7m4 7v-10" class="icon"/>
+          <text x="64" y="45" class="heading" data-l="vi">KPI điều hành</text>
+          <text x="64" y="45" class="heading" data-l="en">Operations KPIs</text>
+          <path d="M24 64h272" class="hairline"/>
+          <rect x="24" y="76" width="272" height="281" rx="10" class="field"/>
+          <text x="36" y="101" class="tag" data-l="vi">Thu hồi nợ</text>
+          <text x="36" y="101" class="tag" data-l="en">Debt collection</text>
+          <text x="36" y="130" class="body" data-l="vi">Tỷ lệ liên lạc đúng người</text>
+          <text x="36" y="130" class="body" data-l="en">Right-party contact rate</text>
+          <path d="M37 140h42" class="placeholder"/>
+          <path d="M36 149h248" class="hairline"/>
+          <text x="36" y="168" class="body" data-l="vi">Tỷ lệ hứa trả</text>
+          <text x="36" y="168" class="body" data-l="en">Promise-to-pay rate</text>
+          <path d="M37 178h42" class="placeholder"/>
+          <path d="M36 187h248" class="hairline"/>
+          <text x="36" y="206" class="body" data-l="vi">Tỷ lệ giữ cam kết</text>
+          <text x="36" y="206" class="body" data-l="en">Kept-promise rate</text>
+          <path d="M37 216h42" class="placeholder"/>
+          <path d="M36 225h248" class="hairline"/>
+          <text x="36" y="244" class="body" data-l="vi">Tỷ lệ chuyển nhóm quá hạn</text>
+          <text x="36" y="244" class="body" data-l="en">Arrears roll rate</text>
+          <path d="M37 254h42" class="placeholder"/>
+          <path d="M36 263h248" class="hairline"/>
+          <text x="36" y="282" class="body" data-l="vi">Số tiền thu so với chỉ tiêu</text>
+          <text x="36" y="282" class="body" data-l="en">Amount collected vs target</text>
+          <path d="M37 292h42" class="placeholder"/>
+          <path d="M36 301h248" class="hairline"/>
+          <text x="36" y="320" class="body" data-l="vi">Vi phạm khung giờ/trần gọi</text>
+          <text x="36" y="320" class="body" data-l="en">Calling hours or cap breaches</text>
+          <path d="M37 330h42" class="placeholder"/>
+          <rect x="24" y="371" width="272" height="281" rx="10" class="field"/>
+          <text x="36" y="396" class="tag" data-l="vi">Bán chéo</text>
+          <text x="36" y="396" class="tag" data-l="en">Cross-selling</text>
+          <text x="36" y="425" class="body" data-l="vi">Tỷ lệ liên lạc</text>
+          <text x="36" y="425" class="body" data-l="en">Contact rate</text>
+          <path d="M37 435h42" class="placeholder"/>
+          <path d="M36 444h248" class="hairline"/>
+          <text x="36" y="463" class="body" data-l="vi">Tỷ lệ quan tâm</text>
+          <text x="36" y="463" class="body" data-l="en">Offer interest rate</text>
+          <path d="M37 473h42" class="placeholder"/>
+          <path d="M36 482h248" class="hairline"/>
+          <text x="36" y="501" class="body" data-l="vi">Tỷ lệ gửi link → eKYC → duyệt</text>
+          <text x="36" y="501" class="body" data-l="en">Link → eKYC → approval rate</text>
+          <path d="M37 511h42" class="placeholder"/>
+          <path d="M36 520h248" class="hairline"/>
+          <text x="36" y="539" class="body" data-l="vi">Tỷ lệ kích hoạt</text>
+          <text x="36" y="539" class="body" data-l="en">Activation rate</text>
+          <path d="M37 549h42" class="placeholder"/>
+          <path d="M36 558h248" class="hairline"/>
+          <text x="36" y="577" class="body" data-l="vi">Hủy trong thời gian cân nhắc</text>
+          <text x="36" y="577" class="body" data-l="en">Cooling-off cancellations</text>
+          <path d="M37 587h42" class="placeholder"/>
+          <path d="M36 596h248" class="hairline"/>
+          <text x="36" y="615" class="body" data-l="vi">Vi phạm yêu cầu không gọi</text>
+          <text x="36" y="615" class="body" data-l="en">Do-not-call breaches</text>
+          <path d="M37 625h42" class="placeholder"/>
+        </svg>
+      </figure>
+    </div>
+  </main>
+  <script>
+    const root = document.documentElement;
+    const buttons = document.querySelectorAll('[data-set]');
+    const artwork = document.querySelectorAll('svg.campaign-art');
+
+    function setLanguage(language) {
+      root.lang = language;
+      root.dataset.lang = language;
+      document.title = document.querySelector('h1 [data-l="' + language + '"]').textContent;
+      buttons.forEach(button => button.setAttribute('aria-pressed', button.dataset.set === language));
+      artwork.forEach(svg => {
+        svg.setAttribute('aria-labelledby', svg.querySelector('title[data-l="' + language + '"]').id);
+        svg.setAttribute('aria-describedby', svg.querySelector('desc[data-l="' + language + '"]').id);
+      });
+    }
+
+    buttons.forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.set)));
+    setLanguage(new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'vi');
+  </script>
+</body>
+</html>

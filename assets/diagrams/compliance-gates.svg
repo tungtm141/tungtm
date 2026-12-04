@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="campaign-art" viewBox="0 0 320 571" width="100%"
+     role="img" aria-labelledby="uc-compliance-gates-title-vi" aria-describedby="uc-compliance-gates-desc-vi"
+     style="display:block;height:auto;font-family:var(--diagram-font,'Be Vietnam Pro',system-ui,sans-serif)">
+  <title id="uc-compliance-gates-title-vi" data-l="vi" xml:lang="vi">Quy định thành cấu hình</title>
+  <title id="uc-compliance-gates-title-en" data-l="en" xml:lang="en">Rules as system settings</title>
+  <desc id="uc-compliance-gates-desc-vi" data-l="vi" xml:lang="vi">Ba chốt kiểm soát bán chéo và các khóa dùng chung cho trần gọi, số điện thoại và dữ liệu khoản vay. Cần đối chiếu nguồn cho các quy định.</desc>
+  <desc id="uc-compliance-gates-desc-en" data-l="en" xml:lang="en">Three cross-sell gates and shared safeguards for call caps, phone numbers and loan data. Verify the rules against their sources.</desc>
+  <style>
+    .campaign-art:root[data-lang="en"] text[data-l="vi"],
+    .campaign-art:root:not([data-lang="en"]) text[data-l="en"]{display:none}
+    .campaign-art .field{fill:var(--diagram-bg,#f4f7fa)}
+    .campaign-art .card{fill:var(--diagram-surface,#fff);stroke:var(--diagram-line,#c9d7e2)}
+    .campaign-art .soft{fill:var(--diagram-accent-soft,#ddf2ed);stroke:var(--diagram-accent,#09675f)}
+    .campaign-art .wire,.campaign-art .icon{fill:none;stroke:var(--diagram-accent,#09675f);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .campaign-art .hairline{fill:none;stroke:var(--diagram-line,#c9d7e2);stroke-linecap:round}
+    .campaign-art .placeholder{fill:none;stroke:var(--diagram-placeholder,#c0cad4);stroke-width:5;stroke-linecap:round}
+    .campaign-art .heading,.campaign-art .label{fill:var(--diagram-ink,#10243a);font-weight:700}
+    .campaign-art .heading{font-size:19px}
+    .campaign-art .label{font-size:15px}
+    .campaign-art .body{fill:var(--diagram-muted,#455972);font-size:14px}
+    .campaign-art .tag{fill:var(--diagram-accent,#09675f);font-size:14px;font-weight:600}
+  </style>
+  <rect x="0" y="0" width="320" height="571" rx="20" class="field"/>
+  <text x="20" y="34" class="heading" data-l="vi">Quy định thành cấu hình</text>
+  <text x="20" y="34" class="heading" data-l="en">Rules as system settings</text>
+  <rect x="16" y="52" width="288" height="89" rx="12" class="card"/>
+  <circle cx="38" cy="77" r="10" class="soft"/>
+  <path d="M38 77m0-5v5l3 2" class="icon"/>
+  <text x="57" y="82" class="label" data-l="vi">Chặn cuộc gọi sai điều kiện</text>
+  <text x="57" y="82" class="label" data-l="en">Block ineligible calls</text>
+  <text x="57" y="104" class="body" data-l="vi">Chỉ gọi 08:00–17:00, tối đa<tspan x="57" dy="21">1 cuộc/số điện thoại/ngày.</tspan></text>
+  <text x="57" y="104" class="body" data-l="en">Call only 08:00–17:00, up to<tspan x="57" dy="21">1 call per phone number per day.</tspan></text>
+  <rect x="16" y="153" width="288" height="108" rx="12" class="card"/>
+  <circle cx="38" cy="178" r="10" class="soft"/>
+  <path d="M38 178m-4 0 3 3 5-6" class="icon"/>
+  <text x="57" y="183" class="label" data-l="vi">Bắt buộc xác nhận bảo hiểm</text>
+  <text x="57" y="183" class="label" data-l="en">Require insurance confirmation</text>
+  <text x="57" y="205" class="body" data-l="vi">Xác nhận đây là sản phẩm<tspan x="57" dy="21">của bên khác và khách hàng</tspan><tspan x="57" dy="21">tham gia tự nguyện.</tspan></text>
+  <text x="57" y="205" class="body" data-l="en">Confirm the product comes<tspan x="57" dy="21">from another provider and</tspan><tspan x="57" dy="21">participation is voluntary.</tspan></text>
+  <rect x="16" y="273" width="288" height="108" rx="12" class="card"/>
+  <circle cx="38" cy="298" r="10" class="soft"/>
+  <path d="M38 298m-4 4 8-8" class="icon"/>
+  <text x="57" y="303" class="label" data-l="vi">Chặn chào bảo hiểm</text>
+  <text x="57" y="303" class="label" data-l="en">Block insurance offers</text>
+  <text x="57" y="325" class="body" data-l="vi">Với bảo hiểm liên kết đầu tư,<tspan x="57" dy="21">chặn chào trong ±60 ngày</tspan><tspan x="57" dy="21">quanh ngày giải ngân.</tspan></text>
+  <text x="57" y="325" class="body" data-l="en">Block offers of investment-linked<tspan x="57" dy="21">insurance within ±60 days</tspan><tspan x="57" dy="21">of disbursement.</tspan></text>
+  <rect x="16" y="395" width="288" height="132" rx="12" class="soft"/>
+  <text x="31" y="423" class="label" data-l="vi">Khóa dùng chung</text>
+  <text x="31" y="423" class="label" data-l="en">Shared safeguards</text>
+  <text x="31" y="446" class="body" data-l="vi">Đếm theo khách, chung trần gọi<tspan x="31" dy="21">trong cả nhóm chiến dịch.</tspan></text>
+  <text x="31" y="446" class="body" data-l="en">Count per customer against one<tspan x="31" dy="21">cap across the campaign group.</tspan></text>
+  <text x="31" y="489" class="body" data-l="vi">Che số điện thoại.</text>
+  <text x="31" y="489" class="body" data-l="en">Mask phone numbers.</text>
+  <text x="31" y="511" class="body" data-l="vi">Khóa sửa dữ liệu khoản vay.</text>
+  <text x="31" y="511" class="body" data-l="en">Make loan data read-only.</text>
+  <text x="160" y="553" class="tag" data-l="vi" text-anchor="middle">CẦN ĐỐI CHIẾU NGUỒN</text>
+  <text x="160" y="553" class="tag" data-l="en" text-anchor="middle">VERIFY AGAINST SOURCES</text>
+</svg>
