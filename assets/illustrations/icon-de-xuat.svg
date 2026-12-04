@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title data-l="vi" xml:lang="vi">Đề xuất</title>
+  <title data-l="en" xml:lang="en">Propose</title>
+  <style>
+    :root{color:var(--illustration-ink,#16233a)}
+  </style>
+  <path d="M14 7h14l8 8v21a5 5 0 0 1-5 5H14a5 5 0 0 1-5-5V12a5 5 0 0 1 5-5Zm13 0v6a3 3 0 0 0 3 3h6"/>
+  <path stroke="var(--illustration-accent,#1768c4)" d="M17 32v-7h12m-6 0v7m6-7v7m-13 0h2m4 0h2m4 0h2"/>
+</svg>

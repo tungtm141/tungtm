@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title data-l="vi" xml:lang="vi">Hỗ trợ và bảo trì</title>
+  <title data-l="en" xml:lang="en">Support and maintenance</title>
+  <style>
+    :root{color:var(--illustration-ink,#16233a)}
+  </style>
+  <path d="M7 15a5 5 0 0 1 5-5h24a5 5 0 0 1 5 5v15a5 5 0 0 1-5 5H22m-10 0a5 5 0 0 1-5-5V15m17 20v6m-6 0h12"/>
+  <path stroke="var(--illustration-accent,#1768c4)" d="M12 34l10-10a7 7 0 0 1 8.5-9.1l-4.3 4.3 2.6 2.6 4.3-4.3A7 7 0 0 1 24 26L14 36a1.4 1.4 0 0 1-2-2Z"/>
+</svg>

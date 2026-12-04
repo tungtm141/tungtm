@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title data-l="vi" xml:lang="vi">Trợ lý AI</title>
+  <title data-l="en" xml:lang="en">AI assistant</title>
+  <style>
+    :root{color:var(--illustration-ink,#16233a)}
+  </style>
+  <path d="M25 13v-3m0 29v-4M9 19h4m-4 10h4m22 0h4m-20 6v4m-6-21a5 5 0 0 1 5-5h9m8 10v7a5 5 0 0 1-5 5H18a5 5 0 0 1-5-5V18"/>
+  <path stroke="var(--illustration-accent,#1768c4)" d="M34 6c0 5-3 8-8 8 5 0 8 3 8 8 0-5 3-8 8-8-5 0-8-3-8-8ZM18 24h3l2-4 3 8 2-4h2"/>
+</svg>

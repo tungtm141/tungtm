@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title data-l="vi" xml:lang="vi">Chiến dịch gọi ra</title>
+  <title data-l="en" xml:lang="en">Outbound campaigns</title>
+  <style>
+    :root{color:var(--illustration-ink,#16233a)}
+  </style>
+  <path d="m15 21 4-3a2 2 0 0 0 .4-2.7l-4-6a2 2 0 0 0-2.6-.7l-4.1 2.1a5 5 0 0 0-2.5 5.5 32 32 0 0 0 25.6 25.6 5 5 0 0 0 5.5-2.5l2.1-4.1a2 2 0 0 0-.7-2.6l-6-4a2 2 0 0 0-2.7.4l-3 4A20 20 0 0 1 15 21Z"/>
+  <path stroke="var(--illustration-accent,#1768c4)" d="M27 21 40 8m-9 0h9v9"/>
+</svg>

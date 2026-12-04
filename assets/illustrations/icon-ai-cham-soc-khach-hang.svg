@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title data-l="vi" xml:lang="vi">AI trong chăm sóc khách hàng</title>
+  <title data-l="en" xml:lang="en">AI in customer service</title>
+  <style>
+    :root{color:var(--illustration-ink,#16233a)}
+  </style>
+  <path d="M8 22a5 5 0 0 1 5-5h12a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5h-6l-7 5v-5a5 5 0 0 1-4-5zM15 26h.1m7.9 0h.1"/>
+  <path stroke="var(--illustration-accent,#1768c4)" d="M34 6c0 5-3 8-8 8 5 0 8 3 8 8 0-5 3-8 8-8-5 0-8-3-8-8Z"/>
+</svg>

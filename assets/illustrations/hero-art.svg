@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" aria-hidden="true" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <style>
+    .ink{stroke:var(--illustration-ink,#16233a)}
+    .accent{stroke:var(--illustration-accent,#1768c4)}
+    .surface{fill:var(--illustration-surface,#fff)}
+    .wash{fill:var(--illustration-accent,#1768c4);fill-opacity:.07}
+  </style>
+  <ellipse cx="320" cy="170" rx="272" ry="112" class="wash"/>
+  <g class="accent" stroke-width="1.5" opacity=".28">
+    <circle cx="320" cy="170" r="91" stroke-dasharray="2 7"/>
+    <circle cx="320" cy="170" r="112"/>
+    <path d="M169 73h37m228 194h37M63 229h60m392-118h61M176 279h33m222-218h33"/>
+  </g>
+  <g class="accent" stroke-width="2" stroke-opacity=".58">
+    <path d="M140 95h38c31 0 30 54 61 54h18m126 42h18c31 0 30 54 61 54h38M140 245h38c31 0 30-54 61-54h18m126-42h18c31 0 30-54 61-54h38"/>
+    <path d="M60 170h197m126 0h197" stroke-dasharray="3 7"/>
+  </g>
+  <g class="surface accent" stroke-width="2">
+    <circle cx="60" cy="170" r="6"/>
+    <circle cx="580" cy="170" r="6"/>
+    <circle cx="213" cy="122" r="4"/>
+    <circle cx="427" cy="218" r="4"/>
+    <circle cx="213" cy="218" r="4"/>
+    <circle cx="427" cy="122" r="4"/>
+  </g>
+  <g class="surface ink" stroke-width="2.5">
+    <rect x="76" y="63" width="64" height="64" rx="18"/>
+    <rect x="76" y="213" width="64" height="64" rx="18"/>
+    <rect x="500" y="63" width="64" height="64" rx="18"/>
+    <rect x="500" y="213" width="64" height="64" rx="18"/>
+    <rect x="257" y="107" width="126" height="126" rx="34"/>
+  </g>
+  <g class="ink" stroke-width="2.5">
+    <path d="M95 97v-4a13 13 0 1 1 26 0v4m-26-2h3a3 3 0 0 1 3 3v4a3 3 0 0 1-3 3h-2a4 4 0 0 1-4-4v-3a3 3 0 0 1 3-3Zm26 0h-3a3 3 0 0 0-3 3v4a3 3 0 0 0 3 3h2a4 4 0 0 0 4-4v-3a3 3 0 0 0-3-3Zm-2 10a6 6 0 0 1-6 6h-4"/>
+    <rect x="92" y="234" width="32" height="22" rx="4"/>
+    <path d="m93 237 15 10 15-10"/>
+    <path d="M516 88a5 5 0 0 1 5-5h22a5 5 0 0 1 5 5v11a5 5 0 0 1-5 5h-12l-8 7v-7h-2a5 5 0 0 1-5-5Z"/>
+    <ellipse cx="532" cy="236" rx="14" ry="5"/>
+    <path d="M518 236v18c0 3 6 5 14 5s14-2 14-5v-18m-28 9c0 3 6 5 14 5s14-2 14-5"/>
+  </g>
+  <path class="accent" stroke-width="2.5" d="M524 94h2m5 0h2m5 0h2"/>
+  <path class="accent" stroke-width="4" d="M282 170h8l7-15 9 31 14-48 12 62 9-42 7 12h10"/>
+</svg>

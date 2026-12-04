@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title data-l="vi" xml:lang="vi">Lắng nghe</title>
+  <title data-l="en" xml:lang="en">Listen</title>
+  <style>
+    :root{color:var(--illustration-ink,#16233a)}
+  </style>
+  <path d="M12 21a10 10 0 0 1 20 0c0 4-2 6-5 8-2 1.5-3 3-3 6a6 6 0 0 1-12 0m6-14a4 4 0 1 1 7 2.6L21 27"/>
+  <path stroke="var(--illustration-accent,#1768c4)" d="M36 15a10 10 0 0 1 0 12m5-15a16 16 0 0 1 0 18"/>
+</svg>
