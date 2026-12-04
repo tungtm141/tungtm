@@ -1,19 +1,20 @@
-/* Biến đồng bộ trang chủ: --navy (navy đậm), --accent (xanh dương nhấn),
+/* Biến đồng bộ trang chủ: --navy (navy đậm), --accent (teal / mint),
    --bg (nền sáng), --surface (nền thẻ), --ink (chữ), --muted (chữ phụ),
    --line (viền), --accent-soft (nền nhấn), --on-accent (chữ trên màu nhấn). */
 :root {
-  --navy: #102747;
-  --accent: #1752a0;
-  --accent-soft: #e8f1ff;
-  --on-accent: #fff;
-  --bg: #f5f8fc;
-  --surface: #fff;
-  --ink: #142840;
-  --muted: #475b72;
-  --line: #d4dfeb;
-  --hero-ink: #f5f9ff;
-  --hero-muted: #d2e4ff;
-  --hero-glow: #214f8a;
+  --navy: #0D2038;
+  --accent: #09675F;
+  --accent-soft: #DDF2ED;
+  --on-accent: #FFFFFF;
+  --bg: #F4F7FA;
+  --surface: #FFFFFF;
+  --ink: #10243A;
+  --muted: #455972;
+  --line: #C9D7E2;
+  --control-line: #75899F;
+  --hero-ink: #F5F9FF;
+  --hero-muted: #C9D9E8;
+  --hero-glow: #143E4B;
   --header-height: 64px;
   --header-offset: calc(env(safe-area-inset-top, 0px) + var(--header-height));
   --reading-width: 72ch;
@@ -27,26 +28,28 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --accent: #a9cdff;
-    --accent-soft: #203958;
-    --on-accent: #102747;
-    --bg: #101b2b;
-    --surface: #16263b;
-    --ink: #edf4ff;
-    --muted: #b3c4d9;
-    --line: #354b65;
+    --accent: #80E0CF;
+    --accent-soft: #193E40;
+    --on-accent: #0C1726;
+    --bg: #0C1726;
+    --surface: #132238;
+    --ink: #F1F6FC;
+    --muted: #B5C7DB;
+    --line: #344A61;
+    --control-line: #8198AF;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --accent: #a9cdff;
-  --accent-soft: #203958;
-  --on-accent: #102747;
-  --bg: #101b2b;
-  --surface: #16263b;
-  --ink: #edf4ff;
-  --muted: #b3c4d9;
-  --line: #354b65;
+  --accent: #80E0CF;
+  --accent-soft: #193E40;
+  --on-accent: #0C1726;
+  --bg: #0C1726;
+  --surface: #132238;
+  --ink: #F1F6FC;
+  --muted: #B5C7DB;
+  --line: #344A61;
+  --control-line: #8198AF;
   color-scheme: dark;
 }
 *, *::before, *::after { box-sizing: inherit; }
@@ -85,7 +88,7 @@ header.top .wrap {
 .right { display: flex; align-items: center; gap: 1.25rem; }
 .navlink { font-size: .9375rem; color: var(--muted); text-decoration: none; }
 .navlink:hover, .navlink[aria-current="page"] { color: var(--accent); }
-.lang { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.lang { display: inline-flex; border: 1px solid var(--control-line); border-radius: 8px; overflow: hidden; }
 .lang button {
   appearance: none;
   border: 0;
