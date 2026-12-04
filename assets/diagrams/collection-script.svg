@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="campaign-art" viewBox="0 0 320 564" width="100%"
+     role="img" aria-labelledby="uc-collection-script-title-vi" aria-describedby="uc-collection-script-desc-vi"
+     style="display:block;height:auto;font-family:var(--diagram-font,'Be Vietnam Pro',system-ui,sans-serif)">
+  <title id="uc-collection-script-title-vi" data-l="vi" xml:lang="vi">Kịch bản nhắc nợ</title>
+  <title id="uc-collection-script-title-en" data-l="en" xml:lang="en">Debt reminder script</title>
+  <desc id="uc-collection-script-desc-vi" data-l="vi" xml:lang="vi">Xác minh chủ hợp đồng trước khi trao đổi về khoản vay. Nếu người thân nghe máy, chỉ để lại lời nhắn. Với đúng người, xác nhận số tiền, ngày hẹn và kênh cho cam kết trả nợ. Hệ thống tự ghi kết quả.</desc>
+  <desc id="uc-collection-script-desc-en" data-l="en" xml:lang="en">Verify the contract holder before discussing the loan. Leave a message if a relative answers. With the contract holder, confirm the amount, date and channel for the promise to pay. Outcomes are logged automatically.</desc>
+  <style>
+    .campaign-art:root[data-lang="en"] text[data-l="vi"],
+    .campaign-art:root:not([data-lang="en"]) text[data-l="en"]{display:none}
+    .campaign-art .field{fill:var(--diagram-bg,#f4f7fa)}
+    .campaign-art .card{fill:var(--diagram-surface,#fff);stroke:var(--diagram-line,#c9d7e2)}
+    .campaign-art .soft{fill:var(--diagram-accent-soft,#ddf2ed);stroke:var(--diagram-accent,#09675f)}
+    .campaign-art .wire,.campaign-art .icon{fill:none;stroke:var(--diagram-accent,#09675f);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .campaign-art .hairline{fill:none;stroke:var(--diagram-line,#c9d7e2);stroke-linecap:round}
+    .campaign-art .placeholder{fill:none;stroke:var(--diagram-placeholder,#c0cad4);stroke-width:5;stroke-linecap:round}
+    .campaign-art .heading,.campaign-art .label{fill:var(--diagram-ink,#10243a);font-weight:700}
+    .campaign-art .heading{font-size:19px}
+    .campaign-art .label{font-size:15px}
+    .campaign-art .body{fill:var(--diagram-muted,#455972);font-size:14px}
+    .campaign-art .tag{fill:var(--diagram-accent,#09675f);font-size:14px;font-weight:600}
+  </style>
+  <rect x="0" y="0" width="320" height="564" rx="20" class="field"/>
+  <text x="20" y="34" class="heading" data-l="vi">Kịch bản nhắc nợ</text>
+  <text x="20" y="34" class="heading" data-l="en">Debt reminder script</text>
+  <path d="M160 128v14H24v161h17m-5-4 5 4-5 4M24 204h17m-5-4 5 4-5 4" class="wire"/>
+  <path d="M280 204h16v251H160v16m-4-5 4 5 4-5M160 428v27" class="wire"/>
+  <rect x="16" y="52" width="288" height="76" rx="12" class="soft"/>
+  <text x="31" y="80" class="label" data-l="vi">Xác minh đúng chủ hợp đồng</text>
+  <text x="31" y="80" class="label" data-l="en">Verify the contract holder</text>
+  <text x="31" y="103" class="body" data-l="vi">Xác minh trước khi nói về khoản vay.</text>
+  <text x="31" y="103" class="body" data-l="en">Verify before discussing the loan.</text>
+  <rect x="42" y="154" width="238" height="100" rx="12" class="card"/>
+  <text x="56" y="182" class="label" data-l="vi">Người thân nghe máy</text>
+  <text x="56" y="182" class="label" data-l="en">A relative answers</text>
+  <text x="56" y="205" class="body" data-l="vi">Chỉ để lại lời nhắn.<tspan x="56" dy="21">Giữ kín thông tin khoản nợ.</tspan></text>
+  <text x="56" y="205" class="body" data-l="en">Leave a message only.<tspan x="56" dy="21">Keep debt details private.</tspan></text>
+  <rect x="42" y="272" width="238" height="156" rx="12" class="card"/>
+  <text x="56" y="300" class="label" data-l="vi">Đúng chủ hợp đồng</text>
+  <text x="56" y="300" class="label" data-l="en">Contract holder answers</text>
+  <text x="56" y="322" class="body" data-l="vi">Trao đổi về khoản cần trả.</text>
+  <text x="56" y="322" class="body" data-l="en">Discuss the payment due.</text>
+  <path d="M56 336h210" class="hairline"/>
+  <text x="56" y="358" class="tag" data-l="vi">Chốt cam kết trả nợ (PTP)</text>
+  <text x="56" y="358" class="tag" data-l="en">Agree a promise to pay (PTP)</text>
+  <text x="56" y="381" class="body" data-l="vi">Số tiền · Ngày hẹn ≤ 7 ngày<tspan x="56" dy="21">Kênh thanh toán</tspan></text>
+  <text x="56" y="381" class="body" data-l="en">Amount · Due within 7 days<tspan x="56" dy="21">Payment channel</tspan></text>
+  <rect x="16" y="472" width="288" height="76" rx="12" class="soft"/>
+  <text x="31" y="500" class="label" data-l="vi">Tự ghi kết quả</text>
+  <text x="31" y="500" class="label" data-l="en">Log outcomes automatically</text>
+  <text x="31" y="523" class="body" data-l="vi">Lưu kết quả theo từng câu trả lời.</text>
+  <text x="31" y="523" class="body" data-l="en">Save the outcome of each answer.</text>
+</svg>
