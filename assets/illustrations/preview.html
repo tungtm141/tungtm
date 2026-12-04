@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="vi" data-lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Bộ hình minh họa SVG</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #16233a;
+      --muted: #465b76;
+      --blue: #1768c4;
+      --line: #d5e0ee;
+      font-family: "Be Vietnam Pro", system-ui, sans-serif;
+      color: var(--ink);
+      background: #f3f6fb;
+    }
+    html[data-lang="vi"] [data-l="en"], html[data-lang="en"] [data-l="vi"] { display: none !important; }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 1200px; margin: auto; padding: 36px 24px 48px; }
+    header, .lang-switch { display: flex; align-items: center; gap: 8px; }
+    header { justify-content: space-between; margin-bottom: 24px; }
+    h1 { margin: 0; font-size: clamp(1.35rem, 4vw, 2.125rem); line-height: 1.18; }
+    h2 { margin: 0 0 12px; font-size: 1.25rem; }
+    section + section { margin-top: 28px; }
+    button {
+      min-width: 42px;
+      min-height: 40px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+      color: var(--ink);
+      font: inherit;
+      font-size: .875rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    button[aria-pressed="true"] { background: var(--blue); border-color: var(--blue); color: white; }
+    button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+    .art-grid, .icon-grid { display: grid; gap: 12px; }
+    .art-grid { grid-template-columns: 2fr 1fr; }
+    .art-grid .hero { grid-row: span 2; }
+    .icon-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; }
+    .card { border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+    figure { display: grid; grid-template-rows: 1fr auto; margin: 0; overflow: hidden; }
+    figcaption { padding: 10px 16px; border-top: 1px solid var(--line); font-weight: 650; }
+    figure code { display: inline; margin-left: 6px; }
+    .sample { min-height: 66px; background-color: #f8fbff; }
+    .pattern { background-image: url("bg-pattern.svg"); }
+    .divider { background: #f8fbff url("divider-wave.svg") center bottom / 100% 58px no-repeat; }
+    .hero-art { display: grid; place-items: center; background-color: #fff; }
+    .hero-art img { display: block; width: 100%; max-width: 570px; height: auto; }
+    li.card { display: flex; flex-direction: column; gap: 8px; padding: 12px 14px; }
+    li img { display: block; }
+    li span { font-size: .9375rem; font-weight: 650; line-height: 1.35; }
+    code {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: .75rem;
+      line-height: 1.35;
+      overflow-wrap: anywhere;
+    }
+    @media (max-width: 760px) {
+      main { padding: 24px 16px 36px; }
+      .art-grid, .icon-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .art-grid .hero { grid-column: 1 / -1; grid-row: auto; }
+    }
+    @media (max-width: 480px) {
+      figure code { display: block; margin-left: 0; }
+      figcaption { padding-inline: 12px; font-size: .875rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1><span data-l="vi">Bộ hình minh họa SVG</span><span data-l="en">SVG illustrations</span></h1>
+      <div class="lang-switch">
+        <button type="button" lang="vi" data-set="vi" aria-pressed="true">VI</button>
+        <button type="button" lang="en" data-set="en" aria-pressed="false">EN</button>
+      </div>
+    </header>
+    <section>
+      <h2><span data-l="vi">Hình trang trí</span><span data-l="en">Decorative artwork</span></h2>
+      <div class="art-grid">
+        <figure class="card hero">
+          <div class="sample hero-art">
+            <img src="hero-art.svg" width="640" height="340" alt="" aria-hidden="true">
+          </div>
+          <figcaption><span data-l="vi">Mạng lưới liên lạc</span><span data-l="en">Communication network</span> <code>hero-art.svg</code></figcaption>
+        </figure>
+        <figure class="card">
+          <div class="sample pattern" aria-hidden="true"></div>
+          <figcaption><span data-l="vi">Nền chấm</span><span data-l="en">Dot pattern</span> <code>bg-pattern.svg</code></figcaption>
+        </figure>
+        <figure class="card">
+          <div class="sample divider" aria-hidden="true"></div>
+          <figcaption><span data-l="vi">Sóng phân tách</span><span data-l="en">Wave divider</span> <code>divider-wave.svg</code></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section>
+      <h2><span data-l="vi">Bài toán</span><span data-l="en">Challenges</span></h2>
+      <ul class="icon-grid">
+        <li class="card">
+          <img src="icon-nang-cap-tong-dai.svg" width="48" height="48" alt="" aria-hidden="true">
+          <div><span data-l="vi">Tổng đài sắp hết vòng đời hỗ trợ</span><span data-l="en">Platform nearing end of support</span><code>icon-nang-cap-tong-dai.svg</code></div>
+        </li>
+        <li class="card">
+          <img src="icon-du-lieu-roi-rac.svg" width="48" height="48" alt="" aria-hidden="true">
+          <div><span data-l="vi">Thông tin khách hàng rời rạc</span><span data-l="en">Fragmented customer information</span><code>icon-du-lieu-roi-rac.svg</code></div>
+        </li>
+        <li class="card">
+          <img src="icon-goi-ra.svg" width="48" height="48" alt="" aria-hidden="true">
+          <div><span data-l="vi">Chiến dịch gọi ra quy mô lớn</span><span data-l="en">Large-scale outbound campaigns</span><code>icon-goi-ra.svg</code></div>
+        </li>
+        <li class="card">
+          <img src="icon-ai-cham-soc-khach-hang.svg" width="48" height="48" alt="" aria-hidden="true">
+          <div><span data-l="vi">Đưa AI vào chăm sóc khách hàng</span><span data-l="en">Bringing AI into customer service</span><code>icon-ai-cham-soc-khach-hang.svg</code></div>
+        </li>
+      </ul>
+    </section>
+    <section>
+      <h2><span data-l="vi">Giải pháp</span><span data-l="en">Solutions</span></h2>
+      <ul class="icon-grid">
+        <li class="card">
+          <img src="icon-contact-center.svg" width="48" height="48" alt="" aria-hidden="true">
+          <div><span data-l="vi">Contact Center</span><span data-l="en">Contact Center</span><code>icon-contact-center.svg</code></div>
+        </li>
+        <li class="card">
+          <img src="icon-crm.svg" width="48" height="48" alt="" aria-hidden="true">
+          <div><span data-l="vi">CRM</span><span data-l="en">CRM</span><code>icon-crm.svg</code></div>
+        </li>
+        <li class="card">
+          <img src="icon-wfm-qm.svg" width="48" height="48" alt="" aria-hidden="true">
+          <div><span data-l="vi">WFM &amp; QM</span><span data-l="en">WFM &amp; QM</span><code>icon-wfm-qm.svg</code></div>
+        </li>
+        <li class="card">
+          <img src="icon-campaign.svg" width="48" height="48" alt="" aria-hidden="true">
+          <div><span data-l="vi">Campaign</span><span data-l="en">Campaign</span><code>icon-campaign.svg</code></div>
+        </li>
+        <li class="card">
+          <img src="icon-ai-assist.svg" width="48" height="48" alt="" aria-hidden="true">
+          <div><span data-l="vi">AI</span><span data-l="en">AI</span><code>icon-ai-assist.svg</code></div>
+        </li>
+        <li class="card">
+          <img src="icon-data-integration.svg" width="48" height="48" alt="" aria-hidden="true">
+          <div><span data-l="vi">Data &amp; Integration</span><span data-l="en">Data &amp; Integration</span><code>icon-data-integration.svg</code></div>
+        </li>
+        <li class="card">
+          <img src="icon-support-maintenance.svg" width="48" height="48" alt="" aria-hidden="true">
+          <div><span data-l="vi">Support &amp; Maintenance</span><span data-l="en">Support &amp; Maintenance</span><code>icon-support-maintenance.svg</code></div>
+        </li>
+      </ul>
+    </section>
+    <section>
+      <h2><span data-l="vi">Cách làm việc</span><span data-l="en">How we work</span></h2>
+      <ul class="icon-grid">
+        <li class="card">
+          <img src="icon-lang-nghe.svg" width="48" height="48" alt="" aria-hidden="true">
+          <div><span data-l="vi">Lắng nghe</span><span data-l="en">Listen</span><code>icon-lang-nghe.svg</code></div>
+        </li>
+        <li class="card">
+          <img src="icon-de-xuat.svg" width="48" height="48" alt="" aria-hidden="true">
+          <div><span data-l="vi">Đề xuất</span><span data-l="en">Propose</span><code>icon-de-xuat.svg</code></div>
+        </li>
+        <li class="card">
+          <img src="icon-trien-khai.svg" width="48" height="48" alt="" aria-hidden="true">
+          <div><span data-l="vi">Triển khai</span><span data-l="en">Deliver</span><code>icon-trien-khai.svg</code></div>
+        </li>
+        <li class="card">
+          <img src="icon-dong-hanh.svg" width="48" height="48" alt="" aria-hidden="true">
+          <div><span data-l="vi">Đồng hành</span><span data-l="en">Support</span><code>icon-dong-hanh.svg</code></div>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <script>
+    const titles = {vi: "Bộ hình minh họa SVG", en: "SVG illustrations"};
+    const buttons = document.querySelectorAll(".lang-switch button");
+    buttons.forEach(button => button.addEventListener("click", () => {
+      const lang = button.dataset.set;
+      document.documentElement.dataset.lang = lang;
+      document.documentElement.lang = lang;
+      document.title = titles[lang];
+      buttons.forEach(choice => choice.setAttribute("aria-pressed", String(choice === button)));
+    }));
+  </script>
+</body>
+</html>

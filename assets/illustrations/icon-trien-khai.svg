@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title data-l="vi" xml:lang="vi">Triển khai</title>
+  <title data-l="en" xml:lang="en">Deliver</title>
+  <style>
+    :root{color:var(--illustration-ink,#16233a)}
+  </style>
+  <path d="M17 10h-3a5 5 0 0 0-5 5v21a5 5 0 0 0 5 5h20a5 5 0 0 0 5-5V15a5 5 0 0 0-5-5h-3"/>
+  <rect x="17" y="7" width="14" height="7" rx="2"/>
+  <path d="M24 22h8m-8 9h8"/>
+  <path stroke="var(--illustration-accent,#1768c4)" d="m15 21 2 2 4-4m-6 11 2 2 4-4"/>
+</svg>

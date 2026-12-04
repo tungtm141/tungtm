@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title data-l="vi" xml:lang="vi">Tổng đài đa kênh</title>
+  <title data-l="en" xml:lang="en">Omnichannel contact center</title>
+  <style>
+    :root{color:var(--illustration-ink,#16233a)}
+  </style>
+  <path d="M8 25v-3a13 13 0 0 1 24-7M8 24h2a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3H8a4 4 0 0 1-4-4v-4a4 4 0 0 1 4-4ZM26 30v3a3 3 0 0 0 3 3h3a4 4 0 0 0 4-4v-2m-4 6a6 6 0 0 1-6 6h-6"/>
+  <path stroke="var(--illustration-accent,#1768c4)" d="M24 19a4 4 0 0 1 4-4h11a4 4 0 0 1 4 4v4a4 4 0 0 1-4 4h-6l-5 4v-4a4 4 0 0 1-4-4Zm6 2h7"/>
+</svg>

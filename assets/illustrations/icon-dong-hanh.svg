@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title data-l="vi" xml:lang="vi">Đồng hành</title>
+  <title data-l="en" xml:lang="en">Ongoing support</title>
+  <style>
+    :root{color:var(--illustration-ink,#16233a)}
+  </style>
+  <path d="M37 17A15 15 0 0 0 12 13l-3 4m0-8v8h8m-6 14a15 15 0 0 0 25 4l3-4m0 8v-8h-8"/>
+  <path stroke="var(--illustration-accent,#1768c4)" d="m18 24 4 4 8-8"/>
+</svg>

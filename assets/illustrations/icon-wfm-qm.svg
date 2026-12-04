@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title data-l="vi" xml:lang="vi">Lập lịch và giám sát chất lượng</title>
+  <title data-l="en" xml:lang="en">Scheduling and quality monitoring</title>
+  <style>
+    :root{color:var(--illustration-ink,#16233a)}
+  </style>
+  <rect x="7" y="10" width="34" height="31" rx="5"/>
+  <path d="M15 7v7m18-7v7M7 19h34"/>
+  <path stroke="var(--illustration-accent,#1768c4)" d="M15 29h4l3-5 4 10 3-5h4"/>
+</svg>
