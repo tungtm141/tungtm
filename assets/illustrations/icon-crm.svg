@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title data-l="vi" xml:lang="vi">Hồ sơ khách hàng CRM</title>
+  <title data-l="en" xml:lang="en">CRM customer profile</title>
+  <style>
+    :root{color:var(--illustration-ink,#16233a)}
+  </style>
+  <rect x="6" y="11" width="36" height="26" rx="5"/>
+  <circle cx="17" cy="21" r="3"/>
+  <path d="M11.5 31a5.5 5.5 0 0 1 11 0"/>
+  <path stroke="var(--illustration-accent,#1768c4)" d="M28 20h8m-8 8h6"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title data-l="vi" xml:lang="vi">Dữ liệu và tích hợp</title>
+  <title data-l="en" xml:lang="en">Data and integration</title>
+  <style>
+    :root{color:var(--illustration-ink,#16233a)}
+  </style>
+  <ellipse cx="14" cy="12" rx="8" ry="4"/>
+  <path d="M6 12v20c0 2.2 3.6 4 8 4s8-1.8 8-4V12M6 22c0 2.2 3.6 4 8 4 1.8 0 3.5-.3 4.8-.8"/>
+  <path stroke="var(--illustration-accent,#1768c4)" d="M22 22h6a4 4 0 0 0 4-4v-2m-4 6a4 4 0 0 1 4 4v6"/>
+  <rect x="28" y="8" width="8" height="8" rx="2" stroke="var(--illustration-accent,#1768c4)"/>
+  <rect x="28" y="32" width="8" height="8" rx="2" stroke="var(--illustration-accent,#1768c4)"/>
+</svg>

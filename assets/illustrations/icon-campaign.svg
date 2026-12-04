@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title data-l="vi" xml:lang="vi">Điều phối chiến dịch đa kênh</title>
+  <title data-l="en" xml:lang="en">Multichannel campaign orchestration</title>
+  <style>
+    :root{color:var(--illustration-ink,#16233a)}
+  </style>
+  <path d="M11 19h9l17-8v24l-17-8h-9a4 4 0 0 1 0-8Zm9 0v8m-8 0 3 10a3 3 0 0 0 5.8-1.5L19 27"/>
+  <path stroke="var(--illustration-accent,#1768c4)" d="M41 18l3-2m-3 7h3m-3 5 3 2"/>
+</svg>
