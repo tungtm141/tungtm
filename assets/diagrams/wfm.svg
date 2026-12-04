@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="gd-diagram" viewBox="0 0 320 464"
+     width="100%" role="img" aria-labelledby="gd-wfm-title-vi" aria-describedby="gd-wfm-desc-vi"
+     style="display:block;height:auto;font-family:inherit">
+  <title id="gd-wfm-title-vi" data-l="vi" xml:lang="vi">Vòng lặp WFM</title>
+  <title id="gd-wfm-title-en" data-l="en" xml:lang="en">WFM feedback loop</title>
+  <desc id="gd-wfm-desc-vi" data-l="vi" xml:lang="vi">Dự báo lưu lượng, lập lịch ca, theo dõi tuân thủ lịch trong ngày, báo cáo rồi điều chỉnh. Kết quả điều chỉnh quay lại bước dự báo.</desc>
+  <desc id="gd-wfm-desc-en" data-l="en" xml:lang="en">Forecast contact volume, schedule shifts, track intraday adherence, report and adjust. Adjustments feed back into the forecast.</desc>
+  <style>.gd-diagram:root text[data-l="en"]{display:none}</style>
+
+  <rect width="320" height="464" rx="20" fill="var(--diagram-bg, #f2f6fc)"/>
+  <g fill="none" stroke="var(--diagram-accent, #2156a6)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M144 79v30m-5-5 5 5 5-5M144 166v30m-5-5 5 5 5-5M144 263v30m-5-5 5 5 5-5M144 350v30m-5-5 5 5 5-5"/>
+    <path d="M268 411h13a15 15 0 0 0 15-15V63a15 15 0 0 0-15-15h-13m5-5-5 5 5 5"/>
+  </g>
+  <g fill="var(--diagram-surface, #fff)" stroke="var(--diagram-line, #c3d1e5)">
+    <rect x="20" y="109" width="248" height="57" rx="12"/>
+    <rect x="20" y="196" width="248" height="67" rx="12"/>
+    <rect x="20" y="293" width="248" height="57" rx="12"/>
+    <rect x="20" y="380" width="248" height="62" rx="12"/>
+  </g>
+  <rect x="20" y="17" width="248" height="62" rx="12" fill="var(--diagram-accent-soft, #e1edff)" stroke="var(--diagram-accent, #2156a6)"/>
+
+  <g fill="none" stroke="var(--diagram-accent, #2156a6)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M39 39v18h19m-15-5 5-6 4 2 6-8m-5 0h5v5"/>
+    <rect x="39" y="130" width="19" height="16" rx="2"/>
+    <path d="M39 135h19m-14-7v4m9-4v4m-10 8h3m4 0h3"/>
+    <circle cx="49" cy="230" r="9"/>
+    <path d="M49 225v5l4 2"/>
+    <path d="M39 313v17h19m-15-4v-5m5 5v-10m5 10v-7"/>
+    <path d="M40 404v15m8-15v15m8-15v15m-18-10h4m4 5h4m4-7h4"/>
+  </g>
+  <g fill="var(--diagram-ink, #152844)" font-size="16" font-weight="700">
+    <text x="74" y="54" data-l="vi">Dự báo lưu lượng</text>
+    <text x="74" y="54" data-l="en">Forecast contact volume</text>
+    <text x="74" y="143" data-l="vi">Lập lịch ca</text>
+    <text x="74" y="143" data-l="en">Schedule shifts</text>
+    <text x="74" y="224" data-l="vi">Theo dõi tuân thủ lịch</text>
+    <text x="74" y="224" data-l="en">Track adherence</text>
+    <text x="74" y="327" data-l="vi">Báo cáo</text>
+    <text x="74" y="327" data-l="en">Report</text>
+    <text x="74" y="417" data-l="vi">Điều chỉnh</text>
+    <text x="74" y="417" data-l="en">Adjust</text>
+  </g>
+  <g fill="var(--diagram-muted, #435774)" font-size="14" font-weight="500">
+    <text x="74" y="246" data-l="vi">Trong ngày</text>
+    <text x="74" y="246" data-l="en">Intraday</text>
+  </g>
+</svg>
