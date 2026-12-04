@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="gd-diagram" viewBox="0 0 320 560"
+     width="100%" role="img" aria-labelledby="gd-dpd-buckets-title-vi" aria-describedby="gd-dpd-buckets-desc-vi">
+  <title id="gd-dpd-buckets-title-vi" data-l="vi" xml:lang="vi">Phân nhóm theo DPD</title>
+  <title id="gd-dpd-buckets-title-en" data-l="en" xml:lang="en">Days past due (DPD) buckets</title>
+  <desc id="gd-dpd-buckets-desc-vi" data-l="vi" xml:lang="vi">Trước hạn từ D−3 đến D−1, dùng Agent less và voicebot. B1, từ 1 đến 30 ngày quá hạn, dùng Click to Call để chốt số tiền và ngày hứa trả. B2–B3, từ 31 đến 90 ngày, giao điện thoại viên cấp cao để đề xuất trả một phần hoặc cơ cấu. Nếu khách thất hứa, trưởng nhóm gọi trong ngày và hẹn lại trong vòng 3 ngày. Trên 90 ngày, chuyển đội thực địa hoặc pháp lý. Cách phân nhóm này dựa trên thông lệ và có thể điều chỉnh theo chính sách mỗi đơn vị.</desc>
+  <desc id="gd-dpd-buckets-desc-en" data-l="en" xml:lang="en">From D−3 to D−1 before the due date, use agentless dialing and a voicebot. For B1, 1–30 days past due, use click-to-call to agree on the payment amount and date. For B2–B3, 31–90 days past due, senior agents discuss partial payments or restructuring. If a promise is broken, the team lead calls the same day and agrees on a new date within three days. Beyond 90 days, refer the account to field collections or legal. These suggested buckets reflect common practice and can be adapted to each institution’s policy.</desc>
+  <style>
+    .gd-diagram:root{font-family:system-ui,sans-serif}
+    .gd-diagram:root [data-l="en"]{display:none}
+  </style>
+
+  <rect width="320" height="560" rx="20" fill="var(--diagram-bg, #f2f6fc)"/>
+  <rect x="16" y="58" width="288" height="62" rx="12" fill="var(--diagram-accent-soft, #e1edff)" stroke="var(--diagram-accent, #2156a6)"/>
+  <g fill="var(--diagram-surface, #fff)" stroke="var(--diagram-line, #75899f)">
+    <rect x="16" y="130" width="288" height="82" rx="12"/>
+    <rect x="16" y="222" width="288" height="82" rx="12"/>
+    <rect x="16" y="314" width="288" height="82" rx="12"/>
+    <rect x="16" y="406" width="288" height="70" rx="12"/>
+  </g>
+
+  <g fill="var(--diagram-ink, #152844)" font-weight="700">
+    <text x="16" y="35" font-size="20" data-l="vi">Phân nhóm theo DPD</text>
+    <text x="16" y="35" font-size="20" data-l="en">Days past due (DPD) buckets</text>
+    <g font-size="16">
+      <text x="28" y="82" data-l="vi">Nhắc trước hạn · D−3 đến D−1</text>
+      <text x="28" y="82" data-l="en">Pre-due reminder · D−3 to D−1</text>
+      <text x="28" y="154" data-l="vi">B1 · 1–30 ngày</text>
+      <text x="28" y="154" data-l="en">B1 · 1–30 days</text>
+      <text x="28" y="246" data-l="vi">B2–B3 · 31–90 ngày</text>
+      <text x="28" y="246" data-l="en">B2–B3 · 31–90 days</text>
+      <text x="28" y="338" data-l="vi">Thất hứa</text>
+      <text x="28" y="338" data-l="en">Broken promise</text>
+      <text x="28" y="430" data-l="vi">Trên 90 ngày</text>
+      <text x="28" y="430" data-l="en">Over 90 days</text>
+    </g>
+  </g>
+  <g fill="var(--diagram-muted, #435774)" font-size="14" font-weight="500">
+    <text x="28" y="104" data-l="vi">Agent less, voicebot</text>
+    <text x="28" y="104" data-l="en">Agentless dialing, voicebot</text>
+    <text x="28" y="176" data-l="vi">Click to Call để chốt số tiền</text>
+    <text x="28" y="196" data-l="vi">và ngày hứa trả (PTP)</text>
+    <text x="28" y="176" data-l="en">Click-to-call to agree on the amount</text>
+    <text x="28" y="196" data-l="en">and promise-to-pay (PTP) date</text>
+    <text x="28" y="268" data-l="vi">Điện thoại viên cấp cao đề xuất</text>
+    <text x="28" y="288" data-l="vi">trả một phần hoặc cơ cấu khoản vay</text>
+    <text x="28" y="268" data-l="en">Senior agents discuss partial</text>
+    <text x="28" y="288" data-l="en">payment or loan restructuring</text>
+    <text x="28" y="360" data-l="vi">Trưởng nhóm gọi trong ngày,</text>
+    <text x="28" y="380" data-l="vi">hẹn lại trong vòng 3 ngày</text>
+    <text x="28" y="360" data-l="en">Team lead calls the same day and</text>
+    <text x="28" y="380" data-l="en">sets a new date within 3 days</text>
+    <text x="28" y="452" data-l="vi">Chuyển đội thực địa hoặc pháp lý</text>
+    <text x="28" y="452" data-l="en">Refer to field collections or legal</text>
+    <text x="16" y="504" data-l="vi">Đề xuất theo thông lệ, mỗi đơn vị</text>
+    <text x="16" y="524" data-l="vi">chỉnh theo chính sách riêng.</text>
+    <text x="16" y="504" data-l="en">Suggested based on common practice.</text>
+    <text x="16" y="524" data-l="en">Adapt to your institution’s policy.</text>
+  </g>
+</svg>

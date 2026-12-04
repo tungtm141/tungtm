@@ -440,5 +440,31 @@
       "vi": "Chuyển đổi số CSKH trong BFSI nên bắt đầu từ đâu? Góc nhìn từ chiến lược ngành, ví dụ Techcombank, VIB và 5 bước hợp nhất các kênh."
     },
     "lastmod": "2026-11-28"
+  },
+  {
+    "slug": "phan-nhom-dpd-va-chuyen-chien-dich-tu-dong-trong-thu-hoi-no",
+    "n": 35,
+    "topic": "E",
+    "minutes": 7,
+    "title": {
+      "vi": "Phân nhóm DPD và chuyển chiến dịch tự động trong thu hồi nợ"
+    },
+    "summary": {
+      "vi": "Cách phân nhóm theo số ngày quá hạn, chuyển chiến dịch thu hồi nợ theo kết quả xử lý, ghi nhận cam kết thanh toán và cấu hình giới hạn cuộc gọi."
+    },
+    "lastmod": "2026-12-04"
+  },
+  {
+    "slug": "ban-cheo-the-va-bao-hiem-tuan-thu-khung-gio-dong-y-truoc-kich-ban",
+    "n": 36,
+    "topic": "E",
+    "minutes": 7,
+    "title": {
+      "vi": "Bán chéo thẻ và bảo hiểm tuân thủ: khung giờ, đồng ý trước, kịch bản"
+    },
+    "summary": {
+      "vi": "Cách tổ chức chiến dịch bán chéo thẻ và bảo hiểm từ chọn khách đã đồng ý tiếp thị, kiểm soát cuộc gọi và kịch bản tư vấn đến theo dõi đăng ký qua eKYC."
+    },
+    "lastmod": "2026-12-04"
   }
 ]

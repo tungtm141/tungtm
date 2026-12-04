@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="gd-diagram" viewBox="0 0 320 442"
+     width="100%" role="img" aria-labelledby="gd-loan-lifecycle-title-vi" aria-describedby="gd-loan-lifecycle-desc-vi">
+  <title id="gd-loan-lifecycle-title-vi" data-l="vi" xml:lang="vi">Vòng đời khoản vay</title>
+  <title id="gd-loan-lifecycle-title-en" data-l="en" xml:lang="en">Loan lifecycle</title>
+  <desc id="gd-loan-lifecycle-desc-vi" data-l="vi" xml:lang="vi">Ba chiến dịch dùng chung một nền tảng: bán mới, bán chéo khách hiện hữu, rồi nhắc nợ và thu hồi. Agent less lọc số liên lạc trước khi giao điện thoại viên. Bán chéo ưu tiên khách trả đúng hạn, có hạn mức duyệt trước và đã đồng ý tiếp thị. Voicebot nhắc trước hạn rồi điện thoại viên xử lý theo số ngày quá hạn. Khi khách nghe máy, hứa trả hoặc khoản vay quá hạn, quy tắc liên kết có thể tự tạo tác vụ trong chiến dịch đích, kèm thông tin khách hàng.</desc>
+  <desc id="gd-loan-lifecycle-desc-en" data-l="en" xml:lang="en">Three campaigns share one platform: new loan sales, cross-selling to existing customers, then reminders and collections. Agentless dialing screens numbers before handing calls to agents. Cross-selling focuses on customers who pay on time, have a pre-approved limit and have opted in to marketing. A voicebot sends pre-due reminders and agents handle overdue accounts by days past due. When a customer answers, promises to pay or a loan becomes overdue, a linking rule can create a task in the destination campaign with the customer details attached.</desc>
+  <style>
+    .gd-diagram:root{font-family:system-ui,sans-serif}
+    .gd-diagram:root [data-l="en"]{display:none}
+  </style>
+
+  <rect width="320" height="442" rx="20" fill="var(--diagram-bg, #f2f6fc)"/>
+  <g fill="var(--diagram-surface, #fff)" stroke="var(--diagram-line, #75899f)">
+    <rect x="16" y="77" width="288" height="69" rx="12"/>
+    <rect x="16" y="162" width="288" height="84" rx="12"/>
+    <rect x="16" y="262" width="288" height="69" rx="12"/>
+  </g>
+  <rect x="16" y="345" width="288" height="81" rx="12" fill="var(--diagram-accent-soft, #e1edff)"/>
+  <path d="M160 146v15m-4-5 4 5 4-5m-4 90v15m-4-5 4 5 4-5"
+        fill="none" stroke="var(--diagram-accent, #2156a6)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g fill="var(--diagram-ink, #152844)" font-weight="700">
+    <text x="16" y="34" font-size="20" data-l="vi">Vòng đời khoản vay</text>
+    <text x="16" y="34" font-size="20" data-l="en">Loan lifecycle</text>
+    <g font-size="16">
+      <text x="28" y="101" data-l="vi">Bán mới</text>
+      <text x="28" y="101" data-l="en">New loan sales</text>
+      <text x="28" y="186" data-l="vi">Bán chéo khách hiện hữu</text>
+      <text x="28" y="186" data-l="en">Cross-sell to existing customers</text>
+      <text x="28" y="286" data-l="vi">Nhắc nợ và thu hồi</text>
+      <text x="28" y="286" data-l="en">Reminders and collections</text>
+    </g>
+  </g>
+  <g fill="var(--diagram-muted, #435774)" font-size="14" font-weight="500">
+    <text x="16" y="56" data-l="vi">Ba chiến dịch trên một nền tảng</text>
+    <text x="16" y="56" data-l="en">Three campaigns on one platform</text>
+    <text x="28" y="123" data-l="vi">Agent less lọc số, rồi giao agent</text>
+    <text x="28" y="123" data-l="en">Agentless screening, then handoff</text>
+    <text x="28" y="208" data-l="vi">Trả đúng hạn, có hạn mức duyệt trước</text>
+    <text x="28" y="228" data-l="vi">và đã đồng ý nhận tiếp thị</text>
+    <text x="28" y="208" data-l="en">On-time payments, pre-approved</text>
+    <text x="28" y="228" data-l="en">credit limit and marketing consent</text>
+    <text x="28" y="308" data-l="vi">Voicebot nhắc, agent xử lý theo DPD</text>
+    <text x="28" y="308" data-l="en">Voicebot reminders, agents by DPD</text>
+  </g>
+  <g fill="var(--diagram-ink, #152844)" font-size="14">
+    <text x="28" y="369" font-weight="700" data-l="vi">Tự tạo tác vụ ở chiến dịch đích</text>
+    <text x="28" y="369" font-weight="700" data-l="en">Auto-create a task</text>
+    <text x="28" y="391" data-l="vi">Khi nghe máy, hứa trả hoặc quá hạn</text>
+    <text x="28" y="411" data-l="vi">theo quy tắc. Kèm thông tin khách.</text>
+    <text x="28" y="391" data-l="en">On answer, promise to pay or overdue</text>
+    <text x="28" y="411" data-l="en">status. Send details to target campaign.</text>
+  </g>
+</svg>

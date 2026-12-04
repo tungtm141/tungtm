@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="vi" data-lang="vi" data-title-vi="Phân nhóm DPD và chuyển chiến dịch tự động trong thu hồi nợ — Trương Mạnh Tùng">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Phân nhóm DPD và chuyển chiến dịch tự động trong thu hồi nợ — Trương Mạnh Tùng</title>
+<meta name="description" content="Cách phân nhóm theo số ngày quá hạn, chuyển chiến dịch thu hồi nợ theo kết quả xử lý, ghi nhận cam kết thanh toán và cấu hình giới hạn cuộc gọi.">
+<link rel="canonical" href="https://truongmanhtung.com/blog/phan-nhom-dpd-va-chuyen-chien-dich-tu-dong-trong-thu-hoi-no/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://truongmanhtung.com/blog/phan-nhom-dpd-va-chuyen-chien-dich-tu-dong-trong-thu-hoi-no/">
+<meta property="og:title" content="Phân nhóm DPD và chuyển chiến dịch tự động trong thu hồi nợ">
+<meta property="og:description" content="Cách phân nhóm theo số ngày quá hạn, chuyển chiến dịch thu hồi nợ theo kết quả xử lý, ghi nhận cam kết thanh toán và cấu hình giới hạn cuộc gọi.">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:image" content="https://truongmanhtung.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:author" content="https://www.linkedin.com/in/tungtm141">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/blog.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting",
+ "headline":"Phân nhóm DPD và chuyển chiến dịch tự động trong thu hồi nợ",
+ "description":"Cách phân nhóm theo số ngày quá hạn, chuyển chiến dịch thu hồi nợ theo kết quả xử lý, ghi nhận cam kết thanh toán và cấu hình giới hạn cuộc gọi.",
+ "inLanguage":"vi",
+ "image":"https://truongmanhtung.com/og-image.jpg",
+ "mainEntityOfPage":"https://truongmanhtung.com/blog/phan-nhom-dpd-va-chuyen-chien-dich-tu-dong-trong-thu-hoi-no/",
+ "author":{"@type":"Person","name":"Trương Mạnh Tùng","url":"https://truongmanhtung.com/"}}
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">Trương Mạnh Tùng</a>
+    <div class="right">
+      <a class="navlink hide-sm" href="/blog/"><span data-l="vi">Bài viết</span><span data-l="en">Insights</span></a>
+      <div class="lang" role="group" aria-label="Ngôn ngữ / Language">
+        <button type="button" data-set="vi" aria-pressed="true">VI</button>
+        <button type="button" data-set="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap narrow">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="/"><span data-l="vi">Trang chủ</span><span data-l="en">Home</span></a> / <a href="/blog/"><span data-l="vi">Bài viết</span><span data-l="en">Insights</span></a> / <a href="/blog/#campaign-autodialer">Campaign &amp; Autodialer</a></nav>
+
+  <header class="post-head">
+    <div class="meta">
+      <span class="tag">Campaign &amp; Autodialer</span>
+      <span><span data-l="vi">6 phút đọc</span><span data-l="en">6 min read</span></span>
+    </div>
+    <h1 lang="vi">Phân nhóm DPD và chuyển chiến dịch tự động trong thu hồi nợ</h1>
+    <p class="dek" data-l="vi">Từ ngày đến hạn và kết quả cuộc gọi, xác định hồ sơ cần chuyển đi đâu, ai tiếp nhận và hệ thống phải kiểm tra gì trước khi cho phép gọi.</p>
+  </header>
+
+  <p class="lang-note" data-l="en">This article is currently available in Vietnamese only.</p>
+
+  <article class="prose" lang="vi">
+    <div data-l="vi">
+      <p>Một khoản sắp đến hạn cần lời nhắc để khách chuẩn bị thanh toán. Khi khoản vay đã quá hạn, nhân viên có thể cần trao đổi để chốt ngày trả hoặc xem xét phương án thanh toán. Nếu khách đã hứa trả nhưng qua ngày hẹn vẫn chưa thực hiện, hồ sơ cần được ưu tiên theo dõi dựa trên cam kết đã ghi nhận.</p>
+
+      <h2>Vì sao cần phân nhóm theo DPD?</h2>
+      <p>DPD (days past due) là số ngày khoản thanh toán đã quá hạn. Dựa vào DPD, đội vận hành có thể gắn từng giai đoạn của khoản vay với kênh liên hệ, người xử lý và mục tiêu cụ thể. Cách phân nhóm cũng giúp dành thời gian của nhân viên có kinh nghiệm cho những hồ sơ cần trao đổi sâu hơn về phương án trả.</p>
+      <p>Khi đưa cách chia này vào chiến dịch, cần theo dõi cả ngày đến hạn của khoản vay lẫn ngày khách đã hẹn trả. Ngày đến hạn là cơ sở tính DPD. Ngày hẹn trả là cơ sở nhận biết một cam kết đã quá hạn. Hai mốc này quyết định hai kiểu chuyển hồ sơ khác nhau.</p>
+
+      <h2>Các nhóm và mục tiêu xử lý</h2>
+      <p>Cách chia dưới đây là thông lệ tham khảo. Mỗi đơn vị cần điều chỉnh ngưỡng, kênh liên hệ và người phụ trách theo chính sách riêng.</p>
+      <svg xmlns="http://www.w3.org/2000/svg" class="gd-diagram article-diagram" viewBox="0 0 320 560"
+           width="100%" role="img" aria-labelledby="gd-dpd-buckets-title-vi" aria-describedby="gd-dpd-buckets-desc-vi">
+        <title id="gd-dpd-buckets-title-vi" data-l="vi" xml:lang="vi">Phân nhóm theo DPD</title>
+        <title id="gd-dpd-buckets-title-en" data-l="en" xml:lang="en">Days past due (DPD) buckets</title>
+        <desc id="gd-dpd-buckets-desc-vi" data-l="vi" xml:lang="vi">Trước hạn từ D−3 đến D−1, dùng Agent less và voicebot. B1, từ 1 đến 30 ngày quá hạn, dùng Click to Call để chốt số tiền và ngày hứa trả. B2–B3, từ 31 đến 90 ngày, giao điện thoại viên cấp cao để đề xuất trả một phần hoặc cơ cấu. Nếu khách thất hứa, trưởng nhóm gọi trong ngày và hẹn lại trong vòng 3 ngày. Trên 90 ngày, chuyển đội thực địa hoặc pháp lý. Cách phân nhóm này dựa trên thông lệ và có thể điều chỉnh theo chính sách mỗi đơn vị.</desc>
+        <desc id="gd-dpd-buckets-desc-en" data-l="en" xml:lang="en">From D−3 to D−1 before the due date, use agentless dialing and a voicebot. For B1, 1–30 days past due, use click-to-call to agree on the payment amount and date. For B2–B3, 31–90 days past due, senior agents discuss partial payments or restructuring. If a promise is broken, the team lead calls the same day and agrees on a new date within three days. Beyond 90 days, refer the account to field collections or legal. These suggested buckets reflect common practice and can be adapted to each institution’s policy.</desc>
+        <style>
+          .gd-diagram:root{font-family:system-ui,sans-serif}
+          .gd-diagram:root [data-l="en"]{display:none}
+        </style>
+
+        <rect width="320" height="560" rx="20" fill="var(--diagram-bg, #f2f6fc)"/>
+        <rect x="16" y="58" width="288" height="62" rx="12" fill="var(--diagram-accent-soft, #e1edff)" stroke="var(--diagram-accent, #2156a6)"/>
+        <g fill="var(--diagram-surface, #fff)" stroke="var(--diagram-line, #75899f)">
+          <rect x="16" y="130" width="288" height="82" rx="12"/>
+          <rect x="16" y="222" width="288" height="82" rx="12"/>
+          <rect x="16" y="314" width="288" height="82" rx="12"/>
+          <rect x="16" y="406" width="288" height="70" rx="12"/>
+        </g>
+
+        <g fill="var(--diagram-ink, #152844)" font-weight="700">
+          <text x="16" y="35" font-size="20" data-l="vi">Phân nhóm theo DPD</text>
+          <text x="16" y="35" font-size="20" data-l="en">Days past due (DPD) buckets</text>
+          <g font-size="16">
+            <text x="28" y="82" data-l="vi">Nhắc trước hạn · D−3 đến D−1</text>
+            <text x="28" y="82" data-l="en">Pre-due reminder · D−3 to D−1</text>
+            <text x="28" y="154" data-l="vi">B1 · 1–30 ngày</text>
+            <text x="28" y="154" data-l="en">B1 · 1–30 days</text>
+            <text x="28" y="246" data-l="vi">B2–B3 · 31–90 ngày</text>
+            <text x="28" y="246" data-l="en">B2–B3 · 31–90 days</text>
+            <text x="28" y="338" data-l="vi">Thất hứa</text>
+            <text x="28" y="338" data-l="en">Broken promise</text>
+            <text x="28" y="430" data-l="vi">Trên 90 ngày</text>
+            <text x="28" y="430" data-l="en">Over 90 days</text>
+          </g>
+        </g>
+        <g fill="var(--diagram-muted, #435774)" font-size="14" font-weight="500">
+          <text x="28" y="104" data-l="vi">Agent less, voicebot</text>
+          <text x="28" y="104" data-l="en">Agentless dialing, voicebot</text>
+          <text x="28" y="176" data-l="vi">Click to Call để chốt số tiền</text>
+          <text x="28" y="196" data-l="vi">và ngày hứa trả (PTP)</text>
+          <text x="28" y="176" data-l="en">Click-to-call to agree on the amount</text>
+          <text x="28" y="196" data-l="en">and promise-to-pay (PTP) date</text>
+          <text x="28" y="268" data-l="vi">Điện thoại viên cấp cao đề xuất</text>
+          <text x="28" y="288" data-l="vi">trả một phần hoặc cơ cấu khoản vay</text>
+          <text x="28" y="268" data-l="en">Senior agents discuss partial</text>
+          <text x="28" y="288" data-l="en">payment or loan restructuring</text>
+          <text x="28" y="360" data-l="vi">Trưởng nhóm gọi trong ngày,</text>
+          <text x="28" y="380" data-l="vi">hẹn lại trong vòng 3 ngày</text>
+          <text x="28" y="360" data-l="en">Team lead calls the same day and</text>
+          <text x="28" y="380" data-l="en">sets a new date within 3 days</text>
+          <text x="28" y="452" data-l="vi">Chuyển đội thực địa hoặc pháp lý</text>
+          <text x="28" y="452" data-l="en">Refer to field collections or legal</text>
+          <text x="16" y="504" data-l="vi">Đề xuất theo thông lệ, mỗi đơn vị</text>
+          <text x="16" y="524" data-l="vi">chỉnh theo chính sách riêng.</text>
+          <text x="16" y="504" data-l="en">Suggested based on common practice.</text>
+          <text x="16" y="524" data-l="en">Adapt to your institution’s policy.</text>
+        </g>
+      </svg>
+      <ul>
+        <li><strong>Nhắc trước hạn (D−3 đến D−1).</strong> Hệ thống gọi tự động qua voicebot theo chế độ Agent less. Voicebot phụ trách lời nhắc để khách nhớ ngày đến hạn và chuẩn bị thanh toán.</li>
+        <li><strong>B1 (quá hạn 1–30 ngày).</strong> Nhân viên thu hồi nợ gọi bằng Click to Call từ hồ sơ. Mục tiêu của cuộc trao đổi là chốt cam kết thanh toán (promise to pay, viết tắt là PTP), trong đó có số tiền và ngày hẹn cụ thể.</li>
+        <li><strong>B2–B3 (quá hạn 31–90 ngày).</strong> Nhân viên thu hồi nợ cấp cao trực tiếp gọi để trao đổi về khả năng thanh toán. Mục tiêu là xác định phương án phù hợp, có thể là trả một phần hoặc xem xét cơ cấu.</li>
+        <li><strong>Thất hứa.</strong> Trưởng nhóm gọi trong ngày để rà soát cam kết đã quá ngày hẹn và thống nhất lại lịch thanh toán. Khoảng hẹn lại trong luồng này không quá 3 ngày theo cấu hình tham khảo.</li>
+        <li><strong>Quá hạn trên 90 ngày.</strong> Hồ sơ được bàn giao cho bộ phận xử lý thực địa hoặc pháp lý theo quy trình của đơn vị. Mục tiêu là giao hồ sơ cho đầu mối phù hợp để tiếp tục xử lý.</li>
+      </ul>
+      <figure class="unify-shot">
+        <a href="/assets/unify/danh-sach-chien-dich.webp" target="_blank" rel="noopener">
+          <img src="/assets/unify/danh-sach-chien-dich.webp" loading="lazy" decoding="async" width="1400" height="699" alt="Danh sách chiến dịch FinDemo hiển thị nhóm nghiệp vụ, chế độ quay số và nút chạy hoặc dừng.">
+        </a>
+        <figcaption>
+          <span data-l="vi">Danh sách chiến dịch và chế độ quay số.</span>
+          <span data-l="en">Campaign list and dialing modes.</span>
+        </figcaption>
+      </figure>
+
+      <h2>Liên kết và chạy quy tắc chuyển chiến dịch</h2>
+      <p>Mỗi nhóm có chiến dịch riêng. Một liên kết cần ghi rõ chiến dịch nguồn, điều kiện kích hoạt và chiến dịch đích. Khi đủ điều kiện, hệ thống tự tạo đầu việc ở chiến dịch đích, kèm thông tin khách hàng và kết quả xử lý cần thiết để người tiếp nhận tiếp tục công việc.</p>
+      <svg xmlns="http://www.w3.org/2000/svg" class="gd-diagram article-diagram" viewBox="0 0 320 455"
+           width="100%" role="img" aria-labelledby="gd-campaign-links-title-vi" aria-describedby="gd-campaign-links-desc-vi">
+        <title id="gd-campaign-links-title-vi" data-l="vi" xml:lang="vi">Liên kết chiến dịch</title>
+        <title id="gd-campaign-links-title-en" data-l="en" xml:lang="en">Campaign links</title>
+        <desc id="gd-campaign-links-desc-vi" data-l="vi" xml:lang="vi">Nhắc trước hạn chuyển sang B1 nếu đến hạn mà khách chưa trả. B1 chuyển sang Thất hứa khi quá ngày khách đã hẹn trả. Agent less chuyển sang Agent khi khách nghe máy. Liên kết chạy ngay sau khi lưu kết quả cuộc gọi, định kỳ, vào giờ đã đặt hoặc thủ công.</desc>
+        <desc id="gd-campaign-links-desc-en" data-l="en" xml:lang="en">Pre-due reminders move to B1 if payment is still outstanding on the due date. B1 moves to Broken promise once the promised payment date passes without payment. Agentless calls go to an agent when the customer answers. Links run after a call result is saved, on a recurring schedule, at a set time or manually.</desc>
+        <style>
+          .gd-diagram:root{font-family:system-ui,sans-serif}
+          .gd-diagram:root [data-l="en"]{display:none}
+        </style>
+
+        <rect width="320" height="455" rx="20" fill="var(--diagram-bg, #f2f6fc)"/>
+        <g fill="var(--diagram-surface, #fff)" stroke="var(--diagram-line, #75899f)">
+          <rect x="16" y="58" width="288" height="68" rx="12"/>
+          <rect x="16" y="136" width="288" height="68" rx="12"/>
+          <rect x="16" y="214" width="288" height="68" rx="12"/>
+        </g>
+        <rect x="16" y="296" width="288" height="143" rx="12" fill="var(--diagram-accent-soft, #e1edff)"/>
+        <path d="M164 79h12m-5-5 5 5-5 5M164 157h12m-5-5 5 5-5 5M164 235h12m-5-5 5 5-5 5"
+              fill="none" stroke="var(--diagram-accent, #2156a6)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <g fill="var(--diagram-ink, #152844)" font-weight="700">
+          <text x="16" y="35" font-size="20" data-l="vi">Liên kết chiến dịch</text>
+          <text x="16" y="35" font-size="20" data-l="en">Campaign links</text>
+          <g font-size="15">
+            <text x="28" y="84" data-l="vi">Nhắc trước hạn</text>
+            <text x="28" y="84" data-l="en">Pre-due reminder</text>
+            <text x="182" y="84" data-l="vi">B1</text>
+            <text x="182" y="84" data-l="en">B1</text>
+            <text x="28" y="162" data-l="vi">B1</text>
+            <text x="28" y="162" data-l="en">B1</text>
+            <text x="182" y="162" data-l="vi">Thất hứa</text>
+            <text x="182" y="162" data-l="en">Broken promise</text>
+            <text x="28" y="240" data-l="vi">Agent less</text>
+            <text x="28" y="240" data-l="en">Agentless dialing</text>
+            <text x="182" y="240" data-l="vi">Agent</text>
+            <text x="182" y="240" data-l="en">Agent</text>
+            <text x="28" y="322" data-l="vi">Chế độ chạy liên kết</text>
+            <text x="28" y="322" data-l="en">When links run</text>
+          </g>
+        </g>
+        <g fill="var(--diagram-muted, #435774)" font-size="14" font-weight="500">
+          <text x="28" y="108" data-l="vi">Đến hạn mà khách chưa trả</text>
+          <text x="28" y="108" data-l="en">Unpaid on the due date</text>
+          <text x="28" y="186" data-l="vi">Quá ngày đã hứa mà vẫn chưa trả</text>
+          <text x="28" y="186" data-l="en">Unpaid after the promised date</text>
+          <text x="28" y="264" data-l="vi">Khách nghe máy</text>
+          <text x="28" y="264" data-l="en">Customer answers</text>
+        </g>
+        <g fill="var(--diagram-accent, #2156a6)">
+          <circle cx="31" cy="344" r="2.5"/>
+          <circle cx="31" cy="368" r="2.5"/>
+          <circle cx="31" cy="392" r="2.5"/>
+          <circle cx="31" cy="416" r="2.5"/>
+        </g>
+        <g fill="var(--diagram-ink, #152844)" font-size="14" font-weight="500">
+          <text x="43" y="349" data-l="vi">Ngay khi lưu kết quả cuộc gọi</text>
+          <text x="43" y="349" data-l="en">As soon as the call result is saved</text>
+          <text x="43" y="373" data-l="vi">Định kỳ</text>
+          <text x="43" y="373" data-l="en">On a recurring schedule</text>
+          <text x="43" y="397" data-l="vi">Theo giờ đã đặt</text>
+          <text x="43" y="397" data-l="en">At a set time</text>
+          <text x="43" y="421" data-l="vi">Thủ công</text>
+          <text x="43" y="421" data-l="en">Manually</text>
+        </g>
+      </svg>
+      <ul>
+        <li><strong>Nhắc trước hạn → B1.</strong> Chuyển khi đến hạn mà khoản thanh toán chưa được thực hiện, theo quy tắc ghi nhận quá hạn của đơn vị.</li>
+        <li><strong>B1 → Thất hứa.</strong> Chuyển khi đã ghi nhận PTP và khách chưa thanh toán theo cam kết sau ngày hẹn.</li>
+        <li><strong>Agent less → Agent.</strong> Khi hệ thống ghi nhận có người nghe máy, có thể tạo đầu việc cho nhân viên. Nhân viên vẫn cần xác minh người nghe trước khi trao đổi về khoản vay.</li>
+      </ul>
+      <p>Quy tắc có thể chạy ngay sau khi lưu kết quả cuộc gọi, định kỳ, theo giờ đã đặt hoặc khi được kích hoạt thủ công. Chạy ngay phù hợp với điều kiện đã có trong kết quả cuộc gọi. Chạy định kỳ hoặc theo giờ phù hợp với việc rà soát mốc đến hạn và mốc hẹn trả. Chế độ thủ công cho phép người vận hành chủ động khởi chạy đợt rà soát.</p>
+      <p>Kết quả nào được dùng để chuyển hồ sơ cần thống nhất từ lúc thiết kế mã kết quả và luồng dữ liệu. Hai phần này được trình bày chi tiết hơn trong bài <a href="/blog/ket-noi-chien-dich-goi-ra-voi-crm-6-diem-can-thong-nhat-truoc/">kết nối chiến dịch gọi ra với CRM</a>.</p>
+
+      <figure class="unify-shot">
+        <a href="/assets/unify/lien-ket-chien-dich.webp" target="_blank" rel="noopener">
+          <img src="/assets/unify/lien-ket-chien-dich.webp" loading="lazy" decoding="async" width="1400" height="428" alt="Bảng liên kết hiển thị chiến dịch nguồn, chiến dịch đích, chế độ thực thi và trạng thái.">
+        </a>
+        <figcaption>
+          <span data-l="vi">Cấu hình liên kết giữa các chiến dịch.</span>
+          <span data-l="en">Links configured between campaigns.</span>
+        </figcaption>
+      </figure>
+      <figure class="unify-shot">
+        <a href="/assets/unify/danh-sach-task-thu-hoi.webp" target="_blank" rel="noopener">
+          <img src="/assets/unify/danh-sach-task-thu-hoi.webp" loading="lazy" decoding="async" width="1400" height="799" alt="Danh sách nhiệm vụ thu hồi nợ hiển thị loại khoản vay và bộ lọc, với thông tin nhận diện và số tiền đã che.">
+        </a>
+        <figcaption>
+          <span data-l="vi">Danh sách nhiệm vụ thu hồi và bộ lọc.</span>
+          <span data-l="en">Debt collection tasks and filters.</span>
+        </figcaption>
+      </figure>
+
+      <h2>Kịch bản nhắc nợ và ghi nhận cam kết</h2>
+      <svg xmlns="http://www.w3.org/2000/svg" class="campaign-art article-diagram" viewBox="0 0 320 564" width="100%"
+           role="img" aria-labelledby="uc-collection-script-title-vi" aria-describedby="uc-collection-script-desc-vi"
+           style="display:block;height:auto;font-family:var(--diagram-font,'Be Vietnam Pro',system-ui,sans-serif)">
+        <title id="uc-collection-script-title-vi" data-l="vi" xml:lang="vi">Kịch bản nhắc nợ</title>
+        <title id="uc-collection-script-title-en" data-l="en" xml:lang="en">Debt reminder script</title>
+        <desc id="uc-collection-script-desc-vi" data-l="vi" xml:lang="vi">Xác minh chủ hợp đồng trước khi trao đổi về khoản vay. Nếu người thân nghe máy, chỉ để lại lời nhắn. Với đúng người, xác nhận số tiền, ngày hẹn và kênh cho cam kết trả nợ. Hệ thống tự ghi kết quả.</desc>
+        <desc id="uc-collection-script-desc-en" data-l="en" xml:lang="en">Verify the contract holder before discussing the loan. Leave a message if a relative answers. With the contract holder, confirm the amount, date and channel for the promise to pay. Outcomes are logged automatically.</desc>
+        <style>
+          .campaign-art:root[data-lang="en"] text[data-l="vi"],
+          .campaign-art:root:not([data-lang="en"]) text[data-l="en"]{display:none}
+          .campaign-art .field{fill:var(--diagram-bg,#f4f7fa)}
+          .campaign-art .card{fill:var(--diagram-surface,#fff);stroke:var(--diagram-line,#c9d7e2)}
+          .campaign-art .soft{fill:var(--diagram-accent-soft,#ddf2ed);stroke:var(--diagram-accent,#09675f)}
+          .campaign-art .wire,.campaign-art .icon{fill:none;stroke:var(--diagram-accent,#09675f);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+          .campaign-art .hairline{fill:none;stroke:var(--diagram-line,#c9d7e2);stroke-linecap:round}
+          .campaign-art .placeholder{fill:none;stroke:var(--diagram-placeholder,#c0cad4);stroke-width:5;stroke-linecap:round}
+          .campaign-art .heading,.campaign-art .label{fill:var(--diagram-ink,#10243a);font-weight:700}
+          .campaign-art .heading{font-size:19px}
+          .campaign-art .label{font-size:15px}
+          .campaign-art .body{fill:var(--diagram-muted,#455972);font-size:14px}
+          .campaign-art .tag{fill:var(--diagram-accent,#09675f);font-size:14px;font-weight:600}
+        </style>
+        <rect x="0" y="0" width="320" height="564" rx="20" class="field"/>
+        <text x="20" y="34" class="heading" data-l="vi">Kịch bản nhắc nợ</text>
+        <text x="20" y="34" class="heading" data-l="en">Debt reminder script</text>
+        <path d="M160 128v14H24v161h17m-5-4 5 4-5 4M24 204h17m-5-4 5 4-5 4" class="wire"/>
+        <path d="M280 204h16v251H160v16m-4-5 4 5 4-5M160 428v27" class="wire"/>
+        <rect x="16" y="52" width="288" height="76" rx="12" class="soft"/>
+        <text x="31" y="80" class="label" data-l="vi">Xác minh đúng chủ hợp đồng</text>
+        <text x="31" y="80" class="label" data-l="en">Verify the contract holder</text>
+        <text x="31" y="103" class="body" data-l="vi">Xác minh trước khi nói về khoản vay.</text>
+        <text x="31" y="103" class="body" data-l="en">Verify before discussing the loan.</text>
+        <rect x="42" y="154" width="238" height="100" rx="12" class="card"/>
+        <text x="56" y="182" class="label" data-l="vi">Người thân nghe máy</text>
+        <text x="56" y="182" class="label" data-l="en">A relative answers</text>
+        <text x="56" y="205" class="body" data-l="vi">Chỉ để lại lời nhắn.<tspan x="56" dy="21">Giữ kín thông tin khoản nợ.</tspan></text>
+        <text x="56" y="205" class="body" data-l="en">Leave a message only.<tspan x="56" dy="21">Keep debt details private.</tspan></text>
+        <rect x="42" y="272" width="238" height="156" rx="12" class="card"/>
+        <text x="56" y="300" class="label" data-l="vi">Đúng chủ hợp đồng</text>
+        <text x="56" y="300" class="label" data-l="en">Contract holder answers</text>
+        <text x="56" y="322" class="body" data-l="vi">Trao đổi về khoản cần trả.</text>
+        <text x="56" y="322" class="body" data-l="en">Discuss the payment due.</text>
+        <path d="M56 336h210" class="hairline"/>
+        <text x="56" y="358" class="tag" data-l="vi">Chốt cam kết trả nợ (PTP)</text>
+        <text x="56" y="358" class="tag" data-l="en">Agree a promise to pay (PTP)</text>
+        <text x="56" y="381" class="body" data-l="vi">Số tiền · Ngày hẹn ≤ 7 ngày<tspan x="56" dy="21">Kênh thanh toán</tspan></text>
+        <text x="56" y="381" class="body" data-l="en">Amount · Due within 7 days<tspan x="56" dy="21">Payment channel</tspan></text>
+        <rect x="16" y="472" width="288" height="76" rx="12" class="soft"/>
+        <text x="31" y="500" class="label" data-l="vi">Tự ghi kết quả</text>
+        <text x="31" y="500" class="label" data-l="en">Log outcomes automatically</text>
+        <text x="31" y="523" class="body" data-l="vi">Lưu kết quả theo từng câu trả lời.</text>
+        <text x="31" y="523" class="body" data-l="en">Save the outcome of each answer.</text>
+      </svg>
+      <p>Mở đầu cuộc gọi bằng bước xác minh đúng chủ hợp đồng trước khi đề cập khoản vay. Nếu người thân nghe máy, nhánh kịch bản chỉ để lại lời nhắn trung tính, không tiết lộ khoản nợ. Hệ thống ghi kết quả theo câu trả lời để phân biệt trường hợp đã gặp đúng người với trường hợp người khác nghe máy.</p>
+      <p>Khi khách đồng ý cam kết trả, kịch bản yêu cầu nhập đủ số tiền, ngày hẹn và kênh thanh toán. Ngày hẹn PTP ban đầu không quá 7 ngày theo luồng tham khảo. Mốc hẹn lại của nhóm Thất hứa được cấu hình riêng. Lưu từng câu trả lời thành kết quả giúp đội vận hành biết hồ sơ đang ở nhánh nào và có đủ dữ liệu để rà soát cam kết khi đến ngày hẹn.</p>
+
+      <figure class="unify-shot">
+        <a href="/assets/unify/kich-ban-nhac-no.webp" target="_blank" rel="noopener">
+          <img src="/assets/unify/kich-ban-nhac-no.webp" loading="lazy" decoding="async" width="1400" height="699" alt="Sơ đồ kịch bản nhắc nợ thể hiện các nhánh xác minh, thông báo quá hạn và ghi nhận cam kết thanh toán.">
+        </a>
+        <figcaption>
+          <span data-l="vi">Các nhánh xử lý trong trình soạn kịch bản nhắc nợ.</span>
+          <span data-l="en">Branches in the payment reminder script editor.</span>
+        </figcaption>
+      </figure>
+
+      <h2>Đưa khung giờ và trần gọi vào cấu hình</h2>
+      <p>Thông tư 18/2019 áp dụng cho công ty tài chính, với khung nhắc nợ từ 7 giờ đến 21 giờ, tối đa 5 lần mỗi ngày và không liên hệ người không có nghĩa vụ. Ngân hàng áp dụng chính sách nội bộ và bộ quy tắc của Hiệp hội Ngân hàng.</p>
+      <p>Hệ thống kiểm tra khung giờ và trần trước khi cho phép gọi. Bộ đếm tính theo khách hàng và dùng chung giữa các chiến dịch nhắc nợ, để số lượt đã gọi vẫn được tính khi hồ sơ chuyển nhóm. Cùng một cấu hình giới hạn cần được áp dụng cho lượt gọi tự động và lượt gọi do nhân viên khởi tạo.</p>
+      <figure class="unify-shot">
+        <a href="/assets/unify/khung-gio-goi.webp" target="_blank" rel="noopener">
+          <img src="/assets/unify/khung-gio-goi.webp" loading="lazy" decoding="async" width="1400" height="259" alt="Mục Lịch biểu cho phép đặt giờ bắt đầu và kết thúc gọi của chiến dịch.">
+        </a>
+        <figcaption>
+          <span data-l="vi">Cấu hình giờ bắt đầu và kết thúc gọi.</span>
+          <span data-l="en">Configuration for calling start and end times.</span>
+        </figcaption>
+      </figure>
+      <figure class="unify-shot">
+        <a href="/assets/unify/tran-cuoc-goi.webp" target="_blank" rel="noopener">
+          <img src="/assets/unify/tran-cuoc-goi.webp" loading="lazy" decoding="async" width="1173" height="237" alt="Mục trần cuộc gọi cho phép giới hạn số cuộc gọi mỗi ngày và dùng chung bộ đếm trong nhóm chiến dịch.">
+        </a>
+        <figcaption>
+          <span data-l="vi">Cấu hình trần gọi và bộ đếm dùng chung trong nhóm chiến dịch.</span>
+          <span data-l="en">Call limits and the shared counter for a campaign group.</span>
+        </figcaption>
+      </figure>
+      <p>Quyền truy cập có thể đặt theo từng trường. Nhân viên chỉ thấy số điện thoại đã che bớt và đọc dữ liệu khoản vay. Các trường khác có thể giới hạn cho quản trị viên hoặc chỉ hiển thị sau khi gọi. Việc kiểm soát truy cập này gắn với Luật Bảo vệ dữ liệu cá nhân 2025, trong đó dữ liệu tài chính thuộc nhóm dữ liệu nhạy cảm.</p>
+
+      <h2>Các chỉ số nên theo dõi</h2>
+      <ul>
+        <li>Tỷ lệ liên lạc đúng người</li>
+        <li>Tỷ lệ hứa trả</li>
+        <li>Tỷ lệ giữ cam kết</li>
+        <li>Tỷ lệ chuyển B1 sang B2</li>
+        <li>Số tiền thu so với chỉ tiêu</li>
+        <li>Số lượt vi phạm khung giờ hoặc trần gọi</li>
+      </ul>
+      <p>Bài <a href="/blog/danh-gia-hieu-qua-chien-dich-goi-ra-cac-chi-so-can-theo-doi/">đánh giá hiệu quả chiến dịch gọi ra</a> trình bày cách đọc các chỉ số liên lạc, gặp đúng người và kết quả xử lý theo từng chặng.</p>
+    </div>
+  </article>
+
+  <section class="sources" data-l="vi" aria-label="Nguồn tham khảo">
+    <h2>Nguồn tham khảo</h2>
+    <ol>
+      <li>Tài liệu nội bộ về vận hành chiến dịch gọi ra và thu hồi nợ, dùng làm nguồn cho cách phân nhóm và cấu hình tham khảo.</li>
+      <li>Thông tư 18/2019</li>
+      <li>Nghị định 91/2020</li>
+      <li>Luật Các tổ chức tín dụng 2024</li>
+      <li>Bộ quy tắc của Hiệp hội Ngân hàng</li>
+      <li>Luật Bảo vệ dữ liệu cá nhân 2025</li>
+    </ol>
+  </section>
+
+  <aside class="author" aria-label="Tác giả / Author">
+    <div class="av" aria-hidden="true">TT</div>
+    <div>
+      <p class="name">Trương Mạnh Tùng</p>
+      <p class="sub"><span data-l="vi">Account Manager tại BaseBS, đồng hành cùng ngân hàng, tài chính, bảo hiểm trong xây dựng và vận hành Contact Center.</span><span data-l="en">Account Manager at BaseBS, helping banks, finance and insurance companies build and run their Contact Centers.</span></p>
+    </div>
+  </aside>
+  <p class="disclaimer"><span data-l="vi">Bài viết thể hiện góc nhìn cá nhân của tác giả, không phải quan điểm chính thức của BaseBS hay khách hàng được nhắc tới.</span><span data-l="en">Views are the author's own and do not represent BaseBS or any client mentioned.</span></p>
+
+  <nav class="post-nav"><a href="/blog/"><span data-l="vi">← Tất cả bài viết</span><span data-l="en">← All posts</span></a></nav>
+</main>
+
+<footer><div class="wrap">© 2026 Trương Mạnh Tùng · <a href="/">truongmanhtung.com</a></div></footer>
+<script src="/assets/blog.js" defer></script>
+</body>
+</html>

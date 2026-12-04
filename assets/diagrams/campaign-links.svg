@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="gd-diagram" viewBox="0 0 320 455"
+     width="100%" role="img" aria-labelledby="gd-campaign-links-title-vi" aria-describedby="gd-campaign-links-desc-vi">
+  <title id="gd-campaign-links-title-vi" data-l="vi" xml:lang="vi">Liên kết chiến dịch</title>
+  <title id="gd-campaign-links-title-en" data-l="en" xml:lang="en">Campaign links</title>
+  <desc id="gd-campaign-links-desc-vi" data-l="vi" xml:lang="vi">Nhắc trước hạn chuyển sang B1 nếu đến hạn mà khách chưa trả. B1 chuyển sang Thất hứa khi quá ngày khách đã hẹn trả. Agent less chuyển sang Agent khi khách nghe máy. Liên kết chạy ngay sau khi lưu kết quả cuộc gọi, định kỳ, vào giờ đã đặt hoặc thủ công.</desc>
+  <desc id="gd-campaign-links-desc-en" data-l="en" xml:lang="en">Pre-due reminders move to B1 if payment is still outstanding on the due date. B1 moves to Broken promise once the promised payment date passes without payment. Agentless calls go to an agent when the customer answers. Links run after a call result is saved, on a recurring schedule, at a set time or manually.</desc>
+  <style>
+    .gd-diagram:root{font-family:system-ui,sans-serif}
+    .gd-diagram:root [data-l="en"]{display:none}
+  </style>
+
+  <rect width="320" height="455" rx="20" fill="var(--diagram-bg, #f2f6fc)"/>
+  <g fill="var(--diagram-surface, #fff)" stroke="var(--diagram-line, #75899f)">
+    <rect x="16" y="58" width="288" height="68" rx="12"/>
+    <rect x="16" y="136" width="288" height="68" rx="12"/>
+    <rect x="16" y="214" width="288" height="68" rx="12"/>
+  </g>
+  <rect x="16" y="296" width="288" height="143" rx="12" fill="var(--diagram-accent-soft, #e1edff)"/>
+  <path d="M164 79h12m-5-5 5 5-5 5M164 157h12m-5-5 5 5-5 5M164 235h12m-5-5 5 5-5 5"
+        fill="none" stroke="var(--diagram-accent, #2156a6)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="var(--diagram-ink, #152844)" font-weight="700">
+    <text x="16" y="35" font-size="20" data-l="vi">Liên kết chiến dịch</text>
+    <text x="16" y="35" font-size="20" data-l="en">Campaign links</text>
+    <g font-size="15">
+      <text x="28" y="84" data-l="vi">Nhắc trước hạn</text>
+      <text x="28" y="84" data-l="en">Pre-due reminder</text>
+      <text x="182" y="84" data-l="vi">B1</text>
+      <text x="182" y="84" data-l="en">B1</text>
+      <text x="28" y="162" data-l="vi">B1</text>
+      <text x="28" y="162" data-l="en">B1</text>
+      <text x="182" y="162" data-l="vi">Thất hứa</text>
+      <text x="182" y="162" data-l="en">Broken promise</text>
+      <text x="28" y="240" data-l="vi">Agent less</text>
+      <text x="28" y="240" data-l="en">Agentless dialing</text>
+      <text x="182" y="240" data-l="vi">Agent</text>
+      <text x="182" y="240" data-l="en">Agent</text>
+      <text x="28" y="322" data-l="vi">Chế độ chạy liên kết</text>
+      <text x="28" y="322" data-l="en">When links run</text>
+    </g>
+  </g>
+  <g fill="var(--diagram-muted, #435774)" font-size="14" font-weight="500">
+    <text x="28" y="108" data-l="vi">Đến hạn mà khách chưa trả</text>
+    <text x="28" y="108" data-l="en">Unpaid on the due date</text>
+    <text x="28" y="186" data-l="vi">Quá ngày đã hứa mà vẫn chưa trả</text>
+    <text x="28" y="186" data-l="en">Unpaid after the promised date</text>
+    <text x="28" y="264" data-l="vi">Khách nghe máy</text>
+    <text x="28" y="264" data-l="en">Customer answers</text>
+  </g>
+  <g fill="var(--diagram-accent, #2156a6)">
+    <circle cx="31" cy="344" r="2.5"/>
+    <circle cx="31" cy="368" r="2.5"/>
+    <circle cx="31" cy="392" r="2.5"/>
+    <circle cx="31" cy="416" r="2.5"/>
+  </g>
+  <g fill="var(--diagram-ink, #152844)" font-size="14" font-weight="500">
+    <text x="43" y="349" data-l="vi">Ngay khi lưu kết quả cuộc gọi</text>
+    <text x="43" y="349" data-l="en">As soon as the call result is saved</text>
+    <text x="43" y="373" data-l="vi">Định kỳ</text>
+    <text x="43" y="373" data-l="en">On a recurring schedule</text>
+    <text x="43" y="397" data-l="vi">Theo giờ đã đặt</text>
+    <text x="43" y="397" data-l="en">At a set time</text>
+    <text x="43" y="421" data-l="vi">Thủ công</text>
+    <text x="43" y="421" data-l="en">Manually</text>
+  </g>
+</svg>
