@@ -193,7 +193,7 @@ h3{font-size:var(--type-card);line-height:1.3;letter-spacing:-.025em}
 
 .path,.steps,.layers{margin:0;padding:0;list-style:none}
 .path{
-  position:relative;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:var(--space-2);
+  position:relative;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:var(--space-2);
   padding:var(--space-4);background:var(--surface);
   border:1px solid var(--line);border-radius:var(--radius-card);
 }
@@ -230,23 +230,12 @@ h3{font-size:var(--type-card);line-height:1.3;letter-spacing:-.025em}
 .diagram-slots:has(.gd-diagram:not([hidden])){margin-top:var(--space-4)}
 .gd-diagram{display:block;width:min(100%,22.5rem);height:auto;margin-inline:auto}
 .gd-diagram[hidden]{display:none}
-.gd-diagram[data-solution="finance"] + .gd-diagram[data-solution="finance"]{margin-top:var(--space-4)}
-.finance-shots{display:grid;gap:var(--space-4);margin-top:var(--space-5)}
-.finance-shots[hidden]{display:none}
-.finance-shots figure{min-width:0;margin:0}
-.finance-shots a{display:block;border-radius:var(--radius-control)}
-.finance-shots img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line);border-radius:var(--radius-control)}
-.finance-shots figcaption{margin-top:var(--space-2);color:var(--muted);font-size:var(--type-small)}
-@media (min-width:561px){
-  .finance-shots{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
 @media (min-width:761px){
-  .solution-content:has(.gd-diagram:not([hidden], [data-solution="finance"])){
+  .solution-content:has(.gd-diagram:not([hidden])){
     display:grid;grid-template-columns:minmax(0,1fr) clamp(20rem,30vw,22.5rem);
     gap:var(--space-5);align-items:start;
   }
-  .solution-content:has(.gd-diagram[data-solution="finance"]:not([hidden])){max-width:42rem;margin-inline:auto}
-  .diagram-slots:has(.gd-diagram:not([hidden], [data-solution="finance"])){margin-top:0}
+  .diagram-slots:has(.gd-diagram:not([hidden])){margin-top:0}
 }
 
 .case{display:grid;grid-template-rows:auto auto auto auto 1fr;align-content:start}
@@ -335,6 +324,139 @@ footer{padding-block:var(--space-5);color:var(--muted);font-size:var(--type-smal
   .photo{max-width:120px;box-shadow:none}
   .reveal-in{animation:none}
 }
+.unify-gallery h3 { margin-bottom: .7rem; }
+.unify-thumbs { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .55rem; }
+.unify-shot { min-width: 0; margin: 0; padding: .4rem; background: var(--surface); border: 1px solid var(--line); border-radius: .625rem; }
+.unify-shot a { display: block; border-radius: .375rem; cursor: zoom-in; }
+.unify-shot a:hover { outline: 2px solid var(--signal); outline-offset: 2px; }
+.unify-shot img { display: block; width: 100%; height: 3.5rem; object-fit: contain; background: #f2f4f8; border-radius: inherit; }
+.unify-shot figcaption { margin-top: .35rem; color: var(--muted); font-size: .8125rem; line-height: 1.35; }
+.unify-shot .shot-demo { display: block; width: max-content; max-width: 100%; margin-top: .25rem; }
+.unify-diagrams, .unify-gallery { min-width: 0; }
+.unify-controls[hidden] { display: none; }
+.solution-content[data-active="finance"] {
+  display: grid;
+  gap: 1.25rem 1.75rem;
+  align-items: start;
+  padding: clamp(.75rem,2.2vw,1.75rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+.solution-content[data-active="finance"] .detail { padding: 0; min-height: 0; border: 0; box-shadow: none; }
+.solution-content[data-active="finance"] .diagram-slots { display: none; }
+.unify-controls { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .3rem; margin: 0 0 .6rem; }
+.unify-controls button {
+  padding: .45rem .25rem;
+  min-height: 44px;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--control-line);
+  border-radius: .55rem;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: .875rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.unify-controls button[aria-selected="true"] { background: var(--signal); color: var(--on-signal); border-color: var(--signal); }
+.unify-flow { padding: .75rem; background: var(--bg); border: 1px solid var(--line); border-radius: .75rem; }
+.unify-flow h4 { margin: 0; font-size: 1rem; }
+.unify-flow p { margin: .2rem 0 0; color: var(--muted); font-size: .875rem; line-height: 1.45; }
+.unify-flow .unify-nodes { display: grid; gap: .45rem; margin-top: .5rem; }
+.unify-step { padding: .45rem .65rem; border: 1px solid var(--line); border-radius: .55rem; background: var(--surface); font-size: .9rem; line-height: 1.4; }
+.unify-step-em { background: var(--signal-soft); }
+.unify-lifecycle .unify-nodes { gap: .85rem; }
+.unify-lifecycle .unify-step + .unify-step:not(.unify-step-em) { position: relative; }
+.unify-lifecycle .unify-step + .unify-step:not(.unify-step-em)::before {
+  content: "";
+  position: absolute;
+  top: -.75rem;
+  left: calc(50% - .2rem);
+  width: .4rem;
+  height: .4rem;
+  border: solid var(--signal);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.unify-connection { color: var(--signal); padding-inline: .3em; }
+.unify-modes { display: flex; flex-wrap: wrap; gap: .25rem .9rem; padding-inline-start: 1rem; margin: .35rem 0 0; font-size: .875rem; }
+.unify-description { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (min-width: 58rem) {
+  .solution-content[data-active="finance"] { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); grid-template-rows: auto 1fr; }
+  .unify-gallery { grid-column: 2; grid-row: 1 / span 2; }
+  .unify-lifecycle .unify-nodes { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .unify-lifecycle .unify-step-em { grid-column: 1 / -1; }
+  .unify-lifecycle .unify-step + .unify-step:not(.unify-step-em)::before {
+    top: calc(50% - .2rem);
+    left: -.72rem;
+    transform: rotate(-45deg);
+  }
+}
+@media (min-width: 36rem) {
+  .unify-dpd .unify-nodes { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 57.99rem) {
+  .unify-thumbs {
+    grid-template: repeat(2,auto) / none;
+    grid-auto-flow: column;
+    grid-auto-columns: clamp(8.25rem, 29vw, 12rem);
+    overflow-x: auto;
+    padding: .25rem .25rem .5rem;
+    scrollbar-width: thin;
+    scrollbar-color: var(--control-line) transparent;
+  }
+}
+
+:root { --shot-accent: var(--signal); --shot-accent-soft: var(--signal-soft); }
+
+html:has(.shot-dialog[open]) { overflow: hidden; }
+.shot-dialog {
+  width: min(75rem, calc(100% - 1.5rem));
+  max-height: calc(100dvh - 1.5rem);
+  padding: clamp(.5rem, 1.6vw, 1.25rem);
+  border: 1px solid var(--control-line);
+  border-radius: 1rem;
+  background: var(--surface);
+  color: var(--ink);
+  overscroll-behavior: contain;
+}
+.shot-dialog::backdrop { background: #050b16db; }
+.shot-toolbar, .shot-footer { display: flex; align-items: center; gap: .5rem; }
+.shot-toolbar { justify-content: space-between; margin-bottom: .5rem; }
+.shot-footer { justify-content: space-between; margin-top: .5rem; }
+.shot-position { color: var(--muted); font-size: .875rem; padding-inline: .5rem; }
+.shot-stage {
+  display: grid;
+  place-items: center;
+  min-height: min(32dvh, 13rem);
+  background: var(--bg);
+  border-radius: .5rem;
+}
+.shot-stage img { width: auto; height: auto; max-width: 100%; max-height: min(70dvh, calc(100dvh - 12rem)); object-fit: contain; }
+.shot-dialog button {
+  flex: 0 0 44px;
+  min-height: 44px;
+  border: 1px solid var(--control-line);
+  border-radius: .5rem;
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+  font: 1.5rem/1 system-ui, sans-serif;
+}
+.shot-dialog button:hover { background: var(--shot-accent-soft); }
+#shot-caption { min-width: 0; margin: 0; text-align: center; font-size: .875rem; line-height: 1.45; }
+.shot-demo {
+  display: inline-block;
+  padding: .12rem .4rem;
+  border-radius: .3rem;
+  background: var(--shot-accent-soft);
+  color: var(--shot-accent);
+  font-size: .8125rem;
+  font-weight: 700;
+}
+#shot-caption .shot-demo { margin-inline-start: .35rem; }
 </style>
 </head>
 <body>
@@ -413,7 +535,7 @@ footer{padding-block:var(--space-5);color:var(--muted);font-size:var(--type-smal
             <path d="M34 16h4a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H24a4 4 0 0 1-3.5-2M34 24h3m-3 6h3"/>
           </svg>
           <h3><span data-l="vi">Thông tin khách hàng rời rạc</span><span data-l="en">Fragmented customer information</span></h3><p><span data-l="vi">Điện thoại viên thấy đủ hồ sơ và lịch sử tương tác ngay khi cuộc gọi đến; mọi yêu cầu được theo dõi theo ticket và SLA.</span><span data-l="en">Agents see the full profile and interaction history as the call arrives; every request is tracked by ticket and SLA.</span></p><span class="go"><span data-l="vi">Xem giải pháp</span><span data-l="en">See solution</span> →</span></a>
-        <a class="problem" href="#giai-phap" data-go="camp">
+        <a class="problem" href="#giai-phap" data-go="finance">
           <svg class="illustration-icon" viewBox="0 0 48 48" aria-hidden="true">
             <path d="m15 21 4-3a2 2 0 0 0 .4-2.7l-4-6a2 2 0 0 0-2.6-.7l-4.1 2.1a5 5 0 0 0-2.5 5.5 32 32 0 0 0 25.6 25.6 5 5 0 0 0 5.5-2.5l2.1-4.1a2 2 0 0 0-.7-2.6l-6-4a2 2 0 0 0-2.7.4l-3 4A20 20 0 0 1 15 21Z"/>
             <path d="M27 21 40 8m-9 0h9v9"/>
@@ -455,17 +577,12 @@ footer{padding-block:var(--space-5);color:var(--muted);font-size:var(--type-smal
             <path d="M15 29h4l3-5 4 10 3-5h4"/>
           </svg>
           WFM</span>WFM &amp; QM</button></li>
-        <li><button class="node" role="tab" data-k="camp"><span class="dot">
+        <li><button class="node" role="tab" data-k="finance"><span class="dot" aria-hidden="true">
           <svg class="illustration-icon" viewBox="0 0 48 48" aria-hidden="true">
             <path d="M11 19h9l17-8v24l-17-8h-9a4 4 0 0 1 0-8Zm9 0v8m-8 0 3 10a3 3 0 0 0 5.8-1.5L19 27"/>
             <path d="M41 18l3-2m-3 7h3m-3 5 3 2"/>
           </svg>
-          CP</span>Campaign</button></li>
-        <li><button class="node" role="tab" data-k="finance" aria-controls="detail"><span class="dot" aria-hidden="true">
-          <svg class="illustration-icon" viewBox="0 0 48 48" aria-hidden="true">
-            <path d="M8 18 24 8l16 10H8Zm3 19h26m-29 4h32M14 22v11m10-11v11m10-11v11"/>
-          </svg>
-          </span><span data-l="vi">Campaign tài chính</span><span data-l="en">Financial campaigns</span></button></li>
+          </span><span data-l="vi">Unify Campaign</span><span data-l="en">Unify Campaign</span></button></li>
         <li><button class="node" role="tab" data-k="ai"><span class="dot">
           <svg class="illustration-icon" viewBox="0 0 48 48" aria-hidden="true">
             <path d="M25 13v-3m0 29v-4M9 19h4m-4 10h4m22 0h4m-20 6v4m-6-21a5 5 0 0 1 5-5h9m8 10v7a5 5 0 0 1-5 5H18a5 5 0 0 1-5-5V18"/>
@@ -488,8 +605,8 @@ footer{padding-block:var(--space-5);color:var(--muted);font-size:var(--type-smal
           </svg>
           S&amp;M</span>Support</button></li>
       </ol>
-      <div class="solution-content">
-        <div class="detail" id="detail" role="tabpanel" aria-live="polite"></div>
+      <div class="solution-content" id="solution-panel">
+        <div class="detail" id="detail" aria-live="polite"></div>
         <div class="diagram-slots">
           <svg xmlns="http://www.w3.org/2000/svg" class="gd-diagram" viewBox="0 0 320 464"
                data-solution="cc" role="img" aria-labelledby="gd-cc-title-vi" aria-describedby="gd-cc-desc-vi">
@@ -659,190 +776,107 @@ footer{padding-block:var(--space-5);color:var(--muted);font-size:var(--type-smal
               <text x="74" y="246" data-l="en">Intraday</text>
             </g>
           </svg>
-          <svg xmlns="http://www.w3.org/2000/svg" class="gd-diagram" viewBox="0 0 320 442"
-               data-solution="finance" hidden role="img" aria-labelledby="gd-loan-lifecycle-title-vi" aria-describedby="gd-loan-lifecycle-desc-vi">
-            <title id="gd-loan-lifecycle-title-vi" data-l="vi" xml:lang="vi">Vòng đời khoản vay</title>
-            <title id="gd-loan-lifecycle-title-en" data-l="en" xml:lang="en">Loan lifecycle</title>
-            <desc id="gd-loan-lifecycle-desc-vi" data-l="vi" xml:lang="vi">Ba chiến dịch dùng chung một nền tảng: bán mới, bán chéo khách hiện hữu, rồi nhắc nợ và thu hồi. Agent less lọc số liên lạc trước khi giao điện thoại viên. Bán chéo ưu tiên khách trả đúng hạn, có hạn mức duyệt trước và đã đồng ý tiếp thị. Voicebot nhắc trước hạn rồi điện thoại viên xử lý theo số ngày quá hạn. Khi khách nghe máy, hứa trả hoặc khoản vay quá hạn, quy tắc liên kết có thể tự tạo tác vụ trong chiến dịch đích, kèm thông tin khách hàng.</desc>
-            <desc id="gd-loan-lifecycle-desc-en" data-l="en" xml:lang="en">Three campaigns share one platform: new loan sales, cross-selling to existing customers, then reminders and collections. Agentless dialing screens numbers before handing calls to agents. Cross-selling focuses on customers who pay on time, have a pre-approved limit and have opted in to marketing. A voicebot sends pre-due reminders and agents handle overdue accounts by days past due. When a customer answers, promises to pay or a loan becomes overdue, a linking rule can create a task in the destination campaign with the customer details attached.</desc>
-
-            <rect width="320" height="442" rx="20" fill="var(--diagram-bg, #f2f6fc)"/>
-            <g fill="var(--diagram-surface, #fff)" stroke="var(--diagram-line, #75899f)">
-              <rect x="16" y="77" width="288" height="69" rx="12"/>
-              <rect x="16" y="162" width="288" height="84" rx="12"/>
-              <rect x="16" y="262" width="288" height="69" rx="12"/>
-            </g>
-            <rect x="16" y="345" width="288" height="81" rx="12" fill="var(--diagram-accent-soft, #e1edff)"/>
-            <path d="M160 146v15m-4-5 4 5 4-5m-4 90v15m-4-5 4 5 4-5"
-                  fill="none" stroke="var(--diagram-accent, #2156a6)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-
-            <g fill="var(--diagram-ink, #152844)" font-weight="700">
-              <text x="16" y="34" font-size="20" data-l="vi">Vòng đời khoản vay</text>
-              <text x="16" y="34" font-size="20" data-l="en">Loan lifecycle</text>
-              <g font-size="16">
-                <text x="28" y="101" data-l="vi">Bán mới</text>
-                <text x="28" y="101" data-l="en">New loan sales</text>
-                <text x="28" y="186" data-l="vi">Bán chéo khách hiện hữu</text>
-                <text x="28" y="186" data-l="en">Cross-sell to existing customers</text>
-                <text x="28" y="286" data-l="vi">Nhắc nợ và thu hồi</text>
-                <text x="28" y="286" data-l="en">Reminders and collections</text>
-              </g>
-            </g>
-            <g fill="var(--diagram-muted, #435774)" font-size="14" font-weight="500">
-              <text x="16" y="56" data-l="vi">Ba chiến dịch trên một nền tảng</text>
-              <text x="16" y="56" data-l="en">Three campaigns on one platform</text>
-              <text x="28" y="123" data-l="vi">Agent less lọc số, rồi giao agent</text>
-              <text x="28" y="123" data-l="en">Agentless screening, then handoff</text>
-              <text x="28" y="208" data-l="vi">Trả đúng hạn, có hạn mức duyệt trước</text>
-              <text x="28" y="228" data-l="vi">và đã đồng ý nhận tiếp thị</text>
-              <text x="28" y="208" data-l="en">On-time payments, pre-approved</text>
-              <text x="28" y="228" data-l="en">credit limit and marketing consent</text>
-              <text x="28" y="308" data-l="vi">Voicebot nhắc, agent xử lý theo DPD</text>
-              <text x="28" y="308" data-l="en">Voicebot reminders, agents by DPD</text>
-            </g>
-            <g fill="var(--diagram-ink, #152844)" font-size="14">
-              <text x="28" y="369" font-weight="700" data-l="vi">Tự tạo tác vụ ở chiến dịch đích</text>
-              <text x="28" y="369" font-weight="700" data-l="en">Auto-create a task</text>
-              <text x="28" y="391" data-l="vi">Khi nghe máy, hứa trả hoặc quá hạn</text>
-              <text x="28" y="411" data-l="vi">theo quy tắc. Kèm thông tin khách.</text>
-              <text x="28" y="391" data-l="en">On answer, promise to pay or overdue</text>
-              <text x="28" y="411" data-l="en">status. Send details to target campaign.</text>
-            </g>
-          </svg>
-          <svg xmlns="http://www.w3.org/2000/svg" class="gd-diagram" viewBox="0 0 320 560"
-               data-solution="finance" hidden role="img" aria-labelledby="gd-dpd-buckets-title-vi" aria-describedby="gd-dpd-buckets-desc-vi">
-            <title id="gd-dpd-buckets-title-vi" data-l="vi" xml:lang="vi">Phân nhóm theo DPD</title>
-            <title id="gd-dpd-buckets-title-en" data-l="en" xml:lang="en">Days past due (DPD) buckets</title>
-            <desc id="gd-dpd-buckets-desc-vi" data-l="vi" xml:lang="vi">Trước hạn từ D−3 đến D−1, dùng Agent less và voicebot. B1, từ 1 đến 30 ngày quá hạn, dùng Click to Call để chốt số tiền và ngày hứa trả. B2–B3, từ 31 đến 90 ngày, giao điện thoại viên cấp cao để đề xuất trả một phần hoặc cơ cấu. Nếu khách thất hứa, trưởng nhóm gọi trong ngày và hẹn lại trong vòng 3 ngày. Trên 90 ngày, chuyển đội thực địa hoặc pháp lý. Cách phân nhóm này dựa trên thông lệ và có thể điều chỉnh theo chính sách mỗi đơn vị.</desc>
-            <desc id="gd-dpd-buckets-desc-en" data-l="en" xml:lang="en">From D−3 to D−1 before the due date, use agentless dialing and a voicebot. For B1, 1–30 days past due, use click-to-call to agree on the payment amount and date. For B2–B3, 31–90 days past due, senior agents discuss partial payments or restructuring. If a promise is broken, the team lead calls the same day and agrees on a new date within three days. Beyond 90 days, refer the account to field collections or legal. These suggested buckets reflect common practice and can be adapted to each institution’s policy.</desc>
-
-            <rect width="320" height="560" rx="20" fill="var(--diagram-bg, #f2f6fc)"/>
-            <rect x="16" y="58" width="288" height="62" rx="12" fill="var(--diagram-accent-soft, #e1edff)" stroke="var(--diagram-accent, #2156a6)"/>
-            <g fill="var(--diagram-surface, #fff)" stroke="var(--diagram-line, #75899f)">
-              <rect x="16" y="130" width="288" height="82" rx="12"/>
-              <rect x="16" y="222" width="288" height="82" rx="12"/>
-              <rect x="16" y="314" width="288" height="82" rx="12"/>
-              <rect x="16" y="406" width="288" height="70" rx="12"/>
-            </g>
-
-            <g fill="var(--diagram-ink, #152844)" font-weight="700">
-              <text x="16" y="35" font-size="20" data-l="vi">Phân nhóm theo DPD</text>
-              <text x="16" y="35" font-size="20" data-l="en">Days past due (DPD) buckets</text>
-              <g font-size="16">
-                <text x="28" y="82" data-l="vi">Nhắc trước hạn · D−3 đến D−1</text>
-                <text x="28" y="82" data-l="en">Pre-due reminder · D−3 to D−1</text>
-                <text x="28" y="154" data-l="vi">B1 · 1–30 ngày</text>
-                <text x="28" y="154" data-l="en">B1 · 1–30 days</text>
-                <text x="28" y="246" data-l="vi">B2–B3 · 31–90 ngày</text>
-                <text x="28" y="246" data-l="en">B2–B3 · 31–90 days</text>
-                <text x="28" y="338" data-l="vi">Thất hứa</text>
-                <text x="28" y="338" data-l="en">Broken promise</text>
-                <text x="28" y="430" data-l="vi">Trên 90 ngày</text>
-                <text x="28" y="430" data-l="en">Over 90 days</text>
-              </g>
-            </g>
-            <g fill="var(--diagram-muted, #435774)" font-size="14" font-weight="500">
-              <text x="28" y="104" data-l="vi">Agent less, voicebot</text>
-              <text x="28" y="104" data-l="en">Agentless dialing, voicebot</text>
-              <text x="28" y="176" data-l="vi">Click to Call để chốt số tiền</text>
-              <text x="28" y="196" data-l="vi">và ngày hứa trả (PTP)</text>
-              <text x="28" y="176" data-l="en">Click-to-call to agree on the amount</text>
-              <text x="28" y="196" data-l="en">and promise-to-pay (PTP) date</text>
-              <text x="28" y="268" data-l="vi">Điện thoại viên cấp cao đề xuất</text>
-              <text x="28" y="288" data-l="vi">trả một phần hoặc cơ cấu khoản vay</text>
-              <text x="28" y="268" data-l="en">Senior agents discuss partial</text>
-              <text x="28" y="288" data-l="en">payment or loan restructuring</text>
-              <text x="28" y="360" data-l="vi">Trưởng nhóm gọi trong ngày,</text>
-              <text x="28" y="380" data-l="vi">hẹn lại trong vòng 3 ngày</text>
-              <text x="28" y="360" data-l="en">Team lead calls the same day and</text>
-              <text x="28" y="380" data-l="en">sets a new date within 3 days</text>
-              <text x="28" y="452" data-l="vi">Chuyển đội thực địa hoặc pháp lý</text>
-              <text x="28" y="452" data-l="en">Refer to field collections or legal</text>
-              <text x="16" y="504" data-l="vi">Đề xuất theo thông lệ, mỗi đơn vị</text>
-              <text x="16" y="524" data-l="vi">chỉnh theo chính sách riêng.</text>
-              <text x="16" y="504" data-l="en">Suggested based on common practice.</text>
-              <text x="16" y="524" data-l="en">Adapt to your institution’s policy.</text>
-            </g>
-          </svg>
-          <svg xmlns="http://www.w3.org/2000/svg" class="gd-diagram" viewBox="0 0 320 455"
-               data-solution="finance" hidden role="img" aria-labelledby="gd-campaign-links-title-vi" aria-describedby="gd-campaign-links-desc-vi">
-            <title id="gd-campaign-links-title-vi" data-l="vi" xml:lang="vi">Liên kết chiến dịch</title>
-            <title id="gd-campaign-links-title-en" data-l="en" xml:lang="en">Campaign links</title>
-            <desc id="gd-campaign-links-desc-vi" data-l="vi" xml:lang="vi">Nhắc trước hạn chuyển sang B1 nếu đến hạn mà khách chưa trả. B1 chuyển sang Thất hứa khi quá ngày khách đã hẹn trả. Agent less chuyển sang Agent khi khách nghe máy. Liên kết chạy ngay sau khi lưu kết quả cuộc gọi, định kỳ, vào giờ đã đặt hoặc thủ công.</desc>
-            <desc id="gd-campaign-links-desc-en" data-l="en" xml:lang="en">Pre-due reminders move to B1 if payment is still outstanding on the due date. B1 moves to Broken promise once the promised payment date passes without payment. Agentless calls go to an agent when the customer answers. Links run after a call result is saved, on a recurring schedule, at a set time or manually.</desc>
-
-            <rect width="320" height="455" rx="20" fill="var(--diagram-bg, #f2f6fc)"/>
-            <g fill="var(--diagram-surface, #fff)" stroke="var(--diagram-line, #75899f)">
-              <rect x="16" y="58" width="288" height="68" rx="12"/>
-              <rect x="16" y="136" width="288" height="68" rx="12"/>
-              <rect x="16" y="214" width="288" height="68" rx="12"/>
-            </g>
-            <rect x="16" y="296" width="288" height="143" rx="12" fill="var(--diagram-accent-soft, #e1edff)"/>
-            <path d="M164 79h12m-5-5 5 5-5 5M164 157h12m-5-5 5 5-5 5M164 235h12m-5-5 5 5-5 5"
-                  fill="none" stroke="var(--diagram-accent, #2156a6)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <g fill="var(--diagram-ink, #152844)" font-weight="700">
-              <text x="16" y="35" font-size="20" data-l="vi">Liên kết chiến dịch</text>
-              <text x="16" y="35" font-size="20" data-l="en">Campaign links</text>
-              <g font-size="15">
-                <text x="28" y="84" data-l="vi">Nhắc trước hạn</text>
-                <text x="28" y="84" data-l="en">Pre-due reminder</text>
-                <text x="182" y="84" data-l="vi">B1</text>
-                <text x="182" y="84" data-l="en">B1</text>
-                <text x="28" y="162" data-l="vi">B1</text>
-                <text x="28" y="162" data-l="en">B1</text>
-                <text x="182" y="162" data-l="vi">Thất hứa</text>
-                <text x="182" y="162" data-l="en">Broken promise</text>
-                <text x="28" y="240" data-l="vi">Agent less</text>
-                <text x="28" y="240" data-l="en">Agentless dialing</text>
-                <text x="182" y="240" data-l="vi">Agent</text>
-                <text x="182" y="240" data-l="en">Agent</text>
-                <text x="28" y="322" data-l="vi">Chế độ chạy liên kết</text>
-                <text x="28" y="322" data-l="en">When links run</text>
-              </g>
-            </g>
-            <g fill="var(--diagram-muted, #435774)" font-size="14" font-weight="500">
-              <text x="28" y="108" data-l="vi">Đến hạn mà khách chưa trả</text>
-              <text x="28" y="108" data-l="en">Unpaid on the due date</text>
-              <text x="28" y="186" data-l="vi">Quá ngày đã hứa mà vẫn chưa trả</text>
-              <text x="28" y="186" data-l="en">Unpaid after the promised date</text>
-              <text x="28" y="264" data-l="vi">Khách nghe máy</text>
-              <text x="28" y="264" data-l="en">Customer answers</text>
-            </g>
-            <g fill="var(--diagram-accent, #2156a6)">
-              <circle cx="31" cy="344" r="2.5"/>
-              <circle cx="31" cy="368" r="2.5"/>
-              <circle cx="31" cy="392" r="2.5"/>
-              <circle cx="31" cy="416" r="2.5"/>
-            </g>
-            <g fill="var(--diagram-ink, #152844)" font-size="14" font-weight="500">
-              <text x="43" y="349" data-l="vi">Ngay khi lưu kết quả cuộc gọi</text>
-              <text x="43" y="349" data-l="en">As soon as the call result is saved</text>
-              <text x="43" y="373" data-l="vi">Định kỳ</text>
-              <text x="43" y="373" data-l="en">On a recurring schedule</text>
-              <text x="43" y="397" data-l="vi">Theo giờ đã đặt</text>
-              <text x="43" y="397" data-l="en">At a set time</text>
-              <text x="43" y="421" data-l="vi">Thủ công</text>
-              <text x="43" y="421" data-l="en">Manually</text>
-            </g>
-          </svg>
-          <div class="finance-shots" hidden>
-            <figure>
-              <a href="/assets/unify/danh-sach-chien-dich.webp" target="_blank" rel="noopener">
-                <img src="/assets/unify/danh-sach-chien-dich.webp" loading="lazy" decoding="async" width="1400" height="699" alt="Danh sách chiến dịch FinDemo hiển thị nhóm nghiệp vụ, chế độ quay số và nút chạy hoặc dừng." data-alt-vi="Danh sách chiến dịch FinDemo hiển thị nhóm nghiệp vụ, chế độ quay số và nút chạy hoặc dừng." data-alt-en="The FinDemo campaign list shows campaign groups, dialing modes, and start or stop controls.">
-              </a>
-              <figcaption>
-                <span data-l="vi">Danh sách chiến dịch và chế độ quay số.</span>
-                <span data-l="en">Campaign list and dialing modes.</span>
-              </figcaption>
+        </div>
+        <div class="unify-diagrams">
+          <div class="unify-controls" role="tablist" aria-label="Sơ đồ Unify Campaign" hidden>
+            <button type="button" role="tab" id="unify-lifecycle-tab" aria-controls="unify-lifecycle-pane"><span data-l="vi">Vòng đời khoản vay</span><span data-l="en">Loan lifecycle</span></button>
+            <button type="button" role="tab" id="unify-dpd-tab" aria-controls="unify-dpd-pane"><span data-l="vi">Phân nhóm DPD</span><span data-l="en">DPD buckets</span></button>
+            <button type="button" role="tab" id="unify-links-tab" aria-controls="unify-links-pane"><span data-l="vi">Liên kết chiến dịch</span><span data-l="en">Campaign links</span></button>
+          </div>
+          <div id="unify-lifecycle-pane" role="tabpanel" tabindex="0" aria-labelledby="unify-lifecycle-tab">
+            <div class="unify-flow unify-lifecycle" id="unify-lifecycle-flow" data-unify-flow role="img" aria-labelledby="gd-loan-lifecycle-title-vi" aria-describedby="gd-loan-lifecycle-desc-vi">
+              <h4 id="gd-loan-lifecycle-title-vi" data-l="vi">Vòng đời khoản vay</h4><h4 id="gd-loan-lifecycle-title-en" data-l="en">Loan lifecycle</h4>
+              <span id="gd-loan-lifecycle-desc-vi" data-l="vi" class="unify-description">Ba chiến dịch dùng chung một nền tảng: bán mới, bán chéo khách hiện hữu, rồi nhắc nợ và thu hồi. Agent less lọc số liên lạc trước khi giao điện thoại viên. Bán chéo ưu tiên khách trả đúng hạn, có hạn mức duyệt trước và đã đồng ý tiếp thị. Voicebot nhắc trước hạn rồi điện thoại viên xử lý theo số ngày quá hạn. Khi khách nghe máy, hứa trả hoặc khoản vay quá hạn, quy tắc liên kết có thể tự tạo tác vụ trong chiến dịch đích, kèm thông tin khách hàng.</span><span id="gd-loan-lifecycle-desc-en" data-l="en" class="unify-description">Three campaigns share one platform: new loan sales, cross-selling to existing customers, then reminders and collections. Agentless dialing screens numbers before handing calls to agents. Cross-selling focuses on customers who pay on time, have a pre-approved limit and have opted in to marketing. A voicebot sends pre-due reminders and agents handle overdue accounts by days past due. When a customer answers, promises to pay or a loan becomes overdue, a linking rule can create a task in the destination campaign with the customer details attached.</span>
+              <p><span data-l="vi">Ba chiến dịch trên một nền tảng</span><span data-l="en">Three campaigns on one platform</span></p>
+              <div class="unify-nodes">
+                <div class="unify-step"><strong><span data-l="vi">Bán mới</span><span data-l="en">New loan sales</span></strong><p><span data-l="vi">Agent less lọc số, rồi giao agent</span><span data-l="en">Agentless screening, then handoff</span></p></div>
+                <div class="unify-step"><strong><span data-l="vi">Bán chéo khách hiện hữu</span><span data-l="en">Cross-sell to existing customers</span></strong><p><span data-l="vi">Trả đúng hạn, có hạn mức duyệt trước và đã đồng ý nhận tiếp thị</span><span data-l="en">On-time payments, pre-approved credit limit and marketing consent</span></p></div>
+                <div class="unify-step"><strong><span data-l="vi">Nhắc nợ và thu hồi</span><span data-l="en">Reminders and collections</span></strong><p><span data-l="vi">Voicebot nhắc, agent xử lý theo DPD</span><span data-l="en">Voicebot reminders, agents by DPD</span></p></div>
+                <div class="unify-step unify-step-em"><strong><span data-l="vi">Tự tạo tác vụ ở chiến dịch đích</span><span data-l="en">Auto-create a task</span></strong><p><span data-l="vi">Khi nghe máy, hứa trả hoặc quá hạn theo quy tắc. Kèm thông tin khách.</span><span data-l="en">On answer, promise to pay or overdue status. Send details to target campaign.</span></p></div>
+              </div>
+            </div>
+          </div>
+          <div id="unify-dpd-pane" role="tabpanel" tabindex="0" aria-labelledby="unify-dpd-tab">
+            <div class="unify-flow unify-dpd" id="unify-dpd-flow" data-unify-flow role="img" aria-labelledby="gd-dpd-buckets-title-vi" aria-describedby="gd-dpd-buckets-desc-vi">
+              <h4 id="gd-dpd-buckets-title-vi" data-l="vi">Phân nhóm theo DPD</h4><h4 id="gd-dpd-buckets-title-en" data-l="en">Days past due (DPD) buckets</h4>
+              <span id="gd-dpd-buckets-desc-vi" data-l="vi" class="unify-description">Trước hạn từ D−3 đến D−1, dùng Agent less và voicebot. B1, từ 1 đến 30 ngày quá hạn, dùng Click to Call để chốt số tiền và ngày hứa trả. B2–B3, từ 31 đến 90 ngày, giao điện thoại viên cấp cao để đề xuất trả một phần hoặc cơ cấu. Nếu khách thất hứa, trưởng nhóm gọi trong ngày và hẹn lại trong vòng 3 ngày. Trên 90 ngày, chuyển đội thực địa hoặc pháp lý. Cách phân nhóm này dựa trên thông lệ và có thể điều chỉnh theo chính sách mỗi đơn vị.</span><span id="gd-dpd-buckets-desc-en" data-l="en" class="unify-description">From D−3 to D−1 before the due date, use agentless dialing and a voicebot. For B1, 1–30 days past due, use click-to-call to agree on the payment amount and date. For B2–B3, 31–90 days past due, senior agents discuss partial payments or restructuring. If a promise is broken, the team lead calls the same day and agrees on a new date within three days. Beyond 90 days, refer the account to field collections or legal. These suggested buckets reflect common practice and can be adapted to each institution’s policy.</span>
+              <div class="unify-nodes">
+                <div class="unify-step unify-step-em"><strong><span data-l="vi">Nhắc trước hạn · D−3 đến D−1</span><span data-l="en">Pre-due reminder · D−3 to D−1</span></strong><p><span data-l="vi">Agent less, voicebot</span><span data-l="en">Agentless dialing, voicebot</span></p></div>
+                <div class="unify-step"><strong><span data-l="vi">B1 · 1–30 ngày</span><span data-l="en">B1 · 1–30 days</span></strong><p><span data-l="vi">Click to Call để chốt số tiền và ngày hứa trả (PTP)</span><span data-l="en">Click-to-call to agree on the amount and promise-to-pay (PTP) date</span></p></div>
+                <div class="unify-step"><strong><span data-l="vi">B2–B3 · 31–90 ngày</span><span data-l="en">B2–B3 · 31–90 days</span></strong><p><span data-l="vi">Điện thoại viên cấp cao đề xuất trả một phần hoặc cơ cấu khoản vay</span><span data-l="en">Senior agents discuss partial payment or loan restructuring</span></p></div>
+                <div class="unify-step"><strong><span data-l="vi">Thất hứa</span><span data-l="en">Broken promise</span></strong><p><span data-l="vi">Trưởng nhóm gọi trong ngày, hẹn lại trong vòng 3 ngày</span><span data-l="en">Team lead calls the same day and sets a new date within 3 days</span></p></div>
+                <div class="unify-step"><strong><span data-l="vi">Trên 90 ngày</span><span data-l="en">Over 90 days</span></strong><p><span data-l="vi">Chuyển đội thực địa hoặc pháp lý</span><span data-l="en">Refer to field collections or legal</span></p></div>
+              </div>
+              <p><span data-l="vi">Đề xuất theo thông lệ, mỗi đơn vị chỉnh theo chính sách riêng.</span><span data-l="en">Suggested based on common practice. Adapt to your institution’s policy.</span></p>
+            </div>
+          </div>
+          <div id="unify-links-pane" role="tabpanel" tabindex="0" aria-labelledby="unify-links-tab">
+            <div class="unify-flow unify-links" id="unify-links-flow" data-unify-flow role="img" aria-labelledby="gd-campaign-links-title-vi" aria-describedby="gd-campaign-links-desc-vi">
+              <h4 id="gd-campaign-links-title-vi" data-l="vi">Liên kết chiến dịch</h4><h4 id="gd-campaign-links-title-en" data-l="en">Campaign links</h4>
+              <span id="gd-campaign-links-desc-vi" data-l="vi" class="unify-description">Nhắc trước hạn chuyển sang B1 nếu đến hạn mà khách chưa trả. B1 chuyển sang Thất hứa khi quá ngày khách đã hẹn trả. Agent less chuyển sang Agent khi khách nghe máy. Liên kết chạy ngay sau khi lưu kết quả cuộc gọi, định kỳ, vào giờ đã đặt hoặc thủ công.</span><span id="gd-campaign-links-desc-en" data-l="en" class="unify-description">Pre-due reminders move to B1 if payment is still outstanding on the due date. B1 moves to Broken promise once the promised payment date passes without payment. Agentless calls go to an agent when the customer answers. Links run after a call result is saved, on a recurring schedule, at a set time or manually.</span>
+              <div class="unify-nodes">
+                <div class="unify-step"><strong><span data-l="vi">Nhắc trước hạn</span><span data-l="en">Pre-due reminder</span><span class="unify-connection" aria-hidden="true">→</span><span data-l="vi">B1</span><span data-l="en">B1</span></strong><p><span data-l="vi">Đến hạn mà khách chưa trả</span><span data-l="en">Unpaid on the due date</span></p></div>
+                <div class="unify-step"><strong><span data-l="vi">B1</span><span data-l="en">B1</span><span class="unify-connection" aria-hidden="true">→</span><span data-l="vi">Thất hứa</span><span data-l="en">Broken promise</span></strong><p><span data-l="vi">Quá ngày đã hứa mà vẫn chưa trả</span><span data-l="en">Unpaid after the promised date</span></p></div>
+                <div class="unify-step"><strong><span data-l="vi">Agent less</span><span data-l="en">Agentless dialing</span><span class="unify-connection" aria-hidden="true">→</span><span data-l="vi">Agent</span><span data-l="en">Agent</span></strong><p><span data-l="vi">Khách nghe máy</span><span data-l="en">Customer answers</span></p></div>
+                <div class="unify-step unify-step-em"><strong><span data-l="vi">Chế độ chạy liên kết</span><span data-l="en">When links run</span></strong><ul class="unify-modes"><li><span data-l="vi">Ngay khi lưu kết quả cuộc gọi</span><span data-l="en">As soon as the call result is saved</span></li><li><span data-l="vi">Định kỳ</span><span data-l="en">On a recurring schedule</span></li><li><span data-l="vi">Theo giờ đã đặt</span><span data-l="en">At a set time</span></li><li><span data-l="vi">Thủ công</span><span data-l="en">Manually</span></li></ul></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="unify-gallery">
+          <h3><span data-l="vi">Giao diện Unify Campaign</span><span data-l="en">Unify Campaign screens</span></h3>
+          <div class="unify-thumbs">
+            <figure class="unify-shot">
+              <a href="/assets/unify/dashboard.webp" target="_blank" rel="noopener"><img src="/assets/unify/dashboard.webp" loading="lazy" decoding="async" width="1400" height="787" alt="Bảng điều khiển theo dõi cuộc gọi, tỷ lệ kết nối, trạng thái điện thoại viên và tiến độ chiến dịch với số liệu minh hoạ." data-alt-vi="Bảng điều khiển theo dõi cuộc gọi, tỷ lệ kết nối, trạng thái điện thoại viên và tiến độ chiến dịch với số liệu minh hoạ." data-alt-en="The dashboard tracks calls, connection rates, agent statuses and campaign progress using demo data."></a>
+              <figcaption><span data-l="vi">Bảng điều khiển chiến dịch</span><span data-l="en">Campaign dashboard</span><span data-l="vi" class="shot-demo">Dữ liệu minh hoạ</span><span data-l="en" class="shot-demo">Demo data</span></figcaption>
             </figure>
-            <figure>
-              <a href="/assets/unify/lien-ket-chien-dich.webp" target="_blank" rel="noopener">
-                <img src="/assets/unify/lien-ket-chien-dich.webp" loading="lazy" decoding="async" width="1400" height="428" alt="Bảng liên kết hiển thị chiến dịch nguồn, chiến dịch đích, chế độ thực thi và trạng thái." data-alt-vi="Bảng liên kết hiển thị chiến dịch nguồn, chiến dịch đích, chế độ thực thi và trạng thái." data-alt-en="The campaign linking table shows the source and destination campaigns, execution modes, and status.">
-              </a>
-              <figcaption>
-                <span data-l="vi">Cấu hình liên kết giữa các chiến dịch.</span>
-                <span data-l="en">Links configured between campaigns.</span>
-              </figcaption>
+            <figure class="unify-shot">
+              <a href="/assets/unify/danh-sach-chien-dich.webp" target="_blank" rel="noopener"><img src="/assets/unify/danh-sach-chien-dich.webp" loading="lazy" decoding="async" width="1400" height="699" alt="Danh sách chiến dịch FinDemo hiển thị nhóm nghiệp vụ, chế độ quay số và nút chạy hoặc dừng." data-alt-vi="Danh sách chiến dịch FinDemo hiển thị nhóm nghiệp vụ, chế độ quay số và nút chạy hoặc dừng." data-alt-en="The FinDemo campaign list shows campaign groups, dialing modes, and start or stop controls."></a>
+              <figcaption><span data-l="vi">Danh sách chiến dịch</span><span data-l="en">Campaign list</span></figcaption>
+            </figure>
+            <figure class="unify-shot">
+              <a href="/assets/unify/lien-ket-chien-dich.webp" target="_blank" rel="noopener"><img src="/assets/unify/lien-ket-chien-dich.webp" loading="lazy" decoding="async" width="1400" height="428" alt="Bảng liên kết hiển thị chiến dịch nguồn, chiến dịch đích, chế độ thực thi và trạng thái." data-alt-vi="Bảng liên kết hiển thị chiến dịch nguồn, chiến dịch đích, chế độ thực thi và trạng thái." data-alt-en="The campaign linking table shows the source and destination campaigns, execution modes, and status."></a>
+              <figcaption><span data-l="vi">Cấu hình liên kết</span><span data-l="en">Campaign linking</span></figcaption>
+            </figure>
+            <figure class="unify-shot">
+              <a href="/assets/unify/danh-sach-task-thu-hoi.webp" target="_blank" rel="noopener"><img src="/assets/unify/danh-sach-task-thu-hoi.webp" loading="lazy" decoding="async" width="1400" height="799" alt="Danh sách nhiệm vụ thu hồi nợ hiển thị loại khoản vay và bộ lọc, với thông tin nhận diện và số tiền đã che." data-alt-vi="Danh sách nhiệm vụ thu hồi nợ hiển thị loại khoản vay và bộ lọc, với thông tin nhận diện và số tiền đã che." data-alt-en="The debt collection task list shows loan types and filters, with identifying details and amounts redacted."></a>
+              <figcaption><span data-l="vi">Danh sách nhiệm vụ thu hồi</span><span data-l="en">Debt collection tasks</span></figcaption>
+            </figure>
+            <figure class="unify-shot">
+              <a href="/assets/unify/kich-ban-nhac-no.webp" target="_blank" rel="noopener"><img src="/assets/unify/kich-ban-nhac-no.webp" loading="lazy" decoding="async" width="1400" height="699" alt="Sơ đồ kịch bản nhắc nợ thể hiện các nhánh xác minh, thông báo quá hạn và ghi nhận cam kết thanh toán." data-alt-vi="Sơ đồ kịch bản nhắc nợ thể hiện các nhánh xác minh, thông báo quá hạn và ghi nhận cam kết thanh toán." data-alt-en="The payment reminder flow shows branches for identity verification, overdue payment notices, and recording payment commitments."></a>
+              <figcaption><span data-l="vi">Kịch bản nhắc nợ</span><span data-l="en">Payment reminder script</span></figcaption>
+            </figure>
+            <figure class="unify-shot">
+              <a href="/assets/unify/kich-ban-ban-cheo.webp" target="_blank" rel="noopener"><img src="/assets/unify/kich-ban-ban-cheo.webp" loading="lazy" decoding="async" width="1400" height="783" alt="Sơ đồ kịch bản bán chéo đi từ xin phép và tìm hiểu nhu cầu đến các nhánh tư vấn thẻ tín dụng và bảo hiểm." data-alt-vi="Sơ đồ kịch bản bán chéo đi từ xin phép và tìm hiểu nhu cầu đến các nhánh tư vấn thẻ tín dụng và bảo hiểm." data-alt-en="The cross-selling flow starts with asking for permission and assessing needs, then branches into credit card and insurance offers."></a>
+              <figcaption><span data-l="vi">Kịch bản bán chéo</span><span data-l="en">Cross-selling script</span></figcaption>
+            </figure>
+            <figure class="unify-shot">
+              <a href="/assets/unify/cau-hinh-quyen-agent.webp" target="_blank" rel="noopener"><img src="/assets/unify/cau-hinh-quyen-agent.webp" loading="lazy" decoding="async" width="1400" height="333" alt="Mục Cấu hình khác có tùy chọn ẩn số điện thoại và khóa sửa thông tin khách hàng trên màn hình điện thoại viên." data-alt-vi="Mục Cấu hình khác có tùy chọn ẩn số điện thoại và khóa sửa thông tin khách hàng trên màn hình điện thoại viên." data-alt-en="Other settings shows the options to hide phone numbers and prevent agents from editing customer information."></a>
+              <figcaption><span data-l="vi">Cấu hình quyền điện thoại viên</span><span data-l="en">Agent permission settings</span></figcaption>
+            </figure>
+            <figure class="unify-shot">
+              <a href="/assets/unify/quyen-truong-du-lieu.webp" target="_blank" rel="noopener"><img src="/assets/unify/quyen-truong-du-lieu.webp" loading="lazy" decoding="async" width="1400" height="688" alt="Màn hình cấu hình trường số điện thoại tham chiếu với tùy chọn chỉ quản trị viên được xem." data-alt-vi="Màn hình cấu hình trường số điện thoại tham chiếu với tùy chọn chỉ quản trị viên được xem." data-alt-en="The field configuration screen shows the reference phone number field with administrator-only visibility enabled."></a>
+              <figcaption><span data-l="vi">Quyền xem trường dữ liệu</span><span data-l="en">Field visibility permissions</span></figcaption>
+            </figure>
+            <figure class="unify-shot">
+              <a href="/assets/unify/khung-gio-goi.webp" target="_blank" rel="noopener"><img src="/assets/unify/khung-gio-goi.webp" loading="lazy" decoding="async" width="1400" height="259" alt="Mục Lịch biểu cho phép đặt giờ bắt đầu và kết thúc gọi của chiến dịch." data-alt-vi="Mục Lịch biểu cho phép đặt giờ bắt đầu và kết thúc gọi của chiến dịch." data-alt-en="The scheduling panel lets users set the campaign’s calling start and end times."></a>
+              <figcaption><span data-l="vi">Khung giờ gọi</span><span data-l="en">Calling hours</span></figcaption>
+            </figure>
+            <figure class="unify-shot">
+              <a href="/assets/unify/tran-cuoc-goi.webp" target="_blank" rel="noopener"><img src="/assets/unify/tran-cuoc-goi.webp" loading="lazy" decoding="async" width="1173" height="237" alt="Mục trần cuộc gọi cho phép giới hạn số cuộc gọi mỗi ngày và dùng chung bộ đếm trong nhóm chiến dịch." data-alt-vi="Mục trần cuộc gọi cho phép giới hạn số cuộc gọi mỗi ngày và dùng chung bộ đếm trong nhóm chiến dịch." data-alt-en="The call limit panel sets a daily limit per phone number and lets campaigns in the same group share a counter."></a>
+              <figcaption><span data-l="vi">Trần cuộc gọi</span><span data-l="en">Call limits</span></figcaption>
+            </figure>
+            <figure class="unify-shot">
+              <a href="/assets/unify/luat-to-mau.webp" target="_blank" rel="noopener"><img src="/assets/unify/luat-to-mau.webp" loading="lazy" decoding="async" width="1400" height="365" alt="Màn hình cấu hình quy tắc tô màu cho nhiệm vụ có kết quả hứa trả toàn bộ." data-alt-vi="Màn hình cấu hình quy tắc tô màu cho nhiệm vụ có kết quả hứa trả toàn bộ." data-alt-en="The color rule highlights tasks marked with a promise to pay in full."></a>
+              <figcaption><span data-l="vi">Luật tô màu nhiệm vụ</span><span data-l="en">Task color rules</span></figcaption>
+            </figure>
+            <figure class="unify-shot">
+              <a href="/assets/unify/cam-nang-nhac-no.webp" target="_blank" rel="noopener"><img src="/assets/unify/cam-nang-nhac-no.webp" loading="lazy" decoding="async" width="1400" height="575" alt="Cẩm nang nhắc nợ trong trình soạn thảo hiển thị hướng dẫn gọi và gợi ý trả lời nhanh." data-alt-vi="Cẩm nang nhắc nợ trong trình soạn thảo hiển thị hướng dẫn gọi và gợi ý trả lời nhanh." data-alt-en="The payment reminder guide in the editor shows calling guidelines and suggested quick replies."></a>
+              <figcaption><span data-l="vi">Cẩm nang nhắc nợ</span><span data-l="en">Payment reminder guide</span></figcaption>
+            </figure>
+            <figure class="unify-shot">
+              <a href="/assets/unify/chi-so-dieu-hanh.webp" target="_blank" rel="noopener"><img src="/assets/unify/chi-so-dieu-hanh.webp" loading="lazy" decoding="async" width="1400" height="1111" alt="Bảng tham chiếu liệt kê các chỉ số theo dõi thu hồi nợ và bán chéo." data-alt-vi="Bảng tham chiếu liệt kê các chỉ số theo dõi thu hồi nợ và bán chéo." data-alt-en="The reference table lists monitoring metrics for debt collection and cross-selling."></a>
+              <figcaption><span data-l="vi">KPI tham chiếu</span><span data-l="en">Reference KPIs</span><span data-l="vi" class="shot-demo">Dữ liệu minh hoạ</span><span data-l="en" class="shot-demo">Demo data</span></figcaption>
             </figure>
           </div>
         </div>
@@ -963,11 +997,8 @@ const D = {
   wfm:{vi:["WFM & QM","Lập lịch, theo dõi hiệu suất nhân sự Contact Center và giám sát chất lượng cuộc gọi tự động bằng AI."],
        en:["WFM & QM","Scheduling and performance tracking for contact center staff, plus AI-driven call quality monitoring."],
        p:"Workforce Management, Quality Management", r:"Calabrio"},
-  camp:{vi:["Campaign","Vận hành chiến dịch gọi ra quy mô lớn cho telesales, chăm sóc và thu hồi nợ, kết hợp SMS, Email, Zalo kích hoạt tự động theo hành vi."],
-        en:["Campaign","Large-scale outbound campaigns for telesales, customer care and collections, combined with SMS, Email and Zalo triggered by customer behaviour."],
-        p:"Unify Campaign", r:""},
-  finance:{vi:["Campaign tài chính","Unify Campaign kết nối bán khoản vay mới, bán chéo cho khách hiện hữu và nhắc nợ, thu hồi trên cùng một nền tảng. Hệ thống phân luồng theo số ngày quá hạn và tự tạo tác vụ ở chiến dịch đích khi đủ điều kiện, kèm thông tin khách hàng."],
-           en:["Financial campaigns","Unify Campaign brings new loan sales, cross-selling to existing customers, and reminders and collections onto one platform. It routes accounts by days past due and automatically creates a task with customer details in the destination campaign when the rule is met."],
+  finance:{vi:["Unify Campaign","Điều phối gọi ra quy mô lớn cho telesales, chăm sóc và thu hồi nợ, kết hợp SMS, Email và Zalo kích hoạt theo hành vi. Cùng một nền tảng kết nối bán khoản vay mới, bán chéo cho khách hiện hữu và nhắc nợ, thu hồi. Hệ thống phân luồng theo số ngày quá hạn, tự tạo tác vụ kèm thông tin khách hàng ở chiến dịch đích khi đủ điều kiện."],
+           en:["Unify Campaign","Coordinate large-scale outbound calls for telesales, customer care and collections with behavior-triggered SMS, email and Zalo. One platform connects new loan sales, cross-selling to existing customers, and reminders and collections. It routes accounts by days past due and creates tasks with customer details in the destination campaign when rules are met."],
            p:"Unify Campaign", r:""},
   ai:{vi:["AI","Chatbot, Voicebot và trợ lý AI cho điện thoại viên; tự động hóa chăm sóc và dự báo hành vi khách hàng."],
       en:["AI","Chatbots, voicebots and an AI assistant for agents; automated customer care and predictive customer analytics."],
@@ -984,21 +1015,31 @@ const TITLE={vi:"Trương Mạnh Tùng — Account Manager, giải pháp Contact
 const root=document.documentElement;
 const nodes=[...document.querySelectorAll('.node')], panel=document.getElementById('detail');
 const diagrams=[...document.querySelectorAll('.gd-diagram')];
-const financeShots=document.querySelector('.finance-shots');
+const solutionPanel=document.getElementById('solution-panel');
+const unifyDiagrams=document.querySelector('.unify-diagrams');
+const unifyGallery=document.querySelector('.unify-gallery');
+const unifyControls=document.querySelector('.unify-controls');
+const unifyTabs=[...unifyControls.querySelectorAll('[role="tab"]')];
+const unifyFlows=[...unifyDiagrams.querySelectorAll('[data-unify-flow]')];
 let cur='cc';
 function lang(){return root.dataset.lang==='en'?'en':'vi'}
 function pick(k){
   cur=k;
-  nodes.forEach(n=>n.setAttribute('aria-selected', n.dataset.k===k?'true':'false'));
+  const selected=nodes.find(n=>n.dataset.k===k);
+  updateTabs(nodes,selected);
+  solutionPanel.dataset.active=k;
+  solutionPanel.setAttribute('aria-labelledby',selected.id);
+  unifyDiagrams.hidden=unifyGallery.hidden=k!=='finance';
   const d=D[k], L=lang(), t=d[L];
-  financeShots.hidden=k!=='finance';
-  financeShots.querySelectorAll('img').forEach(img=>{
-    img.alt=L==='en'?img.dataset.altEn:img.dataset.altVi;
-  });
   diagrams.forEach(svg=>{
     svg.toggleAttribute('hidden', svg.dataset.solution!==k);
     svg.setAttribute('aria-labelledby', svg.querySelector('title[data-l="'+L+'"]').id);
     svg.setAttribute('aria-describedby', svg.querySelector('desc[data-l="'+L+'"]').id);
+  });
+  unifyControls.setAttribute('aria-label',L==='en'?'Unify Campaign diagrams':'Sơ đồ Unify Campaign');
+  unifyFlows.forEach(flow=>{
+    flow.setAttribute('aria-labelledby',flow.querySelector('h4[data-l="'+L+'"]').id);
+    flow.setAttribute('aria-describedby',flow.querySelector('.unify-description[data-l="'+L+'"]').id);
   });
   const lp=L==='en'?'BaseBS products: ':'Sản phẩm BaseBS: ', lr=L==='en'?'Partner platforms: ':'Nền tảng đối tác: ';
   let pr=d.p; if(L==='en') pr=pr.replace('API tích hợp','integration APIs');
@@ -1010,15 +1051,45 @@ function setLang(l){
   pick(cur);
 }
 document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.set)));
-nodes.forEach((n,i)=>{
-  n.addEventListener('click',()=>pick(n.dataset.k));
-  n.addEventListener('keydown',e=>{
-    let j=null;
-    if(e.key==='ArrowRight'||e.key==='ArrowDown') j=(i+1)%nodes.length;
-    if(e.key==='ArrowLeft'||e.key==='ArrowUp') j=(i-1+nodes.length)%nodes.length;
-    if(j!==null){e.preventDefault();nodes[j].focus();pick(nodes[j].dataset.k);}
+function updateTabs(tabs,selected){
+  tabs.forEach(tab=>{
+    tab.setAttribute('aria-selected',String(tab===selected));
+    tab.tabIndex=tab===selected?0:-1;
   });
+}
+function bindTabs(tabs,select){
+  tabs.forEach((tab,i)=>{
+    tab.addEventListener('click',()=>select(tab));
+    tab.addEventListener('keydown',event=>{
+      let j;
+      switch(event.key){
+        case 'ArrowRight': case 'ArrowDown': j=(i+1)%tabs.length; break;
+        case 'ArrowLeft': case 'ArrowUp': j=(i-1+tabs.length)%tabs.length; break;
+        case 'Home': j=0; break;
+        case 'End': j=tabs.length-1; break;
+        default: return;
+      }
+      event.preventDefault();
+      select(tabs[j]);
+      tabs[j].focus();
+    });
+  });
+}
+function pickFlow(selected){
+  updateTabs(unifyTabs,selected);
+  unifyTabs.forEach(tab=>{
+    document.getElementById(tab.getAttribute('aria-controls')).hidden=tab!==selected;
+  });
+}
+nodes.forEach(tab=>{
+  tab.id='solution-'+tab.dataset.k;
+  tab.setAttribute('aria-controls',solutionPanel.id);
 });
+solutionPanel.setAttribute('role','tabpanel');
+bindTabs(nodes,tab=>pick(tab.dataset.k));
+bindTabs(unifyTabs,pickFlow);
+pickFlow(unifyTabs[0]);
+unifyControls.hidden=false;
 document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>pick(a.dataset.go)));
 setLang('vi');
 </script>
@@ -1033,6 +1104,98 @@ if ('IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-
   }, { rootMargin: '0px 0px -5% 0px', threshold: 0.06 });
   document.querySelectorAll('main > section > .wrap').forEach(section => sectionObserver.observe(section));
 }
+</script>
+<script>
+// Use the real image link when script or modal support is unavailable.
+(() => {
+  const links = [...document.querySelectorAll('.unify-shot > a')];
+  if (!links.length || typeof HTMLDialogElement === 'undefined' ||
+      !HTMLDialogElement.prototype.showModal) return;
+
+  const root = document.documentElement;
+  const dialog = document.createElement('dialog');
+  dialog.className = 'shot-dialog';
+  dialog.setAttribute('aria-describedby', 'shot-caption');
+  dialog.innerHTML = `
+    <div class="shot-toolbar">
+      <span class="shot-position" aria-hidden="true"></span>
+      <button type="button" autofocus><span aria-hidden="true">×</span></button>
+    </div>
+    <div class="shot-stage">
+      <img loading="lazy" decoding="async" alt="">
+    </div>
+    <div class="shot-footer">
+      <button type="button"><span aria-hidden="true">‹</span></button>
+      <p id="shot-caption" aria-live="polite" aria-atomic="true"></p>
+      <button type="button"><span aria-hidden="true">›</span></button>
+    </div>`;
+  document.body.append(dialog);
+
+  const [close, previous, next] = dialog.querySelectorAll('button');
+  const image = dialog.querySelector('img');
+  const position = dialog.querySelector('.shot-position');
+  const caption = dialog.querySelector('#shot-caption');
+  let opener, index = 0;
+  function show(step = 0) {
+    index = (index + step + links.length) % links.length;
+    const link = links[index];
+    const thumbnail = link.querySelector('img');
+    image.alt = thumbnail.alt;
+    image.width = thumbnail.width;
+    image.height = thumbnail.height;
+    image.src = link.href;
+    position.textContent = `${index + 1} / ${links.length}`;
+    caption.replaceChildren(...[...link.nextElementSibling.children].map(node => node.cloneNode(true)));
+  }
+  function localize() {
+    const en = root.dataset.lang === 'en';
+    dialog.setAttribute('aria-label', en ? 'Image gallery' : 'Thư viện ảnh');
+    close.setAttribute('aria-label', en ? 'Close image' : 'Đóng ảnh');
+    previous.setAttribute('aria-label', en ? 'Previous image' : 'Ảnh trước');
+    next.setAttribute('aria-label', en ? 'Next image' : 'Ảnh sau');
+    links.forEach(link => {
+      const thumbnail = link.querySelector('img');
+      thumbnail.alt = en ? thumbnail.dataset.altEn : thumbnail.dataset.altVi;
+    });
+    if (dialog.open) show();
+  }
+  new MutationObserver(localize).observe(root, {attributes: true, attributeFilter: ['data-lang']});
+  localize();
+
+  links.forEach((link, i) => {
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.addEventListener('click', event => {
+      if (event.defaultPrevented || event.button !== 0 ||
+          event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      opener = link;
+      index = i;
+      show();
+      dialog.showModal();
+    });
+  });
+  close.addEventListener('click', () => dialog.close());
+  previous.addEventListener('click', () => show(-1));
+  next.addEventListener('click', () => show(1));
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => {
+    if (!dialog.open) opener?.focus({preventScroll: true});
+  });
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      show(event.key === 'ArrowLeft' ? -1 : 1);
+    }
+    if (event.key !== 'Tab') return;
+    const end = event.shiftKey ? close : next;
+    if (document.activeElement === end) {
+      event.preventDefault();
+      (event.shiftKey ? next : close).focus();
+    }
+  });
+})();
 </script>
 <script src="/assets/blog.js" defer></script>
 </body>

@@ -198,3 +198,95 @@
     }).catch(function(){ posts=[]; render(); });
   }
 })();
+
+// Use the real image link when script or modal support is unavailable.
+(() => {
+  const links = [...document.querySelectorAll('.prose .unify-shot > a')];
+  if (!links.length || typeof HTMLDialogElement === 'undefined' ||
+      !HTMLDialogElement.prototype.showModal) return;
+
+  const root = document.documentElement;
+  const dialog = document.createElement('dialog');
+  dialog.className = 'shot-dialog';
+  dialog.setAttribute('aria-describedby', 'shot-caption');
+  dialog.innerHTML = `
+    <div class="shot-toolbar">
+      <span class="shot-position" aria-hidden="true"></span>
+      <button type="button" autofocus><span aria-hidden="true">×</span></button>
+    </div>
+    <div class="shot-stage">
+      <img loading="lazy" decoding="async" alt="">
+    </div>
+    <div class="shot-footer">
+      <button type="button"><span aria-hidden="true">‹</span></button>
+      <p id="shot-caption" aria-live="polite" aria-atomic="true"></p>
+      <button type="button"><span aria-hidden="true">›</span></button>
+    </div>`;
+  document.body.append(dialog);
+
+  const [close, previous, next] = dialog.querySelectorAll('button');
+  const image = dialog.querySelector('img');
+  const position = dialog.querySelector('.shot-position');
+  const caption = dialog.querySelector('#shot-caption');
+  let opener, index = 0;
+  function show(step = 0) {
+    index = (index + step + links.length) % links.length;
+    const link = links[index];
+    const thumbnail = link.querySelector('img');
+    image.alt = thumbnail.alt;
+    image.width = thumbnail.width;
+    image.height = thumbnail.height;
+    image.src = link.href;
+    position.textContent = `${index + 1} / ${links.length}`;
+    caption.replaceChildren(...[...link.nextElementSibling.children].map(node => node.cloneNode(true)));
+  }
+  function localize() {
+    const en = root.dataset.lang === 'en';
+    dialog.setAttribute('aria-label', en ? 'Image gallery' : 'Thư viện ảnh');
+    close.setAttribute('aria-label', en ? 'Close image' : 'Đóng ảnh');
+    previous.setAttribute('aria-label', en ? 'Previous image' : 'Ảnh trước');
+    next.setAttribute('aria-label', en ? 'Next image' : 'Ảnh sau');
+    links.forEach(link => {
+      const thumbnail = link.querySelector('img');
+      thumbnail.alt = en ? thumbnail.dataset.altEn : thumbnail.dataset.altVi;
+      link.closest('figure').lang = en ? 'en' : 'vi';
+    });
+    if (dialog.open) show();
+  }
+  new MutationObserver(localize).observe(root, {attributes: true, attributeFilter: ['data-lang']});
+  localize();
+
+  links.forEach((link, i) => {
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.addEventListener('click', event => {
+      if (event.defaultPrevented || event.button !== 0 ||
+          event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      opener = link;
+      index = i;
+      show();
+      dialog.showModal();
+    });
+  });
+  close.addEventListener('click', () => dialog.close());
+  previous.addEventListener('click', () => show(-1));
+  next.addEventListener('click', () => show(1));
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => {
+    if (!dialog.open) opener?.focus({preventScroll: true});
+  });
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      show(event.key === 'ArrowLeft' ? -1 : 1);
+    }
+    if (event.key !== 'Tab') return;
+    const end = event.shiftKey ? close : next;
+    if (document.activeElement === end) {
+      event.preventDefault();
+      (event.shiftKey ? next : close).focus();
+    }
+  });
+})();
