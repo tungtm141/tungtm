@@ -73,7 +73,55 @@
       <p>Nên ghi nhận trạng thái đồng ý tiếp thị trên hồ sơ khách và kiểm tra lại trước khi quay số. Khi khách từ chối nhận cuộc gọi, trạng thái không gọi cần có hiệu lực với cả những lượt liên hệ còn chờ. Nếu CRM và hệ thống gọi ra lưu kết quả ở hai nơi, cần thống nhất trường dữ liệu nào quyết định việc đưa khách trở lại hàng đợi.</p>
 
       <h2>Bốn bước từ chọn khách đến theo dõi eKYC</h2>
-      <!-- HINH: cross-sell-flow -->
+      <svg xmlns="http://www.w3.org/2000/svg" class="campaign-art article-diagram" viewBox="0 0 320 555" width="100%"
+           role="img" aria-labelledby="uc-cross-sell-flow-title-vi" aria-describedby="uc-cross-sell-flow-desc-vi"
+           style="display:block;height:auto;font-family:var(--diagram-font,'Be Vietnam Pro',system-ui,sans-serif)">
+        <title id="uc-cross-sell-flow-title-vi" data-l="vi" xml:lang="vi">Luồng bán chéo</title>
+        <title id="uc-cross-sell-flow-title-en" data-l="en" xml:lang="en">Cross-sell flow</title>
+        <desc id="uc-cross-sell-flow-desc-vi" data-l="vi" xml:lang="vi">Bốn bước từ chọn khách đủ điều kiện, gọi tư vấn và gửi link eKYC đến nhắc sau 24 giờ nếu chưa xác minh. Cần đối chiếu nguồn cho điều kiện gọi tiếp thị.</desc>
+        <desc id="uc-cross-sell-flow-desc-en" data-l="en" xml:lang="en">Four steps cover customer selection, the sales call, the eKYC link and a reminder after 24 hours if verification is incomplete. Verify outbound calling rules against their sources.</desc>
+        <style>
+          .campaign-art:root[data-lang="en"] text[data-l="vi"],
+          .campaign-art:root:not([data-lang="en"]) text[data-l="en"]{display:none}
+          .campaign-art .field{fill:var(--diagram-bg,#f4f7fa)}
+          .campaign-art .card{fill:var(--diagram-surface,#fff);stroke:var(--diagram-line,#c9d7e2)}
+          .campaign-art .soft{fill:var(--diagram-accent-soft,#ddf2ed);stroke:var(--diagram-accent,#09675f)}
+          .campaign-art .wire,.campaign-art .icon{fill:none;stroke:var(--diagram-accent,#09675f);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+          .campaign-art .hairline{fill:none;stroke:var(--diagram-line,#c9d7e2);stroke-linecap:round}
+          .campaign-art .placeholder{fill:none;stroke:var(--diagram-placeholder,#c0cad4);stroke-width:5;stroke-linecap:round}
+          .campaign-art .heading,.campaign-art .label{fill:var(--diagram-ink,#10243a);font-weight:700}
+          .campaign-art .heading{font-size:19px}
+          .campaign-art .label{font-size:15px}
+          .campaign-art .body{fill:var(--diagram-muted,#455972);font-size:14px}
+          .campaign-art .tag{fill:var(--diagram-accent,#09675f);font-size:14px;font-weight:600}
+        </style>
+        <rect x="0" y="0" width="320" height="555" rx="20" class="field"/>
+        <text x="20" y="34" class="heading" data-l="vi">Luồng bán chéo</text>
+        <text x="20" y="34" class="heading" data-l="en">Cross-sell flow</text>
+        <path d="M160 152v12m-4-5 4 5 4-5M160 319v14m-4-5 4 5 4-5M160 412v14m-4-5 4 5 4-5" class="wire"/>
+        <rect x="16" y="52" width="288" height="100" rx="12" class="card"/>
+        <text x="32" y="79" class="label" data-l="vi">Chọn khách hàng</text>
+        <text x="32" y="79" class="label" data-l="en">Select customers</text>
+        <text x="32" y="101" class="body" data-l="vi">Phân khúc A–D, trả đúng hạn,<tspan x="32" dy="21">có hạn mức duyệt trước và</tspan><tspan x="32" dy="21">đã đồng ý nhận tiếp thị.</tspan></text>
+        <text x="32" y="101" class="body" data-l="en">Segments A–D, on-time payers<tspan x="32" dy="21">with a preapproved limit and</tspan><tspan x="32" dy="21">prior marketing consent.</tspan></text>
+        <rect x="16" y="164" width="288" height="155" rx="12" class="card"/>
+        <text x="32" y="191" class="label" data-l="vi">Gọi tư vấn</text>
+        <text x="32" y="191" class="label" data-l="en">Call to discuss the offer</text>
+        <text x="32" y="213" class="body" data-l="vi">08:00–17:00 · Tối đa 1 cuộc<tspan x="32" dy="21">mỗi số điện thoại/ngày.</tspan><tspan x="32" dy="21">Xưng danh, xin phép tiếp tục</tspan><tspan x="32" dy="21">và thông báo ghi âm.</tspan><tspan x="32" dy="21">Nếu từ chối, đánh dấu không gọi.</tspan></text>
+        <text x="32" y="213" class="body" data-l="en">08:00–17:00 · Up to 1 call<tspan x="32" dy="21">per phone number per day.</tspan><tspan x="32" dy="21">Identify yourself, ask to proceed</tspan><tspan x="32" dy="21">and disclose call recording.</tspan><tspan x="32" dy="21">If declined, mark as do not call.</tspan></text>
+        <rect x="16" y="333" width="288" height="79" rx="12" class="card"/>
+        <text x="32" y="360" class="label" data-l="vi">Gửi link đăng ký</text>
+        <text x="32" y="360" class="label" data-l="en">Send the application link</text>
+        <text x="32" y="382" class="body" data-l="vi">Khách đăng ký và xác minh<tspan x="32" dy="21">danh tính qua link eKYC.</tspan></text>
+        <text x="32" y="382" class="body" data-l="en">Customers apply and verify their<tspan x="32" dy="21">identity via the eKYC link.</tspan></text>
+        <rect x="16" y="426" width="288" height="83" rx="12" class="card"/>
+        <text x="32" y="453" class="label" data-l="vi">Theo dõi hồ sơ</text>
+        <text x="32" y="453" class="label" data-l="en">Track the application</text>
+        <text x="32" y="475" class="body" data-l="vi">Sau 24 giờ, gọi nhắc nếu khách<tspan x="32" dy="21">chưa hoàn tất eKYC.</tspan></text>
+        <text x="32" y="475" class="body" data-l="en">After 24 hours, call to remind<tspan x="32" dy="21">customers with incomplete eKYC.</tspan></text>
+        <text x="160" y="537" class="tag" data-l="vi" text-anchor="middle">CẦN ĐỐI CHIẾU NGUỒN</text>
+        <text x="160" y="537" class="tag" data-l="en" text-anchor="middle">VERIFY AGAINST SOURCES</text>
+      </svg>
       <ol>
         <li><strong>Chọn khách.</strong> Lấy danh sách theo phân khúc A–D và lọc theo điều kiện của chiến dịch. Giữ thông tin cần thiết để hệ thống kiểm tra trạng thái đồng ý tiếp thị và lịch sử liên hệ.</li>
         <li><strong>Gọi tư vấn.</strong> Hệ thống kiểm tra điều kiện quay số. Tổng đài viên mở đầu theo kịch bản, ghi nhận khách quan tâm hay từ chối và lưu kết quả để xác định bước tiếp theo.</li>
@@ -86,20 +134,124 @@
       <p>Ở phần mở đầu, tổng đài viên xưng danh, giới thiệu đơn vị và nói rõ mục đích cuộc gọi. Sau đó, tổng đài viên xin phép trao đổi và thông báo cuộc gọi được ghi âm. Phần xin phép giúp xác nhận khách có muốn tiếp tục cuộc trò chuyện lúc đó hay không. Trạng thái đồng ý nhận tiếp thị đã được kiểm tra trước khi gọi.</p>
       <p>Nếu khách từ chối tiếp thị, tổng đài viên kết thúc cuộc gọi và đánh dấu không gọi. Kết quả cần được lưu về hồ sơ để lần lọc danh sách kế tiếp nhận diện được khách đã từ chối. Nếu khách đồng ý nghe tư vấn và muốn đăng ký, tổng đài viên ghi nhận kết quả để chuyển sang bước gửi link.</p>
 
+      <figure class="unify-shot">
+        <a href="/assets/unify/kich-ban-ban-cheo.webp" target="_blank" rel="noopener">
+          <img src="/assets/unify/kich-ban-ban-cheo.webp" loading="lazy" decoding="async" width="1400" height="783" alt="Sơ đồ kịch bản bán chéo đi từ xin phép và tìm hiểu nhu cầu đến các nhánh tư vấn thẻ tín dụng và bảo hiểm.">
+        </a>
+        <figcaption>
+          <span data-l="vi">Các nhánh tư vấn thẻ và bảo hiểm trong kịch bản bán chéo.</span>
+          <span data-l="en">Credit card and insurance branches in the cross-selling script.</span>
+        </figcaption>
+      </figure>
+
       <h2>Đưa ba điểm chặn tuân thủ vào cấu hình</h2>
-      <!-- HINH: compliance-gates -->
+      <svg xmlns="http://www.w3.org/2000/svg" class="campaign-art article-diagram" viewBox="0 0 320 571" width="100%"
+           role="img" aria-labelledby="uc-compliance-gates-title-vi" aria-describedby="uc-compliance-gates-desc-vi"
+           style="display:block;height:auto;font-family:var(--diagram-font,'Be Vietnam Pro',system-ui,sans-serif)">
+        <title id="uc-compliance-gates-title-vi" data-l="vi" xml:lang="vi">Quy định thành cấu hình</title>
+        <title id="uc-compliance-gates-title-en" data-l="en" xml:lang="en">Rules as system settings</title>
+        <desc id="uc-compliance-gates-desc-vi" data-l="vi" xml:lang="vi">Ba chốt kiểm soát bán chéo và các khóa dùng chung cho trần gọi, số điện thoại và dữ liệu khoản vay. Cần đối chiếu nguồn cho các quy định.</desc>
+        <desc id="uc-compliance-gates-desc-en" data-l="en" xml:lang="en">Three cross-sell gates and shared safeguards for call caps, phone numbers and loan data. Verify the rules against their sources.</desc>
+        <style>
+          .campaign-art:root[data-lang="en"] text[data-l="vi"],
+          .campaign-art:root:not([data-lang="en"]) text[data-l="en"]{display:none}
+          .campaign-art .field{fill:var(--diagram-bg,#f4f7fa)}
+          .campaign-art .card{fill:var(--diagram-surface,#fff);stroke:var(--diagram-line,#c9d7e2)}
+          .campaign-art .soft{fill:var(--diagram-accent-soft,#ddf2ed);stroke:var(--diagram-accent,#09675f)}
+          .campaign-art .wire,.campaign-art .icon{fill:none;stroke:var(--diagram-accent,#09675f);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+          .campaign-art .hairline{fill:none;stroke:var(--diagram-line,#c9d7e2);stroke-linecap:round}
+          .campaign-art .placeholder{fill:none;stroke:var(--diagram-placeholder,#c0cad4);stroke-width:5;stroke-linecap:round}
+          .campaign-art .heading,.campaign-art .label{fill:var(--diagram-ink,#10243a);font-weight:700}
+          .campaign-art .heading{font-size:19px}
+          .campaign-art .label{font-size:15px}
+          .campaign-art .body{fill:var(--diagram-muted,#455972);font-size:14px}
+          .campaign-art .tag{fill:var(--diagram-accent,#09675f);font-size:14px;font-weight:600}
+        </style>
+        <rect x="0" y="0" width="320" height="571" rx="20" class="field"/>
+        <text x="20" y="34" class="heading" data-l="vi">Quy định thành cấu hình</text>
+        <text x="20" y="34" class="heading" data-l="en">Rules as system settings</text>
+        <rect x="16" y="52" width="288" height="89" rx="12" class="card"/>
+        <circle cx="38" cy="77" r="10" class="soft"/>
+        <path d="M38 77m0-5v5l3 2" class="icon"/>
+        <text x="57" y="82" class="label" data-l="vi">Chặn cuộc gọi sai điều kiện</text>
+        <text x="57" y="82" class="label" data-l="en">Block ineligible calls</text>
+        <text x="57" y="104" class="body" data-l="vi">Chỉ gọi 08:00–17:00, tối đa<tspan x="57" dy="21">1 cuộc/số điện thoại/ngày.</tspan></text>
+        <text x="57" y="104" class="body" data-l="en">Call only 08:00–17:00, up to<tspan x="57" dy="21">1 call per phone number per day.</tspan></text>
+        <rect x="16" y="153" width="288" height="108" rx="12" class="card"/>
+        <circle cx="38" cy="178" r="10" class="soft"/>
+        <path d="M38 178m-4 0 3 3 5-6" class="icon"/>
+        <text x="57" y="183" class="label" data-l="vi">Bắt buộc xác nhận bảo hiểm</text>
+        <text x="57" y="183" class="label" data-l="en">Require insurance confirmation</text>
+        <text x="57" y="205" class="body" data-l="vi">Xác nhận đây là sản phẩm<tspan x="57" dy="21">của bên khác và khách hàng</tspan><tspan x="57" dy="21">tham gia tự nguyện.</tspan></text>
+        <text x="57" y="205" class="body" data-l="en">Confirm the product comes<tspan x="57" dy="21">from another provider and</tspan><tspan x="57" dy="21">participation is voluntary.</tspan></text>
+        <rect x="16" y="273" width="288" height="108" rx="12" class="card"/>
+        <circle cx="38" cy="298" r="10" class="soft"/>
+        <path d="M38 298m-4 4 8-8" class="icon"/>
+        <text x="57" y="303" class="label" data-l="vi">Chặn chào bảo hiểm</text>
+        <text x="57" y="303" class="label" data-l="en">Block insurance offers</text>
+        <text x="57" y="325" class="body" data-l="vi">Với bảo hiểm liên kết đầu tư,<tspan x="57" dy="21">chặn chào trong ±60 ngày</tspan><tspan x="57" dy="21">quanh ngày giải ngân.</tspan></text>
+        <text x="57" y="325" class="body" data-l="en">Block offers of investment-linked<tspan x="57" dy="21">insurance within ±60 days</tspan><tspan x="57" dy="21">of disbursement.</tspan></text>
+        <rect x="16" y="395" width="288" height="132" rx="12" class="soft"/>
+        <text x="31" y="423" class="label" data-l="vi">Khóa dùng chung</text>
+        <text x="31" y="423" class="label" data-l="en">Shared safeguards</text>
+        <text x="31" y="446" class="body" data-l="vi">Đếm theo khách, chung trần gọi<tspan x="31" dy="21">trong cả nhóm chiến dịch.</tspan></text>
+        <text x="31" y="446" class="body" data-l="en">Count per customer against one<tspan x="31" dy="21">cap across the campaign group.</tspan></text>
+        <text x="31" y="489" class="body" data-l="vi">Che số điện thoại.</text>
+        <text x="31" y="489" class="body" data-l="en">Mask phone numbers.</text>
+        <text x="31" y="511" class="body" data-l="vi">Khóa sửa dữ liệu khoản vay.</text>
+        <text x="31" y="511" class="body" data-l="en">Make loan data read-only.</text>
+        <text x="160" y="553" class="tag" data-l="vi" text-anchor="middle">CẦN ĐỐI CHIẾU NGUỒN</text>
+        <text x="160" y="553" class="tag" data-l="en" text-anchor="middle">VERIFY AGAINST SOURCES</text>
+      </svg>
       <ol>
         <li><strong>Khóa khung giờ và trần cuộc gọi.</strong> Đặt khung 8h–17h và trần một cuộc mỗi số điện thoại mỗi ngày theo phần tóm tắt Nghị định 91/2020. <mark class="can-doi-chieu">[CẦN ĐỐI CHIẾU NGUỒN]</mark> Dùng chung bộ đếm giữa các chiến dịch và tra lịch sử theo khách để lượt tư vấn thẻ, bảo hiểm và gọi nhắc được xét cùng nhau.</li>
         <li><strong>Bắt buộc bước xác nhận khi tư vấn bảo hiểm.</strong> Kịch bản phải có câu xác nhận rằng bảo hiểm không phải sản phẩm của đơn vị tư vấn và khách tham gia trên cơ sở tự nguyện. <mark class="can-doi-chieu">[CẦN ĐỐI CHIẾU NGUỒN]</mark> Cấu hình bước xác nhận trước khi chuyển hồ sơ sang gửi link đăng ký.</li>
         <li><strong>Chặn chào bảo hiểm liên kết đầu tư quanh ngày giải ngân.</strong> Tài liệu nguồn dẫn Thông tư 67/2023 cho mốc chặn chào trong khoảng 60 ngày trước và 60 ngày sau ngày giải ngân. <mark class="can-doi-chieu">[CẦN ĐỐI CHIẾU NGUỒN]</mark> Dùng ngày giải ngân làm dữ liệu kiểm tra và hiển thị trường này ở chế độ chỉ đọc cho tổng đài viên khi xử lý hồ sơ.</li>
       </ol>
 
+      <figure class="unify-shot">
+        <a href="/assets/unify/khung-gio-goi.webp" target="_blank" rel="noopener">
+          <img src="/assets/unify/khung-gio-goi.webp" loading="lazy" decoding="async" width="1400" height="259" alt="Mục Lịch biểu cho phép đặt giờ bắt đầu và kết thúc gọi của chiến dịch.">
+        </a>
+        <figcaption>
+          <span data-l="vi">Cấu hình giờ bắt đầu và kết thúc gọi.</span>
+          <span data-l="en">Configuration for calling start and end times.</span>
+        </figcaption>
+      </figure>
+      <figure class="unify-shot">
+        <a href="/assets/unify/tran-cuoc-goi.webp" target="_blank" rel="noopener">
+          <img src="/assets/unify/tran-cuoc-goi.webp" loading="lazy" decoding="async" width="1173" height="237" alt="Mục trần cuộc gọi cho phép giới hạn số cuộc gọi mỗi ngày và dùng chung bộ đếm trong nhóm chiến dịch.">
+        </a>
+        <figcaption>
+          <span data-l="vi">Cấu hình trần gọi và bộ đếm dùng chung trong nhóm chiến dịch.</span>
+          <span data-l="en">Call limits and the shared counter for a campaign group.</span>
+        </figcaption>
+      </figure>
+
       <h2>Phân quyền xem dữ liệu theo từng trường</h2>
       <p>Tài liệu nguồn liên hệ việc bảo vệ dữ liệu tài chính với Luật Bảo vệ dữ liệu cá nhân 2025 và xếp dữ liệu tài chính vào nhóm dữ liệu nhạy cảm. <mark class="can-doi-chieu">[CẦN ĐỐI CHIẾU NGUỒN]</mark> Trong màn hình làm việc, có thể cấp quyền theo từng trường và từng thời điểm. Một số trường chỉ quản trị viên được xem, một số chỉ xuất hiện sau khi gọi, còn các trường nghiệp vụ cần tham chiếu được hiển thị ở chế độ chỉ đọc.</p>
       <p>Tổng đài viên có thể gọi từ hồ sơ với số điện thoại đã che bớt và lưu kết quả tư vấn bằng các trường được cấp quyền. Dữ liệu khoản vay dùng để kiểm tra điều kiện được khóa chỉnh sửa trên màn hình chiến dịch.</p>
 
+      <figure class="unify-shot">
+        <a href="/assets/unify/quyen-truong-du-lieu.webp" target="_blank" rel="noopener">
+          <img src="/assets/unify/quyen-truong-du-lieu.webp" loading="lazy" decoding="async" width="1400" height="688" alt="Màn hình cấu hình trường số điện thoại tham chiếu với tùy chọn chỉ quản trị viên được xem.">
+        </a>
+        <figcaption>
+          <span data-l="vi">Ví dụ về quyền xem trường dữ liệu dành cho quản trị viên.</span>
+          <span data-l="en">Example of an administrator-only field permission.</span>
+        </figcaption>
+      </figure>
+
       <h2>Các chỉ số nên theo dõi</h2>
-      <!-- HINH: mock-kpi-dashboard -->
+      <figure class="unify-shot">
+        <a href="/assets/unify/dashboard.webp" target="_blank" rel="noopener">
+          <img src="/assets/unify/dashboard.webp" loading="lazy" decoding="async" width="1400" height="797" alt="Bảng điều khiển hiển thị các nhóm chỉ số, trạng thái điện thoại viên và tổng quan chiến dịch với số liệu đã che.">
+        </a>
+        <figcaption>
+          <span data-l="vi">Bảng điều khiển chiến dịch với số liệu đã che.</span>
+          <span data-l="en">Campaign dashboard with figures redacted.</span>
+        </figcaption>
+      </figure>
       <ul>
         <li>Tỷ lệ liên lạc.</li>
         <li>Tỷ lệ quan tâm.</li>

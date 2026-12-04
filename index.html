@@ -231,6 +231,15 @@ h3{font-size:var(--type-card);line-height:1.3;letter-spacing:-.025em}
 .gd-diagram{display:block;width:min(100%,22.5rem);height:auto;margin-inline:auto}
 .gd-diagram[hidden]{display:none}
 .gd-diagram[data-solution="finance"] + .gd-diagram[data-solution="finance"]{margin-top:var(--space-4)}
+.finance-shots{display:grid;gap:var(--space-4);margin-top:var(--space-5)}
+.finance-shots[hidden]{display:none}
+.finance-shots figure{min-width:0;margin:0}
+.finance-shots a{display:block;border-radius:var(--radius-control)}
+.finance-shots img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line);border-radius:var(--radius-control)}
+.finance-shots figcaption{margin-top:var(--space-2);color:var(--muted);font-size:var(--type-small)}
+@media (min-width:561px){
+  .finance-shots{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
 @media (min-width:761px){
   .solution-content:has(.gd-diagram:not([hidden], [data-solution="finance"])){
     display:grid;grid-template-columns:minmax(0,1fr) clamp(20rem,30vw,22.5rem);
@@ -816,6 +825,26 @@ footer{padding-block:var(--space-5);color:var(--muted);font-size:var(--type-smal
               <text x="43" y="421" data-l="en">Manually</text>
             </g>
           </svg>
+          <div class="finance-shots" hidden>
+            <figure>
+              <a href="/assets/unify/danh-sach-chien-dich.webp" target="_blank" rel="noopener">
+                <img src="/assets/unify/danh-sach-chien-dich.webp" loading="lazy" decoding="async" width="1400" height="699" alt="Danh sách chiến dịch FinDemo hiển thị nhóm nghiệp vụ, chế độ quay số và nút chạy hoặc dừng." data-alt-vi="Danh sách chiến dịch FinDemo hiển thị nhóm nghiệp vụ, chế độ quay số và nút chạy hoặc dừng." data-alt-en="The FinDemo campaign list shows campaign groups, dialing modes, and start or stop controls.">
+              </a>
+              <figcaption>
+                <span data-l="vi">Danh sách chiến dịch và chế độ quay số.</span>
+                <span data-l="en">Campaign list and dialing modes.</span>
+              </figcaption>
+            </figure>
+            <figure>
+              <a href="/assets/unify/lien-ket-chien-dich.webp" target="_blank" rel="noopener">
+                <img src="/assets/unify/lien-ket-chien-dich.webp" loading="lazy" decoding="async" width="1400" height="428" alt="Bảng liên kết hiển thị chiến dịch nguồn, chiến dịch đích, chế độ thực thi và trạng thái." data-alt-vi="Bảng liên kết hiển thị chiến dịch nguồn, chiến dịch đích, chế độ thực thi và trạng thái." data-alt-en="The campaign linking table shows the source and destination campaigns, execution modes, and status.">
+              </a>
+              <figcaption>
+                <span data-l="vi">Cấu hình liên kết giữa các chiến dịch.</span>
+                <span data-l="en">Links configured between campaigns.</span>
+              </figcaption>
+            </figure>
+          </div>
         </div>
       </div>
     </div>
@@ -955,12 +984,17 @@ const TITLE={vi:"Trương Mạnh Tùng — Account Manager, giải pháp Contact
 const root=document.documentElement;
 const nodes=[...document.querySelectorAll('.node')], panel=document.getElementById('detail');
 const diagrams=[...document.querySelectorAll('.gd-diagram')];
+const financeShots=document.querySelector('.finance-shots');
 let cur='cc';
 function lang(){return root.dataset.lang==='en'?'en':'vi'}
 function pick(k){
   cur=k;
   nodes.forEach(n=>n.setAttribute('aria-selected', n.dataset.k===k?'true':'false'));
   const d=D[k], L=lang(), t=d[L];
+  financeShots.hidden=k!=='finance';
+  financeShots.querySelectorAll('img').forEach(img=>{
+    img.alt=L==='en'?img.dataset.altEn:img.dataset.altVi;
+  });
   diagrams.forEach(svg=>{
     svg.toggleAttribute('hidden', svg.dataset.solution!==k);
     svg.setAttribute('aria-labelledby', svg.querySelector('title[data-l="'+L+'"]').id);

@@ -306,6 +306,21 @@ header.top .wrap {
 .prose figure { margin: 1.5em 0; }
 .prose img { border-radius: .75rem; }
 .prose figcaption { margin-top: .65rem; color: var(--muted); font-size: .875rem; }
+.prose .unify-shot a { display: block; border-radius: .75rem; }
+.prose .unify-shot img { width: 100%; border: 1px solid var(--line); }
+.prose .article-diagram {
+  --diagram-bg: var(--bg);
+  --diagram-surface: var(--surface);
+  --diagram-ink: var(--ink);
+  --diagram-muted: var(--muted);
+  --diagram-accent: var(--accent);
+  --diagram-accent-soft: var(--accent-soft);
+  --diagram-line: var(--control-line);
+  display: block;
+  width: min(100%, 22.5rem);
+  height: auto;
+  margin: 1.5em auto;
+}
 .prose .table, .prose pre {
   max-width: 100%;
   margin: 1.25em 0;
