@@ -1,0 +1,9 @@
+# GitHub Pages (Jekyll) — chỉ dùng để không xuất bản ghi chú nội bộ và trang xem thử lên site.
+# Thư mục/tệp bắt đầu bằng "_" (như _design, _scripts, blog/_mau-bai-viet) vốn đã bị bỏ qua.
+# Lưu ý: repo đang public nên các tệp này vẫn xem được trên GitHub.
+exclude:
+  - assets/unify/ANH.md
+  - assets/unify-crm/ANH.md
+  - assets/unify-chat/ANH.md
+  - assets/diagrams/preview.html
+  - assets/illustrations/preview.html
