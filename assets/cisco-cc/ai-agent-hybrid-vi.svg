@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-labelledby="t d" font-family="&#x27;Be Vietnam Pro&#x27;,&#x27;Segoe UI&#x27;,Arial,Helvetica,sans-serif">
+<title id="t">Kết hợp Webex AI Agent với CCE tại chỗ</title>
+<desc id="d">Từ CCE 15, hệ thống tại chỗ kết nối dịch vụ Webex AI trên đám mây qua Cloud Connect. AI Agent tự phục vụ bằng kịch bản hoặc mô hình ngôn ngữ lớn, rồi chuyển điện thoại viên kèm ngữ cảnh. Cần đánh giá ngôn ngữ hỗ trợ và luồng dữ liệu trước khi áp dụng.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#09675F"/></marker></defs>
+<rect width="1200" height="700" fill="#F4F7FA"/>
+<text x="40" y="52" font-size="26" font-weight="700" fill="#10243A" text-anchor="start">Kết hợp Webex AI Agent với CCE tại chỗ</text>
+<rect x="40" y="120" width="300" height="160" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="56" y="150" font-size="19" font-weight="700" fill="#10243A" text-anchor="start">Tại chỗ · CCE 15</text>
+<text x="56" y="174" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">CVP, Router, Finesse</text>
+<text x="56" y="194" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">Dữ liệu khách hàng</text>
+<text x="56" y="214" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">và hệ thống lõi</text>
+<rect x="420" y="140" width="300" height="120" rx="12" fill="#DDF2ED" stroke="#09675F" stroke-width="2"/>
+<text x="436" y="170" font-size="19" font-weight="700" fill="#10243A" text-anchor="start">Cloud Connect</text>
+<text x="436" y="194" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">Kết nối hệ thống tại chỗ</text>
+<text x="436" y="214" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">với dịch vụ đám mây</text>
+<rect x="780" y="100" width="380" height="120" rx="12" fill="#DDF2ED" stroke="#09675F" stroke-width="2"/>
+<text x="796" y="130" font-size="19" font-weight="700" fill="#10243A" text-anchor="start">Đám mây · Webex AI</text>
+<text x="796" y="154" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">AI Agent Studio: xây, thử,</text>
+<text x="796" y="174" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">triển khai agent (low-code)</text>
+<rect x="780" y="250" width="185" height="110" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="796" y="280" font-size="15.5" font-weight="700" fill="#10243A" text-anchor="start">Scripted agent</text>
+<text x="796" y="304" font-size="13" font-weight="400" fill="#455972" text-anchor="start">Luồng hội thoại cố định</text>
+<text x="796" y="324" font-size="13" font-weight="400" fill="#455972" text-anchor="start">cho tác vụ rõ ràng</text>
+<rect x="975" y="250" width="185" height="110" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="991" y="280" font-size="15.5" font-weight="700" fill="#10243A" text-anchor="start">Autonomous agent</text>
+<text x="991" y="304" font-size="13" font-weight="400" fill="#455972" text-anchor="start">Dùng LLM và API</text>
+<text x="991" y="324" font-size="13" font-weight="400" fill="#455972" text-anchor="start">cho yêu cầu mở</text>
+<path d="M340 200 L418 200" fill="none" stroke="#09675F" stroke-width="2" marker-end="url(#ah)" marker-start="url(#ah)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M720 200 L750 200 L750 160 L778 160" fill="none" stroke="#09675F" stroke-width="2" marker-end="url(#ah)" marker-start="url(#ah)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M970 360 L970 400 L190 400 L190 282" fill="none" stroke="#09675F" stroke-width="2" marker-end="url(#ah)" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="585" y="390" font-size="15" font-weight="600" fill="#09675F" text-anchor="middle">Chuyển điện thoại viên kèm ngữ cảnh hội thoại</text>
+<rect x="40" y="440" width="680" height="120" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="56" y="470" font-size="17" font-weight="700" fill="#10243A" text-anchor="start">Cần đánh giá trước khi bật</text>
+<circle cx="62" cy="490" r="4" fill="#09675F"/>
+<text x="76" y="495" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">Ngôn ngữ hỗ trợ cho kịch bản tiếng Việt</text>
+<circle cx="62" cy="512" r="4" fill="#09675F"/>
+<text x="76" y="517" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">Dữ liệu cuộc gọi nào đi ra đám mây</text>
+<circle cx="62" cy="534" r="4" fill="#09675F"/>
+<text x="76" y="539" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">Phê duyệt an toàn thông tin nội bộ</text>
+<line x1="40" y1="600" x2="1160" y2="600" stroke="#C9D7E2"/>
+<text x="40" y="635" font-size="15" font-weight="400" fill="#455972" text-anchor="start">Sơ đồ tự vẽ, đơn giản hoá từ tài liệu công khai của Cisco. Không phải sơ đồ chính thức của Cisco.</text>
+<text x="40" y="662" font-size="14" font-weight="400" fill="#455972" text-anchor="start">Webex AI Agent for Cisco Contact Center Enterprise 15.0(1)</text>
+</svg>

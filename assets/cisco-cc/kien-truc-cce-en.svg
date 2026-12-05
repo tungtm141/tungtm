@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-labelledby="t d" font-family="&#x27;Be Vietnam Pro&#x27;,&#x27;Segoe UI&#x27;,Arial,Helvetica,sans-serif">
+<title id="t">On-premises Cisco Contact Center Enterprise architecture</title>
+<desc id="d">Carrier calls pass through CUBE into CVP for IVR. Unified CCE (Router, Logger, PG) picks the queue and agent while Unified CM controls the call. Agents work in Finesse with CRM embedded; reporting runs on CUIC and Live Data; chat and email run on ECE; outbound runs on Outbound Option.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#09675F"/></marker></defs>
+<rect width="1200" height="700" fill="#F4F7FA"/>
+<text x="40" y="52" font-size="26" font-weight="700" fill="#10243A" text-anchor="start">On-premises Cisco Contact Center Enterprise architecture</text>
+<rect x="40" y="110" width="170" height="90" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="56" y="140" font-size="19" font-weight="700" fill="#10243A" text-anchor="start">Voice</text>
+<text x="56" y="164" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">Mobile, landline</text>
+<rect x="40" y="400" width="170" height="90" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="56" y="430" font-size="19" font-weight="700" fill="#10243A" text-anchor="start">Chat, email</text>
+<text x="56" y="454" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">Web, mobile app</text>
+<text x="40" y="95" font-size="15" font-weight="700" fill="#09675F" text-anchor="start">Customers</text>
+<rect x="250" y="110" width="200" height="110" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="266" y="140" font-size="19" font-weight="700" fill="#10243A" text-anchor="start">CUBE</text>
+<text x="266" y="164" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">SIP gateway to</text>
+<text x="266" y="184" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">carrier trunks</text>
+<rect x="250" y="260" width="200" height="110" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="266" y="290" font-size="19" font-weight="700" fill="#10243A" text-anchor="start">Unified CVP + VVB</text>
+<text x="266" y="314" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">Self-service IVR, VXML,</text>
+<text x="266" y="334" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">speech recognition, TTS</text>
+<rect x="250" y="400" width="200" height="110" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="266" y="430" font-size="19" font-weight="700" fill="#10243A" text-anchor="start">ECE</text>
+<text x="266" y="454" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">Chat, email,</text>
+<text x="266" y="474" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">web callback</text>
+<rect x="490" y="200" width="250" height="150" rx="12" fill="#DDF2ED" stroke="#09675F" stroke-width="2"/>
+<text x="506" y="230" font-size="19" font-weight="700" fill="#10243A" text-anchor="start">Unified CCE</text>
+<text x="506" y="254" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">Router: routing and queuing</text>
+<text x="506" y="274" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">Logger: configuration, history</text>
+<text x="506" y="294" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">PG: links Unified CM, CVP, ECE</text>
+<rect x="490" y="400" width="250" height="110" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="506" y="430" font-size="19" font-weight="700" fill="#10243A" text-anchor="start">Outbound Option</text>
+<text x="506" y="454" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">Predictive, progressive,</text>
+<text x="506" y="474" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">preview dialing</text>
+<rect x="780" y="110" width="190" height="110" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="796" y="140" font-size="19" font-weight="700" fill="#10243A" text-anchor="start">Unified CM</text>
+<text x="796" y="164" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">Call control,</text>
+<text x="796" y="184" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">IP phones</text>
+<rect x="780" y="260" width="190" height="110" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="796" y="290" font-size="19" font-weight="700" fill="#10243A" text-anchor="start">Finesse</text>
+<text x="796" y="314" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">Web desktop for agents</text>
+<text x="796" y="334" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">and supervisors</text>
+<rect x="780" y="400" width="190" height="110" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="796" y="430" font-size="19" font-weight="700" fill="#10243A" text-anchor="start">CUIC + Live Data</text>
+<text x="796" y="454" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">Historical and</text>
+<text x="796" y="474" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">real-time reporting</text>
+<rect x="995" y="200" width="180" height="90" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="1011" y="230" font-size="17" font-weight="700" fill="#10243A" text-anchor="start">Agents</text>
+<text x="1011" y="254" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">Supervisors</text>
+<rect x="995" y="330" width="180" height="110" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="1011" y="360" font-size="16.5" font-weight="700" fill="#10243A" text-anchor="start">CRM, core systems</text>
+<text x="1011" y="384" font-size="13.5" font-weight="400" fill="#455972" text-anchor="start">Embedded via gadgets,</text>
+<text x="1011" y="404" font-size="13.5" font-weight="400" fill="#455972" text-anchor="start">REST APIs</text>
+<path d="M210 155 L248 155" fill="none" stroke="#09675F" stroke-width="2" marker-end="url(#ah)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M350 220 L350 258" fill="none" stroke="#09675F" stroke-width="2" marker-end="url(#ah)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210 445 L248 445" fill="none" stroke="#09675F" stroke-width="2" marker-end="url(#ah)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M450 315 L488 300" fill="none" stroke="#09675F" stroke-width="2" marker-end="url(#ah)" marker-start="url(#ah)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M450 455 L488 455" fill="none" stroke="#09675F" stroke-width="2" marker-end="url(#ah)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M450 455 L470 455 L470 330 L488 330" fill="none" stroke="#09675F" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ah)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M615 350 L615 398" fill="none" stroke="#09675F" stroke-width="2" marker-end="url(#ah)" marker-start="url(#ah)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M740 240 L760 240 L760 165 L778 165" fill="none" stroke="#09675F" stroke-width="2" marker-end="url(#ah)" marker-start="url(#ah)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M740 300 L778 300" fill="none" stroke="#09675F" stroke-width="2" marker-end="url(#ah)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M740 330 L760 330 L760 455 L778 455" fill="none" stroke="#09675F" stroke-width="2" marker-end="url(#ah)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M970 300 L993 260" fill="none" stroke="#09675F" stroke-width="2" marker-end="url(#ah)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M970 330 L993 370" fill="none" stroke="#09675F" stroke-width="2" marker-end="url(#ah)" marker-start="url(#ah)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M450 165 L470 165 L470 140 L778 140" fill="none" stroke="#09675F" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ah)" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="40" y1="580" x2="1160" y2="580" stroke="#C9D7E2"/>
+<text x="40" y="615" font-size="15" font-weight="400" fill="#455972" text-anchor="start">Own diagram, simplified from Cisco public documentation. Not an official Cisco diagram.</text>
+<text x="40" y="645" font-size="14" font-weight="400" fill="#455972" text-anchor="start">Unified CCE · Unified CVP · Virtualized Voice Browser (VVB) · Cisco Unified Border Element (CUBE) · Unified CM · Finesse</text>
+<text x="40" y="668" font-size="14" font-weight="400" fill="#455972" text-anchor="start">Cisco Unified Intelligence Center (CUIC) · Live Data · Enterprise Chat and Email (ECE) · Outbound Option</text>
+</svg>
