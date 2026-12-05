@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d" font-family="&#x27;Be Vietnam Pro&#x27;,&#x27;Segoe UI&#x27;,Arial,Helvetica,sans-serif">
+<title id="t">Các mô hình triển khai Cisco Contact Center</title>
+<desc id="d">So sánh bốn lựa chọn: Unified CCE tại chỗ, Packaged CCE tại chỗ, Webex Contact Center Enterprise trên đám mây có tuỳ chọn dedicated instance, và Webex Contact Center đa khách thuê.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#09675F"/></marker></defs>
+<rect width="1200" height="720" fill="#F4F7FA"/>
+<text x="40" y="52" font-size="26" font-weight="700" fill="#10243A" text-anchor="start">Các mô hình triển khai Cisco Contact Center</text>
+<rect x="206" y="90" width="228" height="56" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="320.0" y="125" font-size="18" font-weight="700" fill="#10243A" text-anchor="middle">Unified CCE</text>
+<rect x="206" y="166" width="228" height="104" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="320.0" y="210" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">Tại chỗ, doanh nghiệp</text>
+<text x="320.0" y="232" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">tự vận hành</text>
+<rect x="206" y="286" width="228" height="104" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="320.0" y="330" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">Tuỳ biến sâu, nhiều</text>
+<text x="320.0" y="352" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">công cụ chuyên dụng</text>
+<rect x="206" y="406" width="228" height="104" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="320.0" y="450" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">Hệ thống lớn, nhiều site,</text>
+<text x="320.0" y="472" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">tích hợp phức tạp</text>
+<rect x="446" y="90" width="228" height="56" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="560.0" y="125" font-size="18" font-weight="700" fill="#10243A" text-anchor="middle">Packaged CCE</text>
+<rect x="446" y="166" width="228" height="104" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="560.0" y="210" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">Tại chỗ, cấu hình</text>
+<text x="560.0" y="232" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">đóng gói sẵn</text>
+<rect x="446" y="286" width="228" height="104" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="560.0" y="330" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">Quản trị tập trung trên</text>
+<text x="560.0" y="352" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">một giao diện web</text>
+<rect x="446" y="406" width="228" height="104" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="560.0" y="450" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">Muốn triển khai và</text>
+<text x="560.0" y="472" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">quản trị gọn hơn</text>
+<rect x="686" y="90" width="228" height="56" rx="12" fill="#DDF2ED" stroke="#09675F" stroke-width="1.5"/>
+<text x="800.0" y="125" font-size="18" font-weight="700" fill="#10243A" text-anchor="middle">Webex CC Enterprise</text>
+<rect x="686" y="166" width="228" height="104" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="800.0" y="210" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">Đám mây, có tuỳ chọn</text>
+<text x="800.0" y="232" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">dedicated instance</text>
+<rect x="686" y="286" width="228" height="104" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="800.0" y="330" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">Giữ mô hình CCE,</text>
+<text x="800.0" y="352" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">bên cung cấp vận hành</text>
+<rect x="686" y="406" width="228" height="104" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="800.0" y="450" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">Muốn lên cloud nhưng</text>
+<text x="800.0" y="472" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">giữ cách làm việc cũ</text>
+<rect x="926" y="90" width="228" height="56" rx="12" fill="#DDF2ED" stroke="#09675F" stroke-width="1.5"/>
+<text x="1040.0" y="125" font-size="18" font-weight="700" fill="#10243A" text-anchor="middle">Webex Contact Center</text>
+<rect x="926" y="166" width="228" height="104" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="1040.0" y="210" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">Đám mây đa khách thuê</text>
+<text x="1040.0" y="232" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">trên nền tảng Webex</text>
+<rect x="926" y="286" width="228" height="104" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="1040.0" y="330" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">Một cổng quản trị web,</text>
+<text x="1040.0" y="352" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">cập nhật liên tục</text>
+<rect x="926" y="406" width="228" height="104" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="1040.0" y="450" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">Ưu tiên tốc độ triển</text>
+<text x="1040.0" y="472" font-size="15" font-weight="400" fill="#455972" text-anchor="middle">khai, AI, tính năng mới</text>
+<text x="40" y="224" font-size="17" font-weight="700" fill="#09675F" text-anchor="start">Hạ tầng</text>
+<text x="40" y="344" font-size="17" font-weight="700" fill="#09675F" text-anchor="start">Quản trị</text>
+<text x="40" y="464" font-size="17" font-weight="700" fill="#09675F" text-anchor="start">Phù hợp khi</text>
+<text x="206" y="534" font-size="14" font-weight="700" fill="#455972" text-anchor="start">Tại chỗ</text>
+<text x="686" y="534" font-size="14" font-weight="700" fill="#09675F" text-anchor="start">Đám mây</text>
+<line x1="40" y1="580" x2="1160" y2="580" stroke="#C9D7E2"/>
+<text x="40" y="612" font-size="15" font-weight="400" fill="#10243A" text-anchor="start">Với ngân hàng, tài chính, bảo hiểm: rà vị trí lưu dữ liệu, yêu cầu an toàn thông tin và khả năng tích hợp hệ thống lõi</text>
+<text x="40" y="634" font-size="15" font-weight="400" fill="#10243A" text-anchor="start">trước khi chọn mô hình.</text>
+<text x="40" y="680" font-size="15" font-weight="400" fill="#455972" text-anchor="start">Sơ đồ tự vẽ, đơn giản hoá từ tài liệu công khai của Cisco. Không phải sơ đồ chính thức của Cisco.</text>
+</svg>

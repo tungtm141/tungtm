@@ -311,6 +311,8 @@ footer{padding-block:var(--space-5);color:var(--muted);font-size:var(--type-smal
 .unify-shot a:hover { outline: 2px solid var(--signal); outline-offset: 2px; }
 .unify-shot img { display: block; width: 100%; height: 3.5rem; object-fit: contain; background: #f2f4f8; border-radius: inherit; }
 .unify-shot figcaption { margin-top: .35rem; color: var(--muted); font-size: .8125rem; line-height: 1.35; }
+.gallery-source { margin: .6rem 0 0; color: var(--muted); font-size: .8125rem; line-height: 1.45; }
+.gallery-source a { color: inherit; }
 .unify-shot .shot-demo { display: block; width: max-content; max-width: 100%; margin-top: .25rem; }
 .unify-diagrams, .unify-gallery { min-width: 0; }
 .unify-controls[hidden] { display: none; }
@@ -737,6 +739,28 @@ html:has(.shot-dialog[open]) { overflow: hidden; }
             </figure>
           </div>
         </div>
+        <div class="unify-gallery" data-gallery="cisco-contact-center" hidden>
+          <h3><span data-l="vi">Sơ đồ Cisco Contact Center</span><span data-l="en">Cisco Contact Center diagrams</span></h3>
+          <div class="unify-thumbs">
+            <figure class="unify-shot">
+              <a href="assets/cisco-cc/kien-truc-cce-vi.svg" data-href-en="assets/cisco-cc/kien-truc-cce-en.svg" target="_blank" rel="noopener"><img src="assets/cisco-cc/kien-truc-cce-vi.svg" data-src-en="assets/cisco-cc/kien-truc-cce-en.svg" loading="lazy" decoding="async" width="1200" height="700" alt="Sơ đồ kiến trúc Cisco Contact Center Enterprise tại chỗ: CUBE, CVP, Unified CCE, Unified CM, Finesse, CUIC, ECE và Outbound Option." data-alt-vi="Sơ đồ kiến trúc Cisco Contact Center Enterprise tại chỗ: CUBE, CVP, Unified CCE, Unified CM, Finesse, CUIC, ECE và Outbound Option." data-alt-en="On-premises Cisco Contact Center Enterprise architecture: CUBE, CVP, Unified CCE, Unified CM, Finesse, CUIC, ECE and Outbound Option."></a>
+              <figcaption><span data-l="vi">Kiến trúc tại chỗ</span><span data-l="en">On-premises architecture</span><span data-l="vi" class="shot-demo">Sơ đồ tự vẽ</span><span data-l="en" class="shot-demo">Own diagram</span></figcaption>
+            </figure>
+            <figure class="unify-shot">
+              <a href="assets/cisco-cc/luong-cuoc-goi-vi.svg" data-href-en="assets/cisco-cc/luong-cuoc-goi-en.svg" target="_blank" rel="noopener"><img src="assets/cisco-cc/luong-cuoc-goi-vi.svg" data-src-en="assets/cisco-cc/luong-cuoc-goi-en.svg" loading="lazy" decoding="async" width="1200" height="660" alt="Bảy bước của một cuộc gọi vào, từ CUBE qua CVP và Router đến Finesse, kèm nhánh hàng chờ." data-alt-vi="Bảy bước của một cuộc gọi vào, từ CUBE qua CVP và Router đến Finesse, kèm nhánh hàng chờ." data-alt-en="Seven steps of an inbound call from CUBE through CVP and the Router to Finesse, with the queue branch."></a>
+              <figcaption><span data-l="vi">Luồng một cuộc gọi vào</span><span data-l="en">An inbound call</span><span data-l="vi" class="shot-demo">Sơ đồ tự vẽ</span><span data-l="en" class="shot-demo">Own diagram</span></figcaption>
+            </figure>
+            <figure class="unify-shot">
+              <a href="assets/cisco-cc/mo-hinh-trien-khai-vi.svg" data-href-en="assets/cisco-cc/mo-hinh-trien-khai-en.svg" target="_blank" rel="noopener"><img src="assets/cisco-cc/mo-hinh-trien-khai-vi.svg" data-src-en="assets/cisco-cc/mo-hinh-trien-khai-en.svg" loading="lazy" decoding="async" width="1200" height="720" alt="Bảng so sánh Unified CCE, Packaged CCE, Webex Contact Center Enterprise và Webex Contact Center theo hạ tầng, quản trị và trường hợp phù hợp." data-alt-vi="Bảng so sánh Unified CCE, Packaged CCE, Webex Contact Center Enterprise và Webex Contact Center theo hạ tầng, quản trị và trường hợp phù hợp." data-alt-en="Comparison of Unified CCE, Packaged CCE, Webex Contact Center Enterprise and Webex Contact Center by infrastructure, administration and best fit."></a>
+              <figcaption><span data-l="vi">Các mô hình triển khai</span><span data-l="en">Deployment models</span><span data-l="vi" class="shot-demo">Sơ đồ tự vẽ</span><span data-l="en" class="shot-demo">Own diagram</span></figcaption>
+            </figure>
+            <figure class="unify-shot">
+              <a href="assets/cisco-cc/ai-agent-hybrid-vi.svg" data-href-en="assets/cisco-cc/ai-agent-hybrid-en.svg" target="_blank" rel="noopener"><img src="assets/cisco-cc/ai-agent-hybrid-vi.svg" data-src-en="assets/cisco-cc/ai-agent-hybrid-en.svg" loading="lazy" decoding="async" width="1200" height="700" alt="CCE 15 tại chỗ nối Webex AI Agent trên đám mây qua Cloud Connect, kèm các điểm cần đánh giá trước khi bật." data-alt-vi="CCE 15 tại chỗ nối Webex AI Agent trên đám mây qua Cloud Connect, kèm các điểm cần đánh giá trước khi bật." data-alt-en="On-premises CCE 15 connected to cloud Webex AI Agent through Cloud Connect, with points to assess before enabling."></a>
+              <figcaption><span data-l="vi">AI Agent với CCE tại chỗ</span><span data-l="en">AI Agent with on-premises CCE</span><span data-l="vi" class="shot-demo">Sơ đồ tự vẽ</span><span data-l="en" class="shot-demo">Own diagram</span></figcaption>
+            </figure>
+          </div>
+          <p class="gallery-source"><span data-l="vi">Sơ đồ tự vẽ, đơn giản hoá từ tài liệu công khai của Cisco; không phải sơ đồ chính thức. Nguồn:</span><span data-l="en">Own diagrams, simplified from Cisco public documentation; not official Cisco diagrams. Sources:</span> <a href="https://www.cisco.com/c/en/us/products/collateral/customer-collaboration/unified-contact-center-enterprise/datasheet-c78-741866.html" target="_blank" rel="noopener">Cisco CCE datasheet</a> · <a href="https://www.cisco.com/c/en/us/support/contact-center/unified-contact-center-enterprise-15-0-1/model.html" target="_blank" rel="noopener">Unified CCE 15.0(1)</a> · <a href="https://www.cisco.com/c/en/us/products/contact-center/webex-contact-center-enterprise/index.html" target="_blank" rel="noopener">Webex Contact Center Enterprise</a> · <a href="https://blog.webex.com/?p=450313" target="_blank" rel="noopener">Webex AI Agent – CCE 15</a> · <a href="https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2025/m09/cisco-unveils-advanced-ai-powered-webex-contact-center-solutions-and-industry-integrations.html" target="_blank" rel="noopener">Cisco Newsroom 09/2025</a></p>
+        </div>
       </div>
     </div>
   </section>
@@ -896,7 +920,28 @@ const D = {
       ["Monitoring and reporting","Monitor agent and queue status live. View first response times, SLAs, Webchat CSAT and bot containment rates. Configure survey forms."],
       ["Access and integrations","Set roles and data scopes and review audit logs. Send new conversation or contact update events via webhooks. Grant time-limited read access."]
     ]],
-    p:"Unify Chat"}
+    p:"Unify Chat"},
+  "cisco-contact-center":{
+    vi:["Cisco Contact Center","Nền tảng tổng đài cho doanh nghiệp lớn, có thể chạy tại chỗ, trên đám mây riêng hoặc đám mây đa khách thuê. Phù hợp ngân hàng, tài chính, bảo hiểm cần kiểm soát dữ liệu, tích hợp hệ thống lõi và vận hành liên tục.",[
+      ["Mô hình triển khai","Unified CCE cho hệ thống lớn, tuỳ biến sâu. Packaged CCE là bản đóng gói, quản trị tập trung trên một giao diện web. Webex Contact Center Enterprise đưa mô hình CCE lên đám mây, có tuỳ chọn dedicated instance. Webex Contact Center chạy trên đám mây đa khách thuê của Webex."],
+      ["Định tuyến và hàng chờ","Router của Unified CCE chọn đích cho từng tương tác theo kịch bản. Peripheral Gateway nối Unified CM, CVP và các kênh số. Precision Routing chọn điện thoại viên theo tổ hợp thuộc tính như ngôn ngữ, sản phẩm, phân khúc khách, dùng cho thoại, chat và email."],
+      ["IVR tự phục vụ","Unified CVP xử lý cuộc gọi và kịch bản IVR, kết hợp nhận dạng giọng nói và chuyển văn bản thành giọng nói. CUBE kết nối SIP trunk nhà mạng. Phù hợp xác thực khách và tra cứu thông tin trước khi chuyển điện thoại viên."],
+      ["Màn hình điện thoại viên","Finesse là màn hình web cho điện thoại viên và giám sát viên, mở rộng bằng gadget, REST API và thư viện JavaScript. Có thể nhúng CRM để bật thông tin khách khi cuộc gọi đến. Hỗ trợ đăng nhập một lần qua SAML 2.0."],
+      ["Đa kênh và gọi ra","Enterprise Chat and Email tiếp nhận chat, email và yêu cầu gọi lại từ web, định tuyến theo nội dung và người rảnh. Outbound Option quay số predictive, progressive, preview và có thể trộn với cuộc gọi vào."],
+      ["Báo cáo và giám sát","Cisco Unified Intelligence Center (CUIC) có mẫu báo cáo sẵn, cho tự dựng báo cáo và xuất dữ liệu sang kho dữ liệu. Live Data cập nhật số liệu thời gian thực cho báo cáo và gadget trên Finesse."],
+      ["AI","Webex AI Agent tự phục vụ bằng luồng kịch bản hoặc mô hình ngôn ngữ lớn, rồi chuyển điện thoại viên kèm ngữ cảnh. Từ CCE 15, hệ thống tại chỗ dùng được AI Agent qua Cloud Connect. Trên Webex Contact Center, Cisco AI Assistant gợi ý câu trả lời, phiên âm và tóm tắt cuộc gọi. Nên kiểm tra ngôn ngữ hỗ trợ và luồng dữ liệu ra đám mây trước khi áp dụng."]
+    ]],
+    en:["Cisco Contact Center","A contact center platform for large enterprises that runs on-premises, in a dedicated cloud or in a multi-tenant cloud. A fit for banks, finance and insurance companies that need data control, core-system integration and continuous operation.",[
+      ["Deployment models","Unified CCE suits large, highly customized systems. Packaged CCE is a pre-packaged edition managed from a single web interface. Webex Contact Center Enterprise brings the CCE model to the cloud, with a dedicated instance option. Webex Contact Center runs on the multi-tenant Webex cloud."],
+      ["Routing and queuing","The Unified CCE Router picks a destination for each interaction by script. Peripheral Gateways connect Unified CM, CVP and digital channels. Precision Routing picks agents by combined attributes such as language, product and customer segment, across voice, chat and email."],
+      ["Self-service IVR","Unified CVP handles calls and IVR scripts with speech recognition and text-to-speech. CUBE connects carrier SIP trunks. Useful for authenticating customers and looking up information before reaching an agent."],
+      ["Agent desktop","Finesse is a web desktop for agents and supervisors, extended with gadgets, REST APIs and JavaScript libraries. CRM can be embedded to pop customer details on incoming calls. Single sign-on works through SAML 2.0."],
+      ["Digital channels and outbound","Enterprise Chat and Email handles chat, email and web callback, routed by content and agent availability. Outbound Option offers predictive, progressive and preview dialing, blended with inbound calls."],
+      ["Reporting and monitoring","Cisco Unified Intelligence Center (CUIC) provides report templates, custom reports and data export to warehouses. Live Data refreshes real-time figures in reports and Finesse gadgets."],
+      ["AI","Webex AI Agent handles self-service with scripted flows or large language models, then hands off to an agent with context. From CCE 15, on-premises systems can use AI Agent through Cloud Connect. On Webex Contact Center, Cisco AI Assistant suggests responses, transcribes and summarizes calls. Check language support and cloud data flows before adopting."]
+    ]],
+    lp:{vi:"Thành phần chính: ",en:"Key components: "},
+    p:"Unified CCE, Packaged CCE, Unified CVP, Finesse, CUIC, Enterprise Chat and Email, Webex Contact Center"}
 };
 const TITLE={vi:"Trương Mạnh Tùng — Account Manager, giải pháp Contact Center cho BFSI",
              en:"Truong Manh Tung — Account Manager, Contact Center solutions for BFSI"};
@@ -931,7 +976,7 @@ function pick(k){
     panel.innerHTML='<h3>'+name+'</h3><p class="solution-status"><span data-l="vi">Đang xuất bản</span><span data-l="en">Coming soon</span></p>';
     return;
   }
-  const t=d[L], lp=L==='en'?'BaseBS products: ':'Sản phẩm BaseBS: ';
+  const t=d[L], lp=d.lp?d.lp[L]:(L==='en'?'BaseBS products: ':'Sản phẩm BaseBS: ');
   const features=t[2]?'<ul class="detail-features">'+t[2].map(([label,text])=>'<li><strong>'+label+'</strong> — '+text+'</li>').join('')+'</ul>':'';
   panel.innerHTML='<h3>'+t[0]+'</h3><p>'+t[1]+'</p>'+features+'<p class="tech">'+lp+d.p+'</p>';
 }
@@ -1065,6 +1110,12 @@ if ('IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-
     thumbnails.forEach(link => {
       const thumbnail = link.querySelector('img');
       thumbnail.alt = en ? thumbnail.dataset.altEn : thumbnail.dataset.altVi;
+      if (thumbnail.dataset.srcEn) {
+        thumbnail.dataset.srcVi ??= thumbnail.getAttribute('src');
+        link.dataset.hrefVi ??= link.getAttribute('href');
+        thumbnail.setAttribute('src', en ? thumbnail.dataset.srcEn : thumbnail.dataset.srcVi);
+        link.setAttribute('href', en ? link.dataset.hrefEn : link.dataset.hrefVi);
+      }
     });
     if (dialog.open) show();
   }

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-labelledby="t d" font-family="&#x27;Be Vietnam Pro&#x27;,&#x27;Segoe UI&#x27;,Arial,Helvetica,sans-serif">
+<title id="t">Combining Webex AI Agent with on-premises CCE</title>
+<desc id="d">From CCE 15, the on-premises system connects to Webex AI cloud services through Cloud Connect. AI Agent handles self-service with scripted flows or large language models, then hands off to an agent with context. Assess language support and data flows first.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#09675F"/></marker></defs>
+<rect width="1200" height="700" fill="#F4F7FA"/>
+<text x="40" y="52" font-size="26" font-weight="700" fill="#10243A" text-anchor="start">Combining Webex AI Agent with on-premises CCE</text>
+<rect x="40" y="120" width="300" height="160" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="56" y="150" font-size="19" font-weight="700" fill="#10243A" text-anchor="start">On-premises · CCE 15</text>
+<text x="56" y="174" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">CVP, Router, Finesse</text>
+<text x="56" y="194" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">Customer data</text>
+<text x="56" y="214" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">and core systems</text>
+<rect x="420" y="140" width="300" height="120" rx="12" fill="#DDF2ED" stroke="#09675F" stroke-width="2"/>
+<text x="436" y="170" font-size="19" font-weight="700" fill="#10243A" text-anchor="start">Cloud Connect</text>
+<text x="436" y="194" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">Links on-premises systems</text>
+<text x="436" y="214" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">to cloud services</text>
+<rect x="780" y="100" width="380" height="120" rx="12" fill="#DDF2ED" stroke="#09675F" stroke-width="2"/>
+<text x="796" y="130" font-size="19" font-weight="700" fill="#10243A" text-anchor="start">Cloud · Webex AI</text>
+<text x="796" y="154" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">AI Agent Studio: build, test,</text>
+<text x="796" y="174" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">deploy agents (low-code)</text>
+<rect x="780" y="250" width="185" height="110" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="796" y="280" font-size="15.5" font-weight="700" fill="#10243A" text-anchor="start">Scripted agent</text>
+<text x="796" y="304" font-size="13" font-weight="400" fill="#455972" text-anchor="start">Fixed conversation flows</text>
+<text x="796" y="324" font-size="13" font-weight="400" fill="#455972" text-anchor="start">for structured tasks</text>
+<rect x="975" y="250" width="185" height="110" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="991" y="280" font-size="15.5" font-weight="700" fill="#10243A" text-anchor="start">Autonomous agent</text>
+<text x="991" y="304" font-size="13" font-weight="400" fill="#455972" text-anchor="start">Uses LLMs and APIs</text>
+<text x="991" y="324" font-size="13" font-weight="400" fill="#455972" text-anchor="start">for open requests</text>
+<path d="M340 200 L418 200" fill="none" stroke="#09675F" stroke-width="2" marker-end="url(#ah)" marker-start="url(#ah)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M720 200 L750 200 L750 160 L778 160" fill="none" stroke="#09675F" stroke-width="2" marker-end="url(#ah)" marker-start="url(#ah)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M970 360 L970 400 L190 400 L190 282" fill="none" stroke="#09675F" stroke-width="2" marker-end="url(#ah)" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="585" y="390" font-size="15" font-weight="600" fill="#09675F" text-anchor="middle">Hands off to a human agent with conversation context</text>
+<rect x="40" y="440" width="680" height="120" rx="12" fill="#FFFFFF" stroke="#C9D7E2" stroke-width="1.5"/>
+<text x="56" y="470" font-size="17" font-weight="700" fill="#10243A" text-anchor="start">Assess before enabling</text>
+<circle cx="62" cy="490" r="4" fill="#09675F"/>
+<text x="76" y="495" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">Language support for Vietnamese flows</text>
+<circle cx="62" cy="512" r="4" fill="#09675F"/>
+<text x="76" y="517" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">Which call data leaves for the cloud</text>
+<circle cx="62" cy="534" r="4" fill="#09675F"/>
+<text x="76" y="539" font-size="14.5" font-weight="400" fill="#455972" text-anchor="start">Internal information security approval</text>
+<line x1="40" y1="600" x2="1160" y2="600" stroke="#C9D7E2"/>
+<text x="40" y="635" font-size="15" font-weight="400" fill="#455972" text-anchor="start">Own diagram, simplified from Cisco public documentation. Not an official Cisco diagram.</text>
+<text x="40" y="662" font-size="14" font-weight="400" fill="#455972" text-anchor="start">Webex AI Agent for Cisco Contact Center Enterprise 15.0(1)</text>
+</svg>
