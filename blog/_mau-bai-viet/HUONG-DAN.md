@@ -12,6 +12,7 @@
 1. Sao chép `blog/_mau-bai-viet/index.html` thành `blog/<slug>/index.html`.
    - slug: chữ thường, không dấu, nối bằng gạch ngang, ngắn gọn. Ví dụ `cisco-12-5-het-ho-tro`.
 2. Thay mọi chỗ `{{...}}`. **Xoá dòng `<meta name="robots" content="noindex">`.**
+   Giữ nguyên dòng `<meta http-equiv="Content-Security-Policy" ...>`: chỉ cho chạy script trong site và font Google. Bài cần nhúng nội dung ngoài (iframe, ảnh từ domain khác) thì phải thêm domain đó vào CSP của bài.
 3. Bài chỉ có tiếng Việt: giữ `<p class="lang-note" data-l="en">`, bỏ khối `<div data-l="en">` trong bài.
    Bài đủ hai thứ tiếng: xoá `lang-note`.
 4. Thêm một mục vào `blog/posts.json`:
